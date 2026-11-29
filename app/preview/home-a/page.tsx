@@ -94,7 +94,7 @@ const numbers = [
   { value: '11.1M', label: 'people served' },
   { value: '60+', label: 'NGOs use Avni' },
   { value: '26 of 27', label: 'partners renewed in 2025' },
-  { value: '9 years', label: 'of building with NGOs' },
+  { value: '10 years', label: 'of building with NGOs' },
 ];
 
 const FEATURED_SECTORS = ['Healthcare', 'Water & Sanitation', 'Education'];

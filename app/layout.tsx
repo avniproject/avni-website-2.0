@@ -10,7 +10,7 @@ const anekLatin = Anek_Latin({
   preload: true,
   fallback: ["system-ui", "arial"],
   adjustFontFallback: true,
-  weight: ["500", "600"],
+  weight: ["300", "500", "600"],
 });
 
 const notoSans = Noto_Sans({
