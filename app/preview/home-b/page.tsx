@@ -73,7 +73,7 @@ const paths = [
     step: 'Explore',
     title: 'Try it yourself',
     text: 'Sign up for the free plan and build your first forms in the browser.',
-    cta: 'Try Avni free',
+    cta: 'Get started',
     href: '/signup',
   },
   {
@@ -123,7 +123,7 @@ export default async function HomePreviewB() {
               Avni is the app NGO frontline teams use to run field programmes: collect data on the phone, even offline, follow up each person over time, and see progress live.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-3 mb-5">
-              <Link href="/signup" className={PRIMARY}>Try Avni free <ArrowRight size={16} /></Link>
+              <Link href="/signup" className={PRIMARY}>Get started <ArrowRight size={16} /></Link>
               <BookDemoLink className={SECONDARY}>Book a demo</BookDemoLink>
             </div>
             <p className="font-noto text-sm text-[#667085] mb-10">Free plan to start · Works offline · No coding needed</p>
@@ -264,7 +264,7 @@ export default async function HomePreviewB() {
               <h2 className="font-anek font-semibold text-3xl md:text-[42px] leading-tight text-[#0b2540] mb-4">See how Avni fits your programme</h2>
               <p className="font-noto text-[17px] leading-relaxed text-[#475467] max-w-xl mx-auto mb-8">Start free, or talk to us and we will show you Avni with an example close to your work.</p>
               <div className="flex flex-col sm:flex-row justify-center gap-3">
-                <Link href="/signup" className={PRIMARY}>Try Avni free <ArrowRight size={16} /></Link>
+                <Link href="/signup" className={PRIMARY}>Get started <ArrowRight size={16} /></Link>
                 <BookDemoLink className={SECONDARY}>Book a demo</BookDemoLink>
               </div>
               <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-8 font-noto text-sm text-[#475467]">
