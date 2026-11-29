@@ -3,7 +3,7 @@ module.exports = {
   siteUrl: process.env.SITE_URL || 'https://avniproject.org',
   generateRobotsTxt: false, // We have custom robots.txt
   generateIndexSitemap: true,
-  exclude: ['/404', '/api/*', '/_next/*', '/admin/*'],
+  exclude: ['/404', '/api/*', '/_next/*', '/admin/*', '/preview/*'],
   
   // Additional paths to include
   additionalPaths: async (config) => {
