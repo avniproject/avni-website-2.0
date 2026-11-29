@@ -68,27 +68,28 @@ const numbers = [
   { value: '10 years', label: 'building with NGOs' },
 ];
 
+// The three plans on the Pricing page, from doing it yourself to having it built for you
 const paths = [
   {
-    step: 'Explore',
-    title: 'Try it yourself',
-    text: 'Sign up for the free plan and build your first forms in the browser.',
+    step: 'Self-Service',
+    title: 'Build it yourself',
+    text: 'Create your app on the free plan, with help from the Avni community. Your first month of hosting is free.',
     cta: 'Get started',
     href: '/signup',
   },
   {
-    step: 'Pilot',
-    title: 'Build a pilot at Launchpad',
-    text: 'Work with our team for a few weeks to build and test a pilot for one of your programmes, with free hosting and support while you do.',
-    cta: 'About Launchpad',
-    href: '/blog/2026-09-09-avni-launchpad-cohort-4-announcement/',
+    step: 'Assisted Self-Service',
+    title: 'Build it with our training',
+    text: '12 hours of live, hands-on training for your team, then 8 hours of expert help as you set up.',
+    cta: 'See the plan',
+    href: '/pricing',
   },
   {
-    step: 'Scale',
-    title: 'Go live with our team',
-    text: 'Hosting, training and support plans for programmes of every size, from one district to a whole state.',
-    cta: 'See plans',
-    href: '/pricing',
+    step: 'Avni Managed',
+    title: 'Have us build it for you',
+    text: 'We set Avni up for your programme, move your existing data, and train your trainers to roll it out.',
+    cta: 'Talk to us',
+    href: '/contact',
   },
 ];
 
@@ -242,7 +243,7 @@ export default async function HomePreviewB() {
           <div className={WIDTH}>
             <div className="max-w-2xl mb-12">
               <p className={EYEBROW}>Getting started</p>
-              <h2 className={H2}>Start small, and grow at your own pace</h2>
+              <h2 className={H2}>Three ways to get started</h2>
             </div>
             <ol className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {paths.map(({ step, title, text, cta, href }, i) => (
