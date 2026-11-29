@@ -24,7 +24,9 @@ Once done, all users in your organisation will be shown the "Total" card in "Reg
 
 ## Entity Approval screen made scrollable with minor alignment and styling fixes
 
-<video src="/img/2023-03-02-avni-release-announcement/ApprovalScreenAlignmentAndStylingFix_AdobeExpress.mp4" autoplay loop muted playsinline></video><pre>Make Entity Approval screen scrollable</pre>
+<video src="/img/2023-03-02-avni-release-announcement/ApprovalScreenAlignmentAndStylingFix_AdobeExpress.mp4" autoplay loop muted playsinline></video>
+
+_Make Entity Approval screen scrollable_
 
 ### Component release notes
 Please see the [detailed release notes](https://github.com/avniproject/avni-product/releases/tag/v3.37.16) for more information.

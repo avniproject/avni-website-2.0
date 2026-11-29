@@ -30,7 +30,9 @@ We worked through their presentation, identifying redundancies—particularly a 
 
 We then reviewed all the slides and referenced the Grant Pitch template to identify gaps in our presentation. We also added a section on the expected outputs and outcomes of the project.
 
-![](/img/2025-11-12-dcp-3-module-2/dcp-3-module-2-group.webp)<pre>DCP 3.0 - Module 2 Group</pre>
+![](/img/2025-11-12-dcp-3-module-2/dcp-3-module-2-group.webp)
+
+_DCP 3.0 - Module 2 Group_
 
 ### Evening: Scoring and Socializing
 
@@ -59,7 +61,10 @@ On assessing [Avni](https://avniproject.org/) as per this data pipeline, it was 
 
 What struck me most was the accessibility of the solution. No complex infrastructure needed—just Google Sheets, public AI Models, AppScripts and LookerStudio. This was exactly the kind of practical, low-barrier solution that many NGOs in our cohort could consider as a starting point for their data transformation journey.
 
-![](/img/2025-11-12-dcp-3-module-2/DataPipelineExercise.webp)<pre>Data Pipeline Building Mini Exercise</pre>
+![](/img/2025-11-12-dcp-3-module-2/DataPipelineExercise.webp)
+
+_Data Pipeline Building Mini Exercise_
+
 ----------------------------
 
 ### Data Pipeline Plumbing
@@ -72,7 +77,10 @@ Steps involved were:
 3. Come up with a plan to improve the weakest step
 4. Envision improved outcome by addressing the weakest link in the data pipeline
 
-![](/img/2025-11-12-dcp-3-module-2/DataPipelineWeakestLink.webp)<pre>Identifying the weakest link in our organization's data pipeline</pre>
+![](/img/2025-11-12-dcp-3-module-2/DataPipelineWeakestLink.webp)
+
+_Identifying the weakest link in our organization's data pipeline_
+
 ----------------------------
 
 ### Building Performant Dashboards
@@ -95,7 +103,10 @@ We started off with a collective group exercise building a Fact table that could
 
 We then worked through an additional problem independently. This hands-on exercise further cemented the learning far better than any lecture could have.
 
-![](/img/2025-11-12-dcp-3-module-2/BuildFactTableExercise.webp)<pre>Building a Fact Table for performant dashboards - Group exercise</pre>
+![](/img/2025-11-12-dcp-3-module-2/BuildFactTableExercise.webp)
+
+_Building a Fact Table for performant dashboards - Group exercise_
+
 ----------------------------
 
 ### Final Pitch Polish
@@ -155,7 +166,10 @@ We then went through another exercise, to come up with an action plan to address
 - Timeline
 - Resources required for it
 
-![](/img/2025-11-12-dcp-3-module-2/SustainabilityActionPlanning.webp)<pre>Action Planning exercise for addressing sustainability challenges</pre>
+![](/img/2025-11-12-dcp-3-module-2/SustainabilityActionPlanning.webp)
+
+_Action Planning exercise for addressing sustainability challenges_
+
 ----------------------------
 
 > **Key Takeaway**: Long-term challenges with any data strategy are inevitable, but they can be significantly mitigated by keeping sustainability goals in focus from the very beginning.
@@ -168,7 +182,10 @@ The result aligned with my expectations. Their presentation was stellar and thei
 
 More importantly, they had demonstrated something many organizations struggle with: the ability to execute on their data strategy commitments with dedicated resources and clear leadership buy-in.
 
-![](/img/2025-11-12-dcp-3-module-2/NayiDishaWinners.webp)<pre>Nayi Disha team and their Mentor</pre>
+![](/img/2025-11-12-dcp-3-module-2/NayiDishaWinners.webp)
+
+_Nayi Disha team and their Mentor_
+
 ----------------------------
 
 ----------------------------

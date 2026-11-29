@@ -15,7 +15,9 @@ tags:
 I woke up with some fresh energy. I am not sure if it was adequate sleep after not being able to sleep well for a couple of nights or it was the refreshing taste of Goan coconut Fenny from previous night. The day started with Avni team members and some of the NGO folks participating in the morning run at the beach. 
 
 ![](/img/2023-01-12-avni-conference-goa/day-4/Morning-Run.webp)
-<pre>After morning run at the beach</pre>
+
+_After morning run at the beach_
+
 -------------------------------------------------
 
 ## Start of the Avni Conference
@@ -23,13 +25,17 @@ I woke up with some fresh energy. I am not sure if it was adequate sleep after n
 While everyone was reaching the conference room after breakfast, Vinay started creating a sketch on the board and invited everyone to contribute to it and start the day in a truly open source way! 
 
 ![](/img/2023-01-12-avni-conference-goa/day-4/Open-Source-Sketch.webp)
-<pre>Open source sketch</pre>
+
+_Open source sketch_
+
 -------------------------------------------------
 
 Everyone gathered in the conference room and took their seats by 9:30. Arjun started the conference by sharing the context and agenda of the conference which included the need for Avni and NGOs to connect with each other, understand the work done by different organisations, Avni’s role in it and the roadmap for 2023. We received some feedback from organisations on demonstrations of new features and figuring out ways to make communication with organisations more engaging and efficient. The feedback helped us in prioritising plans for the second day of the conference.
 
 ![](/img/2023-01-12-avni-conference-goa/day-4/Intro.webp)
-<pre>Context Setting</pre>
+
+_Context Setting_
+
 -------------------------------------------------
 
 After the context setting, it was time for introductions and it was decided that everyone would mention an adjective that described them, a dish they loved and what they were expecting from the two day conference. There were quite a few interesting dishes people spoke of which others did not know of and it was an hour of fun and laughter where some of them also shared how they could not believe at first that they were travelling to Goa on a weekend for a conference! Everyone from the organisations participating was looking forward to understanding new features, meeting other organisations and how they were using Avni.
@@ -42,18 +48,24 @@ It was time for a coffee break and by this time everyone had placed different sn
 
 The NGO talks started with two of the health programs where Avni is used. The first was Jan Swasthya Sahyog (People’s health group) which has been working in community healthcare in remote tribal areas of Chhattisgarh for more than 30 years. JSS had already been using Bahmni for the information management at the hospital they had set up. They have been using Avni in their field programs in maternal and child health, chronic disease care and recently started using the product for monthly reporting of various other activities such as animal health care and self help groups. He explained how Avni has been of great help for them in helping make better decisions on the ground, monitor the workforce and efficient and quick reporting and analysis.
 ![](/img/2023-01-12-avni-conference-goa/day-4/Ravi.webp)
-<pre>Ravindra from JSS</pre>
+
+_Ravindra from JSS_
+
 -------------------------------------------------
 
 The second session was by Abhay from Yenepoya medical college who has been using the Avni application for the research and programs under the community medicine department. They required a data collection platform that could help them collect longitudinal data on the health and demography of the areas they have been working in to design their programs and research going forward.
 ![](/img/2023-01-12-avni-conference-goa/day-4/HDSS.webp)
-<pre>Abhay from Yenepoya Medical College</pre>
+
+_Abhay from Yenepoya Medical College_
+
 -------------------------------------------------
 
 Since we already had two presentations on health programs, we decided to bring in discussion Indus Action who will roll out Avni for the program called “Portfolio of wealth and entitlement rights” which seeks to facilitate easy access to social security schemes for marginalised populations. They aim to do this by collecting different data points and running an automated eligibility engine which can help the community workers to guide individuals on submitting documents and availing different schemes. The larger aim for them is to advocate to the State for reducing sources of data collection, and to have correct estimations for population requiring benefit of schemes. 
 
 ![](/img/2023-01-12-avni-conference-goa/day-4/Indus-Action.webp)
-<pre>Madhuri from Indus Action</pre>
+
+_Madhuri from Indus Action_
+
 -------------------------------------------------
 
 ### Post Lunch
@@ -63,19 +75,25 @@ We took a lunch break after which Vinay provided a demonstration of the new feat
 We continued the NGO talks afterwards. Pankaj and Appa from the Institute of Health Management Pachod explained how Avni is used in their field interventions to help ASHAs with monitoring of maternal and child health care and how the app works as a job aid tool for them to provide better quality of care and counselling.
 
 ![](/img/2023-01-12-avni-conference-goa/day-4/ihmp.webp)
-<pre>Appa from IHMP</pre>
+
+_Appa from IHMP_
+
 -------------------------------------------------
 
 Vijaya from Leadership for Equity (LFE) discussed the role of organisation in teacher capacity building and how recently they have started working in collaboration with the government of Andhra Pradesh in that aspect. LFE will be rolling out the Avni application with 3000 users who will be recording details of observations in the classroom through Avni. The observation is of teachers which is done with the help of a TEACH tool designed by the World bank for identifying the capability of teachers and help in improving it. For Avni, this is going to be the use of the application at the largest scale till now.
 
 ![](/img/2023-01-12-avni-conference-goa/day-4/lfe.webp)
-<pre>Vijaya from LFE</pre>
+
+_Vijaya from LFE_
+
 -------------------------------------------------
 
 The last NGO talk for the day was from Hiral who was representing ATE Chandra Foundation. They have been using Avni since 2019 for the project called Rejuvenating Water Bodies which aims at desilting water bodies and helping farmers by letting them use the silt in their farmlands. Avni was used mainly for health interventions prior to this project. The App is used by different sets of users in the project to create work orders, doing daily recordings for farmers, machines and work orders. The impact of the project has led NITI Aayog to implement it in many other districts from last year. Along with LFE this is another project which is implemented at scale this year as it plans to desilt 10,000 water bodies this year.
 
 ![](/img/2023-01-12-avni-conference-goa/day-4/rwb.webp)
-<pre>Hiral from RWB</pre>
+
+_Hiral from RWB_
+
 -------------------------------------------------
 
 ## End of Day 

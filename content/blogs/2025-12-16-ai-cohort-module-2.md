@@ -28,7 +28,9 @@ The day began with a talk by [Digital Green's](https://digitalgreen.org/) founde
 
 I was curious about how they would sustain engagement on their app for an extended duration, when there are so many alternatives for people to get the requisite information in the traditional sense via peers, suppliers, etc.
 
-![](/img/2025-12-16-ai-cohort-module-2/FarmerChat.webp)<pre>Digital Green's [FarmerChat](https://farmerchat.digitalgreen.org/)</pre>
+![](/img/2025-12-16-ai-cohort-module-2/FarmerChat.webp)
+
+_Digital Green's [FarmerChat](https://farmerchat.digitalgreen.org/)_
 
 ### Kaapi's Evaluation Framework
 
@@ -42,7 +44,9 @@ Akhilesh and Prajna from the Kaapi team demonstrated their evaluation framework 
 
 They are close to productizing the capability for other social development organizations to use. This would be particularly relevant for anyone building AI features that need consistent quality assurance as prompts and models evolve over time.
 
-![](/img/2025-12-16-ai-cohort-module-2/KaapiEvaluationReport.webp)<pre>Kaapi's Evaluation Framework</pre>
+![](/img/2025-12-16-ai-cohort-module-2/KaapiEvaluationReport.webp)
+
+_Kaapi's Evaluation Framework_
 
 ### World Bank's AI Initiatives
 
@@ -50,15 +54,21 @@ Jerome from the [World Bank](https://www.worldbank.org/en/about/unit/unit-dec/im
 
 - **[ImpactAI](https://impactai.worldbank.org/)**: Identifying optimal policies for regions based on available data
 
-![](/img/2025-12-16-ai-cohort-module-2/ImpactAI.webp)<pre>ImpactAI</pre>
+![](/img/2025-12-16-ai-cohort-module-2/ImpactAI.webp)
+
+_ImpactAI_
 
 - **SocialAI**: Detecting hate speech in local languages and dialects—a nuanced challenge. Their intervention of showing positive affirmation messages in hate speech hotspots reduced online abuse by 2.3%, though the effect was short-lived
 
-![](/img/2025-12-16-ai-cohort-module-2/socialAI.webp)<pre>SocialAI</pre>
+![](/img/2025-12-16-ai-cohort-module-2/socialAI.webp)
+
+_SocialAI_
 
 - **ZeroHungerAI**: A program sponsored by Google to identify factors leading to food crises across developing countries, enabling preventive interventions
 
-![](/img/2025-12-16-ai-cohort-module-2/zeroHungerAI.webp)<pre>ZeroHungerAI</pre>
+![](/img/2025-12-16-ai-cohort-module-2/zeroHungerAI.webp)
+
+_ZeroHungerAI_
 
 The session sparked extensive discussion around technical nuances of processing large-scale and/or multi-modal data. It also left me reflecting on the dual-use nature of such powerful tools in the hands of large corporate organizations.
 
@@ -95,7 +105,9 @@ We presented our work on AI-assisted features for [Avni](https://avniproject.org
 - Writing complex Visit Schedule rules
 
 **Avni AI Assistant Pilot**:
-![](/img/2025-12-16-ai-cohort-module-2/AvniAiCohortPilot.webp)<pre>Avni AI Assistant Pilot Results</pre>
+![](/img/2025-12-16-ai-cohort-module-2/AvniAiCohortPilot.webp)
+
+_Avni AI Assistant Pilot Results_
 
 **Future Work**:
 - Further improve AI integration to make it easier for non-technical users to configure and maintain Avni

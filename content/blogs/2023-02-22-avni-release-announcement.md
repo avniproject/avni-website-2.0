@@ -21,7 +21,9 @@ In-order to show totals even when we have selected one or more programs, please 
 
 Once done, all users in your organisation will be shown the "Total" card in "Registration Overview section", even when they apply filter on Programs. Please note that, on applying filter on any "Program Encounter" or "General Encounter", we'll not show the "Total" card.
 
-![](/img/2023-02-22-avni-release-announcement/MyDashboardWithTotalOnSelectingProgram.webp)<pre>Total shown even after applying Program filter on enabling the feature for an organisation</pre>
+![](/img/2023-02-22-avni-release-announcement/MyDashboardWithTotalOnSelectingProgram.webp)
+
+_Total shown even after applying Program filter on enabling the feature for an organisation_
 
 ### Component release notes
 Please see the [detailed release notes](https://github.com/avniproject/avni-product/releases/tag/v3.37.15) for more information.

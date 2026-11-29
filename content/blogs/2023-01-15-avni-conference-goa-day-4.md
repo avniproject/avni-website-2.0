@@ -14,21 +14,29 @@ tags:
 ---
 This is the first day of our Goa conference where the Avni team interacted with our clients. The conference was scheduled at 9.30 am. Before that, we gave ourselves an energy boost, with an early morning beach walk and a sumptuous breakfast.
 
-![](/img/2023-01-12-avni-conference-goa/day-4/group_beach.webp)<pre>Group picture at beach</pre>
+![](/img/2023-01-12-avni-conference-goa/day-4/group_beach.webp)
+
+_Group picture at beach_
 
 Also, the Avni team decided to wear a Goan outfit, so I and Nupoor had gone shopping the previous day and bought a Goan floral printed shirts for all team members.
 
-![](/img/2023-01-12-avni-conference-goa/day-4/group_floral_shirt.webp)<pre>Group with goan outfit</pre>
+![](/img/2023-01-12-avni-conference-goa/day-4/group_floral_shirt.webp)
+
+_Group with goan outfit_
 
 ### Set the context(Intros and context)
 Arjun, from our team kick-started the session with an introduction. He then gave a brief about the agenda for the conference.Later he spoke about last year's journey of Avni in short and opened the session-up for clients and Avni team members introductions. This was the first time when we all (team & clients) were under a single roof. Many of us meet for the first time in person, out of the small screens of our laptops.
 
-![](/img/2023-01-12-avni-conference-goa/day-4/arjun.webp)<pre>Arjun interacting with NGO persons</pre>
+![](/img/2023-01-12-avni-conference-goa/day-4/arjun.webp)
+
+_Arjun interacting with NGO persons_
 
 ### Introduction And NGO Talks
 Introduction session was followed by client talks. Jan Swasthya Sahyog (JSS), Yenepoya (HDSS), Indus action (POWER) representatives Dr Ravindra Kurbude, Dr Abhay Nirgude and Madhuri Dhariwal respectively spoke about the use of Avni in their NGO work. They also highlighted the improvements needed for better functioning of the projects. Then we took a break for lunch.
 
-![](/img/2023-01-12-avni-conference-goa/day-4/seminar_collage.webp)<pre>NGO Talks</pre>
+![](/img/2023-01-12-avni-conference-goa/day-4/seminar_collage.webp)
+
+_NGO Talks_
 
 Post-lunch we had a short session on features developed for Avni in 2022 by Vinay. The features highlighted were:
 - Drafts-AutoSave
@@ -46,7 +54,9 @@ After which, there were presentations from representatives of LAHI, IHMP, Sewa R
 ### Evening
 But the day did not end there. We took a walk on the beach watching the picturesque sunset. And also clicked some beach photos wearing our Avni special Goan shirts.
 
-![](/img/2023-01-12-avni-conference-goa/day-4/sunset_collage.webp)<pre>Enjoying sunset on beach</pre>
+![](/img/2023-01-12-avni-conference-goa/day-4/sunset_collage.webp)
+
+_Enjoying sunset on beach_
 
 We finally ended our long busy day with a satiating dinner and a mind full of never-ending talks with clients and team members.
 

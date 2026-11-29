@@ -29,7 +29,9 @@ Following this, each NGO showcased their work and how they were utilizing Avni i
 ## Evening Activities
 We concluded the day around 6:00 pm, followed by a group picture.
 
-<img src="/img/2024-06-03-avni-conference-goa/team.webp" height="400" width="250" align='middle'><pre>**Celebrating collaboration and community! Grateful for our dedicated team and inspiring NGO clients who make a difference every day.**</pre>
+<img src="/img/2024-06-03-avni-conference-goa/team.webp" height="400" width="250" align='middle'>
+
+_**Celebrating collaboration and community! Grateful for our dedicated team and inspiring NGO clients who make a difference every day.**_
 
 The venue had some games like carrom and snooker. Some of us got together to enjoy a game or two. We got to know about a local weekend market and we decided to check it out. This casual time together helped strengthen our connections further. The next morning, I woke up early and went to the beach with a few team members. We enjoyed the beach and visited a nearby fort.
 

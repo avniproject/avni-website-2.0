@@ -20,7 +20,9 @@ Please note that this is a patch release.
 ### Support translations in growth chart
 Now translations are supported in growth chart.
 
-![](/img/2023-02-20-avni-release-announcement/before-after-translation.webp)<pre>Before and after translations in growth chart screen</pre>
+![](/img/2023-02-20-avni-release-announcement/before-after-translation.webp)
+
+_Before and after translations in growth chart screen_
 
 ### 12hr time format support
 - We have made changes across the Avni android app to use 12-hour format for selection and display of time.
@@ -28,7 +30,9 @@ Now translations are supported in growth chart.
 ### 🐞 Bug fixes
 - App Designer - Fixed JDBC error on saving some forms with voided Form-elements in app designer.
 
-![](/img/2023-02-20-avni-release-announcement/jdbc_error_on_app_designer.webp)<pre>Error on saving form</pre>
+![](/img/2023-02-20-avni-release-announcement/jdbc_error_on_app_designer.webp)
+
+_Error on saving form_
 
 ### Component release notes
 Please see the [detailed release notes](https://github.com/avniproject/avni-product/releases/tag/v3.37.12) for more information.

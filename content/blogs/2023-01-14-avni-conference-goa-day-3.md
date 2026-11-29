@@ -16,20 +16,29 @@ This is the last day the Avni team has for itself, and there is quite a lot to d
 
 ### Implementation walkthroughs
 We started at 9:00 am with a lot of packed sessions. There were implementation walkthroughs pending from the previous day, and we spent about two and a half hours talking about implementations involving community health programs. Arjun ran this round of discussions. 
-![](/img/2023-01-12-avni-conference-goa/day-3/implementation-walkthrough.webp)<pre>Implementation walkthrough</pre>
+![](/img/2023-01-12-avni-conference-goa/day-3/implementation-walkthrough.webp)
+
+_Implementation walkthrough_
 
 ### Team retrospective
 After this, we did a team retrospective that stretched through lunch and beyond. The retrospective covered how we had been working as a team for the past few months, things that are going well and things that need improvement. A bunch of action items were discovered that we vowed to implement once we get back to regular work.
 
-![](/img/2023-01-12-avni-conference-goa/day-3/retro-board.webp)<pre>Retro board</pre>
-![](/img/2023-01-12-avni-conference-goa/day-3/retro-discussion.webp)<pre>Retro discussion</pre>
+![](/img/2023-01-12-avni-conference-goa/day-3/retro-board.webp)
+
+_Retro board_
+
+![](/img/2023-01-12-avni-conference-goa/day-3/retro-discussion.webp)
+
+_Retro discussion_
 
 After the retrospective, a lot of us started on prep work for the next day. Himesh wrote up the Day 1 blog. Taqi and Beulah sorted the T-shirts that we were about to distribute. Nupoor and Himesh labelled them. Utkarsh and Achala started detailing out the next day's schedule. Sachin got a bike and traveled with Nupoor to get some beach shirts to wear for the next day. I spent some time working on the roadmap.
 
 ### Evening
 NGO partners had started coming in by this time. Some were here for lunch, some for tea and others for dinner. We spent some time with everyone near the sea before breaking for dinner.
 
-![](/img/2023-01-12-avni-conference-goa/day-3/relax-by-the-sea.webp)<pre>Relaxing by the sea</pre>
+![](/img/2023-01-12-avni-conference-goa/day-3/relax-by-the-sea.webp)
+
+_Relaxing by the sea_
 
 Everyone is now rested and ready for the most interesting days of the conference.
 

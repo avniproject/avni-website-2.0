@@ -20,22 +20,34 @@ Mahalakshmi and Nupoor arrived one day before us .They were posting pictures of 
 
 Everybody was tired but enthusiastic. We discussed and planned for our next 4 days, we planned for the work and the fun as well.
 
-![](/img/2023-01-12-avni-conference-goa/day-1/varca-le-palms-first-group-discussion.webp)<pre>Varca Le Palms, first team discussion. Picture Courtesy : Nupoor Khandelwal</pre>
+![](/img/2023-01-12-avni-conference-goa/day-1/varca-le-palms-first-group-discussion.webp)
+
+_Varca Le Palms, first team discussion. Picture Courtesy : Nupoor Khandelwal_
+
 ----------------------------
 
 After work we took a short walk along the beach to calm our heads, White sand beach of Goa was the perfect place for this walk. 
 
-![](/img/2023-01-12-avni-conference-goa/day-1/varca-beach-sunset-group-photo.webp)<pre>Varca Le Palms, Avni team group photo during sunset on the beach. Picture Courtesy : Nupoor Khandelwal</pre>
+![](/img/2023-01-12-avni-conference-goa/day-1/varca-beach-sunset-group-photo.webp)
+
+_Varca Le Palms, Avni team group photo during sunset on the beach. Picture Courtesy : Nupoor Khandelwal_
+
 ----------------------------
 
 ## Second day
 
 Day 2 was a dream come true moment for me . Seeing and working with very people who I see only through skype/zoom. We went through the implementation walkthrough, different discussions ,feedback and lastly a lot of gossip.
 
-![](/img/2023-01-12-avni-conference-goa/common/avni-conference-planning.webp)<pre>Varca Le Palms, Avni team conference planning.</pre>
+![](/img/2023-01-12-avni-conference-goa/common/avni-conference-planning.webp)
+
+_Varca Le Palms, Avni team conference planning._
+
 ----------------------------
 
-![](/img/2023-01-12-avni-conference-goa/common/avni-beach-photo-with-joy.webp)<pre>Varca Le Palms, Avni team group photo on beach with Joy. Picture Courtesy : Sachin Kadam</pre>
+![](/img/2023-01-12-avni-conference-goa/common/avni-beach-photo-with-joy.webp)
+
+_Varca Le Palms, Avni team group photo on beach with Joy. Picture Courtesy : Sachin Kadam_
+
 ----------------------------
 
 Viewing a sunset along with colleagues was a mandatory activity for us. We also welcomed `JOY` newest member who will join Avni next month.
@@ -46,12 +58,18 @@ Maha was planning to do a retrospective meeting for the last 2 weeks.
 The retrospective covered how we had been working as a team for the past few months, things that are going well and things that need improvement. A bunch of action items were discovered that we vowed to implement once we get back to regular work.
 In the evening, Utkarsh and I started planning for next day's events where Noopur and Sachin went out to bring us some Goa vibes shirts.
 
-![](/img/2023-01-12-avni-conference-goa/common/avni-2022-retro.webp)<pre>Avni Retrospective discussion for 2022. Picture Courtesy : Mohammad Taqi</pre>
+![](/img/2023-01-12-avni-conference-goa/common/avni-2022-retro.webp)
+
+_Avni Retrospective discussion for 2022. Picture Courtesy : Mohammad Taqi_
+
 ----------------------------
 
 Some NGO people joined us at night . Informal introductions were done, where each one in the group stated their name, related organisation name and a funny incident from their life.
 
-![](/img/2023-01-12-avni-conference-goa/common/avni-informal-discussion.webp)<pre>Informal Beach side, late-night chat. Picture Courtesy : Sachin Kadam</pre>
+![](/img/2023-01-12-avni-conference-goa/common/avni-informal-discussion.webp)
+
+_Informal Beach side, late-night chat. Picture Courtesy : Sachin Kadam_
+
 ----------------------------
 
 ## Fourth Day
@@ -69,19 +87,28 @@ Avni 2022 Features list:
 - Custom menu-item
 - Change in password policy
 
-![](/img/2023-01-12-avni-conference-goa/common/avni-conference-introduction.webp)<pre>Avni conference opening ceremony, words of wisdom by Arjun. Picture Courtesy : Sachin Kadam</pre>
+![](/img/2023-01-12-avni-conference-goa/common/avni-conference-introduction.webp)
+
+_Avni conference opening ceremony, words of wisdom by Arjun. Picture Courtesy : Sachin Kadam_
+
 ----------------------------
 
 ## Last Day
 
 The day started with NGO talk and after that Vinay and Arjun shared a roadmap of 2023. Discussed how we can improve our app and performance. They share their point of view with us.
 
-![](/img/2023-01-12-avni-conference-goa/common/avni-data-api-discussion.webp)<pre>Some super technical things. Picture Courtesy : Sachin Kadam</pre>
+![](/img/2023-01-12-avni-conference-goa/common/avni-data-api-discussion.webp)
+
+_Some super technical things. Picture Courtesy : Sachin Kadam_
+
 ----------------------------
 
 Lastly It was a nice experience for all of us.Collected a lot of memories from this sprint. And meet a lot of people.
 
-![](/img/2023-01-12-avni-conference-goa/common/avni-tshirt-group-photo.webp)<pre>Teams Avni, Glific and our partner NGOs at Varca Le Palms</pre>
+![](/img/2023-01-12-avni-conference-goa/common/avni-tshirt-group-photo.webp)
+
+_Teams Avni, Glific and our partner NGOs at Varca Le Palms_
+
 ----------------------------
 
 ### Read the other day blogs

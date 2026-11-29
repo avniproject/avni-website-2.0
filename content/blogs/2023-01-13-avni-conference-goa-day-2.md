@@ -16,7 +16,9 @@ tags:
 
 After having a tiring day from a lot of travelling, catching up with the entire team, somewhat working and having a lot of fun, the first day came to an end in the blink of an eye.
 
-![](/img/2023-01-12-avni-conference-goa/day-1/varca-beach-sunset-group-photo.webp)<pre>Sunset by the sea</pre>
+![](/img/2023-01-12-avni-conference-goa/day-1/varca-beach-sunset-group-photo.webp)
+
+_Sunset by the sea_
 
 ## Start of day 2 :)
 
@@ -24,26 +26,34 @@ The second day started at 6am in the morning, followed by a half an hour run in 
 
 They dragged me so further into the sea, that there was a point when the waves started slapping me(Literally, and I started fighting them back 😈😈). I was so scared since I didn't know how to swim, but the folks decided not to let me go by holding my hands, and I gained only so much courage that I went with the flow.
 
-![](/img/2023-01-12-avni-conference-goa/day-2/restaurant-view.webp)<pre>View from the restaurant</pre>
+![](/img/2023-01-12-avni-conference-goa/day-2/restaurant-view.webp)
+
+_View from the restaurant_
 
 ## Breakfast
 
 Soon after a healthy breakfast, some milkshake and a lot of enthusiasm with the best way to start a day, all the folks gathered around in a common hall to discuss and plan for the day to be as productive and fun.
 
-![](/img/2023-01-12-avni-conference-goa/day-2/breakfast.webp)<pre>Breakfast</pre>
+![](/img/2023-01-12-avni-conference-goa/day-2/breakfast.webp)
+
+_Breakfast_
 
 ## Productive part of the day
 
 Most of the day was spent talking, discussing and having healthy arguments on various implementations through walkthroughs (A fun session indeed).
 We even had a walkthrough on the new reporting system(superset) that we are working on.
 
-![](/img/2023-01-12-avni-conference-goa/day-2/impl-superset.webp)<pre>Demo on superset</pre>
+![](/img/2023-01-12-avni-conference-goa/day-2/impl-superset.webp)
+
+_Demo on superset_
 
 ## 6 pm
 
 And right when the clock said 6, I ran towards the beach to have a look at the sunset.
 
-![](/img/2023-01-12-avni-conference-goa/day-2/sunset.webp)<pre>Sunset</pre>
+![](/img/2023-01-12-avni-conference-goa/day-2/sunset.webp)
+
+_Sunset_
 
 The beauty captured through my eyes, can never be explained in the photo.
 

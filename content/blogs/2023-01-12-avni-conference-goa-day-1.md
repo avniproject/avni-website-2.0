@@ -18,9 +18,15 @@ This was the first ever Avni conference. It is a 5-day event with the entire Avn
 
 Nupoor and Mahalakshme from the Avni team had arrived the previous day, and were able to capture some glorious morning shots of the "Varca Le Palms" resort in Goa, which hosted the 2023 Avni conference.
 
-![](/img/2023-01-12-avni-conference-goa/day-1/varca-le-palms-day-1-shot-2.webp)<pre>Varca Le Palms, beach side seating. Picture Courtesy : Nupoor Khandelwal</pre>
+![](/img/2023-01-12-avni-conference-goa/day-1/varca-le-palms-day-1-shot-2.webp)
+
+_Varca Le Palms, beach side seating. Picture Courtesy : Nupoor Khandelwal_
+
 ----------------------------
-![](/img/2023-01-12-avni-conference-goa/day-1/varca-le-palms-day-1-shot-3.webp)<pre>Varca Le Palms, private beach. Picture Courtesy : Nupoor Khandelwal</pre>
+![](/img/2023-01-12-avni-conference-goa/day-1/varca-le-palms-day-1-shot-3.webp)
+
+_Varca Le Palms, private beach. Picture Courtesy : Nupoor Khandelwal_
+
 ----------------------------
 One of our team members, Utkarsh, arrived early in the morning at the resort having travelled overnight from his hometown in Gujarat.
 
@@ -28,9 +34,15 @@ One of our team members, Utkarsh, arrived early in the morning at the resort hav
 
 Rest of the team, including Achala, Sachin, Arjun, Vinay, Taqi, Beulah and myself converged at the "New Goa International Airport", also called the "Mopa" airport, having departed from our hometowns somewhere between late evening of the previous day and early morning of the same day. Avni team members arrived as separate batches at the Mopa airport between 10 and 11 AM. We then booked cabs through "Goa Miles" from the airport to the resort. And after a few small breaks en-route to shop for required medical and stationery supplies, we arrived at the resort at around 1 PM.
 
-![](/img/2023-01-12-avni-conference-goa/day-1/mopa-airport-1.webp)<pre>Mopa airport.</pre>
+![](/img/2023-01-12-avni-conference-goa/day-1/mopa-airport-1.webp)
+
+_Mopa airport._
+
 ----------------------------
-![](/img/2023-01-12-avni-conference-goa/day-1/mopa-airport-team-pic.webp)<pre>Group photo of few Avni team members on arrival at Mopa airport.</pre>
+![](/img/2023-01-12-avni-conference-goa/day-1/mopa-airport-team-pic.webp)
+
+_Group photo of few Avni team members on arrival at Mopa airport._
+
 ----------------------------
 
 ## Greetings and first impressions
@@ -39,22 +51,34 @@ The team spent some time greeting each other, some of whom were meeting each oth
 
 We played some indoor games like Table-Tennis, Carom and then had our first group lunch together at the restaurant.
 
-![](/img/2023-01-12-avni-conference-goa/day-1/varca-le-palms-lunch-indoor-games.webp)<pre>Varca Le Palms, indoor games. Picture Courtesy : Nupoor Khandelwal</pre>
+![](/img/2023-01-12-avni-conference-goa/day-1/varca-le-palms-lunch-indoor-games.webp)
+
+_Varca Le Palms, indoor games. Picture Courtesy : Nupoor Khandelwal_
+
 ----------------------------
 
 ## First work meeting
 
 Finally, at 3 PM, the whole Avni team of 10 members assembled at the conference room to start with our group discussions and activities. The first order of work was to finalize the schedule for January 15th and 16th, the 2 days on which Avni conference would be held.
 
-![](/img/2023-01-12-avni-conference-goa/day-1/varca-le-palms-first-group-discussion.webp)<pre>Varca Le Palms, first group discussion. Picture Courtesy : Nupoor Khandelwal</pre>
+![](/img/2023-01-12-avni-conference-goa/day-1/varca-le-palms-first-group-discussion.webp)
+
+_Varca Le Palms, first group discussion. Picture Courtesy : Nupoor Khandelwal_
+
 ----------------------------
 
 ## Beach fun
 It was almost 6 PM by the time we were done with that discussion, so we headed out to the beach to view the sun setting over the Arabian sea.
 
-![](/img/2023-01-12-avni-conference-goa/day-1/varca-beach-sunset-1.webp)<pre>Varca beach, beautiful sunset. Picture Courtesy : Sachin Kadam</pre>
+![](/img/2023-01-12-avni-conference-goa/day-1/varca-beach-sunset-1.webp)
+
+_Varca beach, beautiful sunset. Picture Courtesy : Sachin Kadam_
+
 ----------------------------
-![](/img/2023-01-12-avni-conference-goa/day-1/varca-beach-sunset-group-photo.webp)<pre>Varca Le Palms, Avni team group photo during sunset on the beach. Picture Courtesy : Nupoor Khandelwal</pre>
+![](/img/2023-01-12-avni-conference-goa/day-1/varca-beach-sunset-group-photo.webp)
+
+_Varca Le Palms, Avni team group photo during sunset on the beach. Picture Courtesy : Nupoor Khandelwal_
+
 ----------------------------
 
 ## Wrap-up
@@ -65,7 +89,10 @@ After a refreshing break, which involved a prank on one of our team-mates, we re
 Finally, we ended the night with a sumptuous dinner and a walk on the beach, whilst star-gazing and chit-chatting on various topics of interest.
 
 ----------------------------
-![](/img/2023-01-12-avni-conference-goa/day-1/varca-beach-sunset-2.webp)<pre>Varca Le Palms, sunset photo. Picture Courtesy : Nupoor Khandelwal</pre>
+![](/img/2023-01-12-avni-conference-goa/day-1/varca-beach-sunset-2.webp)
+
+_Varca Le Palms, sunset photo. Picture Courtesy : Nupoor Khandelwal_
+
 ----------------------------
 
 ### Read the other day blogs

@@ -20,14 +20,20 @@ tags:
 
 It was a meeting with users who were mainly from different tribal communities, in a remote village in Mayurbhanj district, Odisha. And we discussed sitting on the floor of a building in the midst of PMGSY(The Pradhan Mantri Gram Sadak Yojana) roads. Dry fields, narrow roads with cows, hens and goats blocking our car, kutcha homes, poor internet connectivity, bore wells, etc., etc., is the way to describe the place. Being from Bengaluru where roads generally are covered with cars, this was a different sight to eyes altogether.
 
-![](/img/2022-12-08-field-visit-APF/village_in_mayurbhanj_district.webp)<pre>A tribal remote village in Mayurbhanj district</pre>
+![](/img/2022-12-08-field-visit-APF/village_in_mayurbhanj_district.webp)
+
+_A tribal remote village in Mayurbhanj district_
+
 ----------------------------
 
 My day started at 9 am. I, a product engineer from Samanvay Research and Development Foundation, accompanied two other employees from Azim Premji Foundation(APF). APF had partnered with us for providing tech solution for their nutrition programme. We travelled to Mayurbhanj district where the Ekjut NGO office was located. APF had partnered with local NGOs of the state to implement welfare programmes on the ground. A 45 minute trip to the interiors of the Mayurbhanj district took us to the place where the actual users of our app were located. They were called POSHAN Sathi users. They use the Avni app to track nutritional status of children and pregnant women, to schedule future checkups in their homes, to refer high-risk children/pregnant women to hospitals etc.,
 
 On reaching there it was sad to hear demise of the mother of a 4 months child tracked in the app. We gathered and resolved the problems they were facing with the app by interacting with them. Employees of Ekjut and APF helped me understand their issues since most of them knew only Odia language. Being themselves not very tech-savvy users, their eyes brimmed with happiness when the issues they faced with the app were resolved.
 
-![](/img/2022-12-08-field-visit-APF/interaction_with_POSHAN_sathi_users.webp)<pre>Discussion with POSHAN Sathi users</pre>
+![](/img/2022-12-08-field-visit-APF/interaction_with_POSHAN_sathi_users.webp)
+
+_Discussion with POSHAN Sathi users_
+
 ----------------------------
 
 Social development sector is plagued with several issues. One of the main issues is the dearth of software developers. Shouldn’t the best things in this world be used for solving the worst problems on our planet? This makes me wonder how most of the best software developers join just the corporate sector and not the social impact sector which attempts to solve some of the worst issues plaguing our country like malnutrition, poverty, and many more. If we want to make our country a [Goldilocks](https://en.wikipedia.org/wiki/Goldilocks_principle) habitat for everyone, it requires joint effort. How can I not quote Gandhiji's Talisman here!

@@ -41,7 +41,9 @@ Last names are optional now. Mark "Last Name optional" on the subject type, and 
 #### Show and persist Custom Dashboard Filters
 You will now be able to see the filters that have been applied on CustomDashboard cards. These are also persisted across app relaunches, until the user effects a change manually or there is a change in the Dashboard filter configuration coming in as part of a sync.
 
-<video src="/img/2023-07-05-avni-release-announcement/customDashboardShowAndSave.mp4" width="500px" autoplay loop muted playsinline></video><pre>Show and persist Custom Dashboard filters</pre>
+<video src="/img/2023-07-05-avni-release-announcement/customDashboardShowAndSave.mp4" width="500px" autoplay loop muted playsinline></video>
+
+_Show and persist Custom Dashboard filters_
 
 ---------------------------------------------------------------------------
 ### What else is happening in Avni?

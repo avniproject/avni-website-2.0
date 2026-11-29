@@ -14,7 +14,10 @@ tags:
 ---
 On hearing the word _Goa_, what comes to your mind? Beaches? Night life? Portuguese colony? For me it is the Avni Jan 2023 sprint! Since that’s where I met my people. For the first three days in Goa, I worked with my colleagues preparing for the conference and understanding the different implementations for which Avni product is used. The next 2 days(Sunday and Monday) were packed with NGOs presentations, Avni feature walkthrough and roadmap, and ofcourse lots of fun!
 
-![](/img/2023-01-12-avni-conference-goa/common/avni-tshirt-group-photo.webp)<pre>Avni family in Avni t-shirts</pre>
+![](/img/2023-01-12-avni-conference-goa/common/avni-tshirt-group-photo.webp)
+
+_Avni family in Avni t-shirts_
+
 ----------------------------
 
 ### My takeaways from the sprint:
@@ -78,7 +81,10 @@ When I was working for the corporate sector, I was always confused about the uti
 I searched for light and in turn got the sun!
 </i></h5>
 
-![](/img/2023-01-12-avni-conference-goa/personal/mahalakshme_holding_sun.webp)<pre>At Baina beach. Picture Courtesy: One of the shacks worker</pre>
+![](/img/2023-01-12-avni-conference-goa/personal/mahalakshme_holding_sun.webp)
+
+_At Baina beach. Picture Courtesy: One of the shacks worker_
+
 ----------------------------
 
 <h5 align="center"><i>

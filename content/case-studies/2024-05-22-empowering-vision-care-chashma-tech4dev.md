@@ -34,19 +34,34 @@ In response, the project team revamped the patient flow and data collection proc
 Avni is an open-source platform for on-field service delivery and data collection. Designed for the development sector, Avni strengthens field capacity for non-profits and governments across sectors like health, water, education, and social welfare.
 
 <div style="width: 50%">
-    <img src="/img/2024-05-22-Empowering-vision-care-Chashma-tech4dev/avni-block-diagram.webp"><pre>**Avni Block Diagram**</pre>
+    <img src="/img/2024-05-22-Empowering-vision-care-Chashma-tech4dev/avni-block-diagram.webp">
+
+_**Avni Block Diagram**_
+
 </div>
 <div style="width: 50%">
-        <img src="/img/2024-05-22-Empowering-vision-care-Chashma-tech4dev/dashboard-patient-registration.webp"><pre>**Avni Mobile App Dashboard & Patient Registration**</pre>
+        <img src="/img/2024-05-22-Empowering-vision-care-Chashma-tech4dev/dashboard-patient-registration.webp">
+
+_**Avni Mobile App Dashboard & Patient Registration**_
+
 </div>
 <div style="width: 50%">
-        <img src="/img/2024-05-22-Empowering-vision-care-Chashma-tech4dev/dashboard-patient-registration.webp"><pre>**Avni Mobile App Dashboard & Patient Registration**</pre>
+        <img src="/img/2024-05-22-Empowering-vision-care-Chashma-tech4dev/dashboard-patient-registration.webp">
+
+_**Avni Mobile App Dashboard & Patient Registration**_
+
 </div>
 <div style="width: 50%">
-        <img src="/img/2024-05-22-Empowering-vision-care-Chashma-tech4dev/participation-gender-age-group.webp"><pre>**Patients Participation in the Eye-camp by Gender & Age-Group**</pre>
+        <img src="/img/2024-05-22-Empowering-vision-care-Chashma-tech4dev/participation-gender-age-group.webp">
+
+_**Patients Participation in the Eye-camp by Gender & Age-Group**_
+
 </div>
 <div style="width: 50%">
-        <img src="/img/2024-05-22-Empowering-vision-care-Chashma-tech4dev/percentage-of-student-need-eyeglasses.webp"><pre>**Patients Participation and Percentage of Adults and Students Need Eyeglasses**</pre>
+        <img src="/img/2024-05-22-Empowering-vision-care-Chashma-tech4dev/percentage-of-student-need-eyeglasses.webp">
+
+_**Patients Participation and Percentage of Adults and Students Need Eyeglasses**_
+
 </div>
 
 ## Impact

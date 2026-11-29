@@ -28,7 +28,10 @@ This is one of the most looked forward feature that we have been working on. In 
 - Creation of virtual groups and sending scheduled messages to the members of the group.
 - Viewing of scheduled and sent messages in subject profile of data entry app.
 
-![](/img/2023-02-13-avni-release-announcement/glific_sending_message.webp)<pre>Screen for scheduling message to groups</pre>
+![](/img/2023-02-13-avni-release-announcement/glific_sending_message.webp)
+
+_Screen for scheduling message to groups_
+
 ----------------------------
 
 <a href="https://avni.readme.io/docs/whatsapp-integration" target="_blank" rel="noopener noreferrer">Refer to the documentation here to learn more about the Whatsapp (Glific) integration feature</a> 

@@ -16,7 +16,9 @@ tags: []
 Now you can mark a Question group repeatable which allows user to repeat and fill same questions again. User can add the 
 same set of questions, or remove any set that is filled by mistake. [Read more about repeatable question group](https://avni.readme.io/docs/repeatable-question-group)
 
-<video src="/img/features/repeatable-question.mp4" autoplay loop muted playsinline></video><pre>Repeatable question group in mobile app</pre>
+<video src="/img/features/repeatable-question.mp4" autoplay loop muted playsinline></video>
+
+_Repeatable question group in mobile app_
 
 ---------------------------------------------------------------------------
 
@@ -34,7 +36,9 @@ Similar to subject data type now implementers can link encounters in the form us
 All the configurations related to how the encounter name should appear, and which encounter type to take 
 can be done while creating the concept. [Read more about the supported data types in avni](https://avni.readme.io/docs/concepts)
 
-![](/img/features/encounter-data-type.webp)<pre>Creating Encounter data type</pre>
+![](/img/features/encounter-data-type.webp)
+
+_Creating Encounter data type_
 
 ---------------------------------------------------------------------------
 
@@ -44,7 +48,9 @@ languages supported by an organisation. Right now you can also link a particular
 it'll show up in the mobile app. This is useful where more context is required for any question. 
 [Read here to know more about configuring the documentation](https://avni.readme.io/docs/documentation)
 
-![](/img/features/form-element-documentation.webp)<pre>Documentation linked to the form elements</pre>
+![](/img/features/form-element-documentation.webp)
+
+_Documentation linked to the form elements_
 
 ---------------------------------------------------------------------------
 

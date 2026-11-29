@@ -16,7 +16,9 @@ tags: []
 Now help text can be configured for the subject name. 
 This text will be useful in case subject name accepts a particular format.
 
-![](/img/features/Subject_type_help_text.webp)<pre>Configuring subject type to display name help text</pre>
+![](/img/features/Subject_type_help_text.webp)
+
+_Configuring subject type to display name help text_
 
 ---------------------------------------------------------------------------
 
@@ -26,9 +28,13 @@ This can be enabled by simply enabling "Allow profile picture" option in the sub
 Profile picture is shown in the subject dashboard and search result page. 
 This feature will be useful to distinguish the subjects having the same name.
 
-![](/img/features/Profile_pic_registration.webp)<pre>Uploading profile picture in registration</pre>
+![](/img/features/Profile_pic_registration.webp)
 
-![](/img/features/Profile_pic.webp)<pre>Subject dashboard</pre>
+_Uploading profile picture in registration_
+
+![](/img/features/Profile_pic.webp)
+
+_Subject dashboard_
 
 ---------------------------------------------------------------------------
 
