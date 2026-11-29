@@ -13,6 +13,7 @@ export default function CTASection() {
   return (
     <Section spacing="none" className="py-10 md:py-14 overflow-hidden">
       <Container>
+        <div className="max-w-6xl mx-auto">
         <div className="flex flex-col lg:flex-row items-center gap-8 md:gap-12 lg:gap-16">
           {/* Left Side - Team Image with Organic Blob Background */}
           <div className="relative flex-shrink-0 w-full max-w-[560px] lg:w-[500px] xl:w-[540px] aspect-[707/540]">
@@ -66,6 +67,7 @@ export default function CTASection() {
               </Link>
             </div>
           </div>
+        </div>
         </div>
       </Container>
     </Section>

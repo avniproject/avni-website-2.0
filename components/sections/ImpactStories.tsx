@@ -78,7 +78,7 @@ export default function ImpactStories({ stories }: { stories: ImpactStory[] }) {
         </div>
 
         {/* Story, with arrows to the previous and next sector */}
-        <div className="relative" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
+        <div className="relative max-w-6xl mx-auto" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
         <button onClick={() => go(-1)} aria-label="Previous story" className="hidden xl:flex absolute -left-14 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white shadow-md items-center justify-center text-[#0b2540] hover:text-[#2a7559]">
           <ChevronLeft size={20} />
         </button>
@@ -104,7 +104,7 @@ export default function ImpactStories({ stories }: { stories: ImpactStory[] }) {
           </div>
 
           {/* Content */}
-          <div className="w-full lg:w-auto lg:flex-1 lg:max-w-[538px] animate-slideIn">
+          <div className="w-full lg:w-auto lg:flex-1 animate-slideIn">
             <h3 className="font-anek font-bold text-2xl md:text-3xl lg:text-[32px] leading-tight text-[#0b2540] mb-4 md:mb-5 lg:mb-[20px]">
               {story.title}
             </h3>

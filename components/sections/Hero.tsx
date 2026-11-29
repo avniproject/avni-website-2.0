@@ -12,7 +12,7 @@ export default function Hero() {
   return (
     <section className="relative bg-[#fcfcfc] pt-[108px] md:pt-[120px] lg:pt-[140px]">
       <Container>
-      <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-16 py-12 md:py-16 lg:py-20 min-h-[calc(100vh-180px)]">
+      <div className="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-8 lg:gap-14 py-8 md:py-10 lg:py-12">
         {/* Hero Content */}
         <div className="w-full lg:w-1/2 order-2 lg:order-1">
           {/* Top badge */}

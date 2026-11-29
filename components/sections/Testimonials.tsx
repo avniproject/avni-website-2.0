@@ -24,8 +24,9 @@ export default function Testimonials() {
   const shown = testimonials.slice(0, TESTIMONIALS_SHOWN);
 
   return (
-    <Section spacing="none" bg="cream" className="pt-14 md:pt-16 pb-10 md:pb-12">
+    <Section spacing="none" bg="butter" className="pt-14 md:pt-16 pb-10 md:pb-12">
       <Container>
+        <div className="max-w-6xl mx-auto">
         <div className="text-center mb-10 md:mb-14">
           <p className="font-anek font-semibold tracking-wide text-xs md:text-sm leading-tight text-[#B8481F] uppercase mb-3">
             IN THEIR WORDS
@@ -71,6 +72,7 @@ export default function Testimonials() {
               </Link>
             </figure>
           ))}
+        </div>
         </div>
       </Container>
     </Section>

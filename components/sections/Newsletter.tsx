@@ -12,14 +12,14 @@ export default function Newsletter() {
   };
 
   return (
-    <section className="py-[80px] px-[92px] bg-[#F5F5F5]">
+    <section className="py-12 md:py-16 px-4 bg-[#F4F3FC]">
       <div className="max-w-[1440px] mx-auto">
         <div className="text-center max-w-[800px] mx-auto">
-          <h2 className="font-anek font-bold text-[40px] leading-[48px] text-[#0b2540] mb-[16px]">
+          <h2 className="font-anek font-bold text-3xl md:text-[40px] leading-tight text-[#0b2540] mb-[16px]">
             Stay Connected With Avni
           </h2>
           <p className="font-noto text-[16px] leading-[24px] text-[#000000] mb-[32px]">
-            Get the latest updates, releases, and event news in your inbox.<br />
+            Get the latest updates, releases, and event news in your inbox.<br className="hidden sm:block" />{" "}
             Join to engage with the growing Avni community.
           </p>
           <form onSubmit={handleSubmit} className="flex gap-[16px] justify-center items-center">

@@ -12,7 +12,7 @@ import { ReactNode } from 'react';
 
 interface SectionProps {
   children: ReactNode;
-  bg?: 'white' | 'gray' | 'dark' | 'primary' | 'cream' | 'lavender';
+  bg?: 'white' | 'gray' | 'dark' | 'primary' | 'cream' | 'lavender' | 'sky' | 'butter';
   spacing?: 'none' | 'sm' | 'md' | 'lg' | 'xl';
   className?: string;
 }
@@ -24,6 +24,8 @@ const bgClasses = {
   primary: 'bg-[#fcfcfc]',
   cream: 'bg-[#FFF8F0]',
   lavender: 'bg-[#F4F3FC]',
+  sky: 'bg-[#EEF5FA]',
+  butter: 'bg-[#FFFAEA]',
 };
 
 const spacingClasses = {

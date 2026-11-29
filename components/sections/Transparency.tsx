@@ -43,7 +43,7 @@ export default function Transparency() {
           </div>
 
           {/* A real public dashboard: Shelter Associates, from their Avni data */}
-          <figure className="rounded-3xl bg-gradient-to-br from-[#FFEBDD] to-[#FFF7E0] p-6 md:p-8">
+          <figure className="rounded-3xl bg-[#E7F3EC] p-6 md:p-8">
             <div className="relative rounded-xl bg-white shadow-xl overflow-hidden border border-[#EAECF0]">
               <div className="flex items-center gap-1.5 px-3 py-2 bg-[#F2F4F7] border-b border-[#EAECF0]">
                 <span className="w-2 h-2 rounded-full bg-[#F97066]" /><span className="w-2 h-2 rounded-full bg-[#FDB022]" /><span className="w-2 h-2 rounded-full bg-[#32D583]" />
