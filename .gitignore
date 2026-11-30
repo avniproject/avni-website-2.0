@@ -118,6 +118,8 @@ figma-data-*.json
 *.raw
 *.mov
 *.mp4
+# ...but keep the videos the site serves
+!public/**/*.mp4
 *.avi
 
 # Database files (if any)
