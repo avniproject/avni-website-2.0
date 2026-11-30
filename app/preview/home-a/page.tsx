@@ -14,6 +14,7 @@ import Footer from '@/components/layout/Footer';
 import TrustedBy from '@/components/sections/TrustedBy';
 import BookDemoLink from '@/components/ui/BookDemoLink';
 import FadeIn from '@/components/ui/FadeIn';
+import PreviewNote from '@/components/preview/PreviewNote';
 import { getAllCaseStudies } from '@/lib/markdown';
 import { testimonials } from '@/data/testimonials';
 
@@ -277,6 +278,7 @@ export default async function HomePreviewA() {
         </section>
       </main>
       <Footer />
+      <PreviewNote name="Preview A" idea="Leads with who Avni is for (frontline teams at NGOs), beside a field photo, then how it works with real screens." />
     </>
   );
 }

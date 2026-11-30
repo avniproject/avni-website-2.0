@@ -15,6 +15,7 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import BookDemoLink from '@/components/ui/BookDemoLink';
 import FadeIn from '@/components/ui/FadeIn';
+import PreviewNote from '@/components/preview/PreviewNote';
 import { getAllCaseStudies } from '@/lib/markdown';
 import { testimonials } from '@/data/testimonials';
 import { partners } from '@/data';
@@ -278,6 +279,7 @@ export default async function HomePreviewB() {
         </section>
       </main>
       <Footer />
+      <PreviewNote name="Preview B (recommended)" idea="Leads with the promise for all three roles, then real Avni screens in the order the work happens, proof, and three ways to start." />
     </>
   );
 }
