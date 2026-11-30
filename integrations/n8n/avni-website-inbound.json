@@ -1,0 +1,511 @@
+{
+  "name": "Avni website: inbound requests to Notion and Mailchimp",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "avni-inbound",
+        "responseMode": "onReceived",
+        "options": {
+          "allowedOrigins": "*"
+        }
+      },
+      "name": "Website forms",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "avni-inbound"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "loose"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "valid-email",
+              "leftValue": "={{ $json.body.email }}",
+              "rightValue": "@",
+              "operator": {
+                "type": "string",
+                "operation": "contains"
+              }
+            },
+            {
+              "id": "known-type",
+              "leftValue": "={{ ['contact','newsletter','signup'].includes($json.body.type) }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "Looks valid?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "Website request-0",
+              "name": "type",
+              "value": "={{ $json.body.type }}",
+              "type": "string"
+            },
+            {
+              "id": "Website request-1",
+              "name": "name",
+              "value": "={{ $json.body.name || '' }}",
+              "type": "string"
+            },
+            {
+              "id": "Website request-2",
+              "name": "email",
+              "value": "={{ ($json.body.email || '').trim().toLowerCase() }}",
+              "type": "string"
+            },
+            {
+              "id": "Website request-3",
+              "name": "phone",
+              "value": "={{ $json.body.phone || '' }}",
+              "type": "string"
+            },
+            {
+              "id": "Website request-4",
+              "name": "organisation",
+              "value": "={{ $json.body.organisation || '' }}",
+              "type": "string"
+            },
+            {
+              "id": "Website request-5",
+              "name": "sector",
+              "value": "={{ $json.body.sector || '' }}",
+              "type": "string"
+            },
+            {
+              "id": "Website request-6",
+              "name": "country",
+              "value": "={{ $json.body.country || '' }}",
+              "type": "string"
+            },
+            {
+              "id": "Website request-7",
+              "name": "message",
+              "value": "={{ $json.body.message || '' }}",
+              "type": "string"
+            },
+            {
+              "id": "Website request-8",
+              "name": "page",
+              "value": "={{ $json.body.page || '' }}",
+              "type": "string"
+            },
+            {
+              "id": "Website request-9",
+              "name": "newsletter",
+              "value": "={{ $json.body.newsletter === true }}",
+              "type": "boolean"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "Website request",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "events": [
+          "invitee.created"
+        ]
+      },
+      "name": "Demo booked (Calendly)",
+      "type": "n8n-nodes-base.calendlyTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        260
+      ],
+      "webhookId": "avni-calendly",
+      "credentials": {
+        "calendlyApi": {
+          "id": "",
+          "name": "Calendly – set me"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "Demo booking-0",
+              "name": "type",
+              "value": "demo",
+              "type": "string"
+            },
+            {
+              "id": "Demo booking-1",
+              "name": "name",
+              "value": "={{ $json.payload.name }}",
+              "type": "string"
+            },
+            {
+              "id": "Demo booking-2",
+              "name": "email",
+              "value": "={{ ($json.payload.email || '').trim().toLowerCase() }}",
+              "type": "string"
+            },
+            {
+              "id": "Demo booking-3",
+              "name": "phone",
+              "value": "={{ $json.payload.text_reminder_number || '' }}",
+              "type": "string"
+            },
+            {
+              "id": "Demo booking-4",
+              "name": "organisation",
+              "value": "",
+              "type": "string"
+            },
+            {
+              "id": "Demo booking-5",
+              "name": "sector",
+              "value": "",
+              "type": "string"
+            },
+            {
+              "id": "Demo booking-6",
+              "name": "country",
+              "value": "",
+              "type": "string"
+            },
+            {
+              "id": "Demo booking-7",
+              "name": "message",
+              "value": "={{ 'Demo on ' + DateTime.fromISO($json.payload.scheduled_event.start_time).setZone('Asia/Kolkata').toFormat('d LLL yyyy, h:mm a') + ' IST' + ($json.payload.questions_and_answers || []).map(q => '\\n' + q.question + ': ' + q.answer).join('') }}",
+              "type": "string"
+            },
+            {
+              "id": "Demo booking-8",
+              "name": "page",
+              "value": "={{ $json.payload.uri || '' }}",
+              "type": "string"
+            },
+            {
+              "id": "Demo booking-9",
+              "name": "newsletter",
+              "value": false,
+              "type": "boolean"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "Demo booking",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        440,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "databasePage",
+        "databaseId": {
+          "__rl": true,
+          "mode": "url",
+          "value": "PASTE_NOTION_DATABASE_URL"
+        },
+        "title": "={{ $json.organisation || $json.name || $json.email }}",
+        "propertiesUi": {
+          "propertyValues": [
+            {
+              "key": "Type|select",
+              "selectValue": "={{ {contact:'Contact form',newsletter:'Newsletter',signup:'Trial sign-up',demo:'Demo booked'}[$json.type] }}"
+            },
+            {
+              "key": "Status|select",
+              "selectValue": "New"
+            },
+            {
+              "key": "Contact name|rich_text",
+              "textContent": "={{ $json.name }}"
+            },
+            {
+              "key": "Email|email",
+              "emailValue": "={{ $json.email }}"
+            },
+            {
+              "key": "Phone|phone_number",
+              "phoneValue": "={{ $json.phone }}"
+            },
+            {
+              "key": "Sector|rich_text",
+              "textContent": "={{ $json.sector }}"
+            },
+            {
+              "key": "Country|rich_text",
+              "textContent": "={{ $json.country }}"
+            },
+            {
+              "key": "Message|rich_text",
+              "textContent": "={{ $json.message }}"
+            },
+            {
+              "key": "Source page|url",
+              "urlValue": "={{ $json.page }}"
+            },
+            {
+              "key": "Newsletter|checkbox",
+              "checkboxValue": "={{ $json.newsletter }}"
+            },
+            {
+              "key": "Received|date",
+              "date": "={{ $now.toISO() }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "Add row in Notion",
+      "type": "n8n-nodes-base.notion",
+      "typeVersion": 2.2,
+      "position": [
+        700,
+        0
+      ],
+      "credentials": {
+        "notionApi": {
+          "id": "",
+          "name": "Notion – set me"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "typeValidation": "loose"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "agreed",
+              "leftValue": "={{ $json.newsletter }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "name": "Agreed to news?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        700,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "action": "hash",
+        "type": "MD5",
+        "value": "={{ $json.email }}",
+        "dataPropertyName": "emailHash"
+      },
+      "name": "Mailchimp member id",
+      "type": "n8n-nodes-base.crypto",
+      "typeVersion": 1,
+      "position": [
+        920,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "PUT",
+        "url": "=https://MAILCHIMP_DC.api.mailchimp.com/3.0/lists/MAILCHIMP_AUDIENCE_ID/members/{{ $json.emailHash }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "mailchimpApi",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ email_address: $json.email, status_if_new: 'subscribed', merge_fields: { FNAME: ($json.name || '').split(' ')[0], LNAME: ($json.name || '').split(' ').slice(1).join(' ') } }) }}",
+        "options": {}
+      },
+      "name": "Add to Mailchimp",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1140,
+        200
+      ],
+      "credentials": {
+        "mailchimpApi": {
+          "id": "",
+          "name": "Mailchimp – set me"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://MAILCHIMP_DC.api.mailchimp.com/3.0/lists/MAILCHIMP_AUDIENCE_ID/members/{{ $('Mailchimp member id').item.json.emailHash }}/tags",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "mailchimpApi",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ tags: [{ name: 'Website: ' + $('Mailchimp member id').item.json.type, status: 'active' }] }) }}",
+        "options": {}
+      },
+      "name": "Tag in Mailchimp",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1360,
+        200
+      ],
+      "credentials": {
+        "mailchimpApi": {
+          "id": "",
+          "name": "Mailchimp – set me"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Website forms": {
+      "main": [
+        [
+          {
+            "node": "Looks valid?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Looks valid?": {
+      "main": [
+        [
+          {
+            "node": "Website request",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Website request": {
+      "main": [
+        [
+          {
+            "node": "Add row in Notion",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Agreed to news?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo booked (Calendly)": {
+      "main": [
+        [
+          {
+            "node": "Demo booking",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo booking": {
+      "main": [
+        [
+          {
+            "node": "Add row in Notion",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Agreed to news?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Agreed to news?": {
+      "main": [
+        [
+          {
+            "node": "Mailchimp member id",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "Mailchimp member id": {
+      "main": [
+        [
+          {
+            "node": "Add to Mailchimp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Add to Mailchimp": {
+      "main": [
+        [
+          {
+            "node": "Tag in Mailchimp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

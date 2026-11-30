@@ -7,6 +7,7 @@
 
 import { useState, FormEvent } from 'react';
 import Link from 'next/link';
+import { sendInbound } from '@/lib/inbound';
 import dynamic from 'next/dynamic';
 import 'react-phone-number-input/style.css';
 
@@ -189,6 +190,18 @@ export default function SignupForm() {
 
       if (response.ok) {
         setStatus('success');
+        // A copy for the bizdev Notion database (and Mailchimp, if they agreed); doesn't block sign-up
+        void sendInbound({
+          type: 'signup',
+          name: webhookData.name,
+          email: formData.email,
+          phone: webhookData.phone,
+          organisation: formData.organisationName,
+          sector: formData.sector === 'Other' && formData.otherSector ? formData.otherSector : formData.sector,
+          country,
+          message: formData.sourceOfSignup ? `Heard about Avni from: ${formData.sourceOfSignup}` : '',
+          newsletter: marketingConsent,
+        });
         // Set cookie to prevent duplicate submissions
         document.cookie = `avni_signup_${formData.email}=true; max-age=86400; path=/`;
       } else {

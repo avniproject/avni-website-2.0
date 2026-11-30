@@ -1,14 +1,16 @@
 /**
  * Contact Form
  * Sent through Netlify Forms, like the old site's contact form, so messages keep reaching
- * the same inbox. Netlify finds the form from public/__forms.html when the site deploys;
- * keep the field names there in step with this form. Submitting only works on Netlify.
+ * the same inbox, and to the inbound-requests flow (lib/inbound.ts) for the bizdev Notion
+ * database. Netlify finds the form from public/__forms.html when the site deploys;
+ * keep the field names there in step with this form. Netlify Forms only work on Netlify.
  */
 
 'use client';
 
 import { FormEvent, useEffect, useRef, useState } from 'react';
 import { CheckCircle2 } from 'lucide-react';
+import { sendInbound } from '@/lib/inbound';
 
 const FORM_NAME = 'contact';
 
@@ -33,16 +35,31 @@ export default function ContactForm() {
     event.preventDefault();
     const form = event.currentTarget;
     setStatus('sending');
-    try {
-      const response = await fetch('/__forms.html', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString(),
-      });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const data = new FormData(form);
+    const field = (name: string) => String(data.get(name) ?? '').trim();
+    // A filled spam trap means a bot: skip the inbound copy, let Netlify's filter handle the rest
+    const toInbound = field('bot-field')
+      ? Promise.resolve(false)
+      : sendInbound({
+          type: 'contact',
+          name: field('name'),
+          email: field('email'),
+          phone: field('phone'),
+          organisation: field('organisation'),
+          message: field('message'),
+          newsletter: data.get('newsletter') === 'yes',
+        });
+    const toNetlify = fetch('/__forms.html', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams(data as unknown as Record<string, string>).toString(),
+    }).then((response) => response.ok, () => false);
+    // Sent if either copy got through
+    const [netlifyOk, inboundOk] = await Promise.all([toNetlify, toInbound]);
+    if (netlifyOk || inboundOk) {
       form.reset();
       setStatus('sent');
-    } catch {
+    } else {
       setStatus('error');
     }
   };
@@ -91,6 +108,11 @@ export default function ContactForm() {
         <label htmlFor="contact-message" className={labelClass}>Message *</label>
         <textarea ref={messageRef} id="contact-message" name="message" required rows={6} maxLength={6000} className={inputClass} placeholder="Tell us about your programme and how we can help" />
       </div>
+
+      <label className="flex items-start gap-3 cursor-pointer">
+        <input type="checkbox" name="newsletter" value="yes" className="mt-1 w-4 h-4 accent-[#419372]" />
+        <span className="font-noto text-sm text-[#475467]">Send me occasional Avni news: releases, events and stories from the field.</span>
+      </label>
 
       {status === 'error' && (
         <p className="font-noto text-sm text-red-600">
