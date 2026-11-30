@@ -21,7 +21,7 @@ export interface Plan {
   bestFor: string;
   price: string;
   priceNote: string;
-  cta: { label: string; href: string };
+  cta: { label: string; href: string }; // href 'demo' opens the Calendly demo booking
   features: PlanFeature[];
   hostingTitle: string;
   hosting: HostingPrice[];
@@ -36,7 +36,7 @@ export const plans: Plan[] = [
     bestFor: 'Simple projects: fewer than 5 forms with straightforward rules',
     price: 'Free',
     priceNote: 'No setup fee',
-    cta: { label: 'Try for Free', href: '/signup' },
+    cta: { label: 'Get started', href: '/signup' },
     features: [
       { label: 'Build it yourself', detail: 'Create your app and reports on the Avni low-code platform' },
       { label: 'Community support', detail: 'Get help from the online Avni community' },
@@ -55,7 +55,7 @@ export const plans: Plan[] = [
     bestFor: 'Simple projects, with training so your team starts strong',
     price: '₹40,000',
     priceNote: 'One-time',
-    cta: { label: 'Sign Up', href: '/signup' },
+    cta: { label: 'Get started', href: '/signup' },
     features: [
       { label: 'Live training', detail: '12 hours of hands-on training on the Avni low-code platform' },
       { label: 'Consulting support', detail: '8 hours of expert help over the following month' },
@@ -75,7 +75,7 @@ export const plans: Plan[] = [
     bestFor: 'Complex programmes, or teams without time to build',
     price: 'Custom quote',
     priceNote: 'Based on your programme',
-    cta: { label: 'Talk to Us', href: '/contact' },
+    cta: { label: 'Book a demo', href: 'demo' },
     features: [
       { label: 'Built for you', detail: 'We configure Avni to your programme’s needs' },
       { label: 'Migration and integration', detail: 'Move from your existing system, or connect Avni to other systems' },

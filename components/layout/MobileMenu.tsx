@@ -226,14 +226,14 @@ export default function MobileMenu({ isOpen, onToggle }: MobileMenuProps) {
                     onClick={handleCloseAll}
                     className="block w-full py-3 text-center font-anek font-semibold text-base text-white bg-[#419372] rounded-full hover:bg-[#357a5e] transition-all shadow-md"
                   >
-                    Sign Up for Free Trial
+                    Get started
                   </Link>
                   
                   <BookDemoLink
                     onClick={handleCloseAll}
                     className="block w-full py-3 text-center font-anek font-semibold text-base text-[#419372] border-2 border-[#419372] rounded-full hover:bg-[#419372] hover:text-white transition-all"
                   >
-                    Request a Demo
+                    Book a demo
                   </BookDemoLink>
                   
                   <Link

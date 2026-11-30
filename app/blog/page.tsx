@@ -90,12 +90,12 @@ export default async function BlogPage() {
                   href="/signup"
                   className="px-8 py-3 bg-[#419372] text-white rounded-full font-anek font-medium text-base hover:bg-[#357a5e] transition-colors"
                 >
-                  Start Free Trial
+                  Get started
                 </a>
                 <BookDemoLink
                   className="px-8 py-3 border-2 border-[#419372] text-[#419372] rounded-full font-anek font-medium text-base hover:bg-[#419372] hover:text-white transition-colors"
                 >
-                  Schedule a Demo
+                  Book a demo
                 </BookDemoLink>
               </div>
             </div>

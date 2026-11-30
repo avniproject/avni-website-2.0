@@ -173,22 +173,22 @@ export default function Header() {
         {/* Separator */}
         <span className="font-anek text-[16px] text-[#0b2540]">|</span>
 
-        {/* Sign up */}
+        {/* Get started */}
         <div>
           <Link
             href="/signup"
             className="font-anek font-medium text-[16px] leading-[40px] text-[#0b2540] hover:text-primary transition-colors"
           >
-            Sign up
+            Get started
           </Link>
         </div>
 
-        {/* Request Demo Button */}
+        {/* Book a demo */}
         <div>
           <BookDemoLink
             className="flex items-center justify-center w-[142px] h-[36px] border-2 border-primary rounded-[28px] font-anek font-medium text-[16px] leading-[16px] text-primary hover:bg-primary hover:text-white transition-all"
           >
-            Request a Demo
+            Book a demo
           </BookDemoLink>
         </div>
         </div>

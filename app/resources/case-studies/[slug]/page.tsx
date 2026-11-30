@@ -239,13 +239,13 @@ export default async function CaseStudyPage({
                   href="/signup"
                   className="px-8 py-3 bg-white text-[#419372] font-anek font-medium rounded-full hover:bg-gray-100 transition-colors"
                 >
-                  Start Free Trial
+                  Get started
                 </Link>
                 <Link
                   href="/resources/case-studies"
                   className="px-8 py-3 border-2 border-white text-white font-anek font-medium rounded-full hover:bg-white hover:text-[#419372] transition-colors"
                 >
-                  View More Case Studies
+                  More case studies
                 </Link>
               </div>
             </div>

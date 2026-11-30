@@ -9,11 +9,11 @@ import Footer from '@/components/layout/Footer';
 import SignupForm from '@/components/signup/SignupForm';
 
 export const metadata: Metadata = {
-  title: 'Sign Up - Start Your Free Trial | Avni',
+  title: 'Get Started with Avni',
   description: 'Start your 30-day free trial with Avni. Join organizations worldwide using Avni to digitize field operations and create impact.',
   keywords: ['signup', 'free trial', 'register', 'get started', 'avni', 'ngo software'],
   openGraph: {
-    title: 'Sign Up - Start Your Free Trial | Avni',
+    title: 'Get Started with Avni',
     description: 'Start your 30-day free trial with Avni. Join organizations worldwide using Avni to digitize field operations and create impact.',
     type: 'website',
   },

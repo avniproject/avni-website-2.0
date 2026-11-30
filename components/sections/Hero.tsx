@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Play } from "lucide-react";
 import { VideoModal } from "@/components/ui";
+import BookDemoLink from "@/components/ui/BookDemoLink";
 import Container from "@/components/ui/Container";
 
 export default function Hero() {
@@ -44,14 +45,13 @@ export default function Hero() {
               href="/signup"
               className="flex items-center justify-center w-full sm:w-auto px-6 md:px-8 h-12 md:h-[48px] bg-[#419372] text-[#f6f9fb] rounded-[20px] font-anek font-medium text-sm md:text-base hover:bg-[#419372]/90 transition-all"
             >
-              Sign Up for Free Trial
+              Get started
             </Link>
-            <Link
-              href="/about"
+            <BookDemoLink
               className="flex items-center justify-center w-full sm:w-auto px-6 md:px-8 h-12 md:h-[48px] border-2 border-[#419372] text-[#419372] rounded-[20px] font-anek font-medium text-sm md:text-base hover:bg-[#419372] hover:text-white transition-all"
             >
-              Is Avni Right For You?
-            </Link>
+              Book a demo
+            </BookDemoLink>
           </div>
           
           {/* Divider Line */}
@@ -116,7 +116,7 @@ export default function Hero() {
         videoId="Xt9EUNXKfWI"
         title="Transforming Field Work for NGOs"
         description="See how Avni is empowering NGOs across India with simple, sustainable digital tools. Watch real stories of impact from our partners working in education, healthcare, and community development."
-        ctaText="Start Your Free Trial"
+        ctaText="Get started"
         ctaLink="/signup"
       />
     </section>

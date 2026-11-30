@@ -52,19 +52,13 @@ export default function CTASection() {
                 href="/signup"
                 className="px-6 md:px-8 py-3 md:py-3.5 bg-[#419372] text-white rounded-full font-anek font-semibold text-sm md:text-base leading-tight hover:bg-[#357a5e] transition-all text-center"
               >
-                Sign Up for Free Trial
+                Get started
               </Link>
               <BookDemoLink
                 className="px-6 md:px-8 py-3 md:py-3.5 border-2 border-[#419372] text-[#419372] rounded-full font-anek font-semibold text-sm md:text-base leading-tight hover:bg-[#419372] hover:text-white transition-all text-center"
               >
-                Book A Demo
+                Book a demo
               </BookDemoLink>
-              <Link
-                href="/contact"
-                className="px-6 md:px-8 py-3 md:py-3.5 border-2 border-[#419372] text-[#419372] rounded-full font-anek font-semibold text-sm md:text-base leading-tight hover:bg-[#419372] hover:text-white transition-all text-center"
-              >
-                Contact Sales
-              </Link>
             </div>
           </div>
         </div>

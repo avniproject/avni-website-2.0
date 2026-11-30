@@ -114,9 +114,13 @@ export default function PricingPage() {
                   <p className="font-noto text-sm text-[#475467] min-h-[40px] mb-5">{plan.bestFor}</p>
                   <p className="font-anek font-bold text-4xl text-[#0b2540]">{plan.price}</p>
                   <p className="font-noto text-sm text-[#667085] mb-6">{plan.priceNote}</p>
-                  <Link href={plan.cta.href} className={`${plan.badge ? primaryButton : secondaryButton} w-full mb-8`}>
-                    {plan.cta.label}
-                  </Link>
+                  {plan.cta.href === 'demo' ? (
+                    <BookDemoLink className={`${plan.badge ? primaryButton : secondaryButton} w-full mb-8`}>{plan.cta.label}</BookDemoLink>
+                  ) : (
+                    <Link href={plan.cta.href} className={`${plan.badge ? primaryButton : secondaryButton} w-full mb-8`}>
+                      {plan.cta.label}
+                    </Link>
+                  )}
 
                   <p className="font-anek font-semibold text-sm uppercase tracking-wider text-[#667085] mb-3">What you get</p>
                   <ul className="space-y-3 mb-8">
@@ -177,10 +181,7 @@ export default function PricingPage() {
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-3 flex-shrink-0">
-                <BookDemoLink className={primaryButton}>Book a Demo</BookDemoLink>
-                <Link href="/contact" className="inline-flex items-center justify-center px-8 py-3 border-2 border-white text-white rounded-full font-anek font-semibold text-base hover:bg-white hover:text-[#0b2540] transition-colors">
-                  Contact Us
-                </Link>
+                <BookDemoLink className={primaryButton}>Book a demo</BookDemoLink>
               </div>
             </div>
           </Container>

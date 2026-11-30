@@ -25,7 +25,7 @@ export function VideoModal({
   videoId,
   title = "Watch Our Story",
   description = "See how Avni is transforming field work for NGOs across India, empowering communities and driving real impact.",
-  ctaText = "Start Your Free Trial",
+  ctaText = "Get started",
   ctaLink = "/signup",
 }: VideoModalProps) {
   // Close on Escape key

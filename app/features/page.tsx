@@ -103,10 +103,10 @@ export default function FeaturesPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
                 <BookDemoLink className="inline-flex items-center justify-center px-8 py-3 bg-[#419372] text-white rounded-full font-anek font-semibold text-base hover:bg-[#357a5e] transition-colors">
-                  Book a Demo
+                  Book a demo
                 </BookDemoLink>
                 <Link href="/signup" className="inline-flex items-center justify-center px-8 py-3 border-2 border-[#419372] text-[#2a7559] rounded-full font-anek font-semibold text-base hover:bg-[#419372] hover:text-white transition-colors">
-                  Try for Free
+                  Get started
                 </Link>
               </div>
               <div className="flex flex-wrap justify-center gap-x-8 gap-y-2 font-noto text-sm">

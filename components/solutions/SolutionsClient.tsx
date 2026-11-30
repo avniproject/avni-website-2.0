@@ -195,7 +195,7 @@ export default function SolutionsClient({ caseStudies }: { caseStudies: Record<s
                       </p>
                     </div>
                     <span className="inline-flex items-center px-6 py-2.5 bg-[#419372] text-white rounded-full font-anek font-semibold text-[15px] group-hover:bg-[#357a5e] transition-colors">
-                      Book a Demo
+                      Book a demo
                     </span>
                   </BookDemoLink>
                 </div>

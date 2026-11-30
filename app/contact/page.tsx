@@ -88,7 +88,7 @@ export default function ContactPage() {
                     <h3 className="font-anek font-semibold text-lg text-[#0b2540]">See Avni in action</h3>
                     <p className="font-noto text-sm text-[#475467] mb-3">Book a one-hour demo and discussion with our team</p>
                     <BookDemoLink className="inline-flex items-center px-5 py-2 bg-[#419372] text-white rounded-full font-anek font-medium text-sm hover:bg-[#357a5e] transition-colors">
-                      Book a Demo
+                      Book a demo
                     </BookDemoLink>
                   </div>
                 </div>

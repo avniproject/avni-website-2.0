@@ -4,7 +4,6 @@
  */
 
 import { Metadata } from 'next';
-import Link from 'next/link';
 import { MessageCircle } from 'lucide-react';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
@@ -57,15 +56,12 @@ export default function FaqPage() {
                 <p className="font-noto text-base text-[#475467] mb-6">
                   Ask the community on{' '}
                   <a href="https://discord.gg/4pcgcQW8pk" target="_blank" rel="noopener noreferrer" className="font-medium text-[#2a7559] underline underline-offset-2">Discord</a>
-                  , or talk to our team.
+                  , or book a call with our team.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 justify-center">
                   <BookDemoLink className="inline-flex items-center justify-center px-8 py-3 bg-[#419372] text-white rounded-full font-anek font-semibold text-base hover:bg-[#357a5e] transition-colors">
-                    Book a Demo
+                    Book a demo
                   </BookDemoLink>
-                  <Link href="/contact" className="inline-flex items-center justify-center px-8 py-3 border-2 border-[#419372] text-[#2a7559] rounded-full font-anek font-semibold text-base hover:bg-[#419372] hover:text-white transition-colors">
-                    Contact Us
-                  </Link>
                 </div>
               </div>
             </div>
