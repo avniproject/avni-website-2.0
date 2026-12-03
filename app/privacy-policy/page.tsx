@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     description: 'Learn how Avni collects, uses, and protects your personal information.',
     type: 'website',
   },
+  alternates: { canonical: '/privacy-policy/' },
 };
 
 export default function PrivacyPolicyPage() {

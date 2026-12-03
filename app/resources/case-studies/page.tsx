@@ -21,6 +21,7 @@ export const metadata: Metadata = {
     description: 'Discover how NGOs use Avni to digitize field operations and scale impact.',
     url: '/resources/case-studies',
   },
+  alternates: { canonical: '/resources/case-studies/' },
 };
 
 export default async function CaseStudiesPage() {

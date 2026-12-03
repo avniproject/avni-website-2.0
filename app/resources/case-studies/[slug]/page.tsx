@@ -44,6 +44,7 @@ export async function generateMetadata({
     title: `${frontmatter.title} - Avni Case Study`,
     description: frontmatter.description,
     keywords: frontmatter.tags || [frontmatter.sector, 'case study', 'NGO', 'digital transformation'],
+    alternates: { canonical: `/resources/case-studies/${slug}/` },
     openGraph: {
       title: frontmatter.title,
       description: frontmatter.description,

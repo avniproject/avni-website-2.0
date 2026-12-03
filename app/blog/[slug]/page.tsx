@@ -34,6 +34,7 @@ export async function generateMetadata({
     title: `${blog.frontmatter.title} - Avni Blog`,
     description: blog.frontmatter.description,
     keywords: blog.frontmatter.tags || [],
+    alternates: { canonical: `/blog/${blog.slug}/` },
     openGraph: {
       title: blog.frontmatter.title,
       description: blog.frontmatter.description,

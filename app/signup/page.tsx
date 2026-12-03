@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     description: 'Start your 30-day free trial with Avni. Join organizations worldwide using Avni to digitize field operations and create impact.',
     type: 'website',
   },
+  alternates: { canonical: '/signup/' },
 };
 
 export default function SignupPage() {

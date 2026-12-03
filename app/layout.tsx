@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from 'next';
 import { Anek_Latin, Noto_Sans } from "next/font/google";
 import "./globals.css";
 import { WebVitals } from "./web-vitals";
@@ -22,6 +22,14 @@ const notoSans = Noto_Sans({
   adjustFontFallback: true,
   weight: ["400", "500"],
 });
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  minimumScale: 1,
+  viewportFit: 'cover',
+  themeColor: '#419372',
+};
 
 export const metadata: Metadata = {
   title: {
@@ -49,9 +57,6 @@ export const metadata: Metadata = {
     icon: '/logos/avni-logo.png',
     apple: '/logos/avni-logo.png',
   },
-  alternates: {
-    canonical: '/',
-  },
   openGraph: {
     title: "Avni - Field Data Collection & Monitoring Platform",
     description: "Digitize your field work with Avni - a powerful platform for case management, reporting, and mobile data collection.",
@@ -74,9 +79,6 @@ export const metadata: Metadata = {
     description: "Digitize your field work with Avni - a powerful platform for case management, reporting, and mobile data collection.",
     images: ['/og-image.jpg'],
   },
-  verification: {
-    google: 'verification-pending',
-  },
 };
 
 export default function RootLayout({
@@ -87,15 +89,6 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${anekLatin.variable} ${notoSans.variable}`}>
       <head>
-        {/* SEO Meta Tags */}
-        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-        <meta name="googlebot" content="index, follow" />
-        <meta name="bingbot" content="index, follow" />
-        <meta name="language" content="English" />
-        <meta name="revisit-after" content="7 days" />
-        <meta name="author" content="Avni" />
-        <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-        
         {/* Critical inline CSS for above-the-fold content */}
         <style dangerouslySetInnerHTML={{__html: `
           body{margin:0;font-family:system-ui,-apple-system,sans-serif}
@@ -103,22 +96,11 @@ export default function RootLayout({
           img{max-width:100%;height:auto}
         `}} />
         
-        {/* Preload LCP Image - HIGHEST PRIORITY */}
-        <link 
-          rel="preload" 
-          as="image" 
-          href="/hero-main.webp" 
-          type="image/webp"
-        />
-        
         {/* Preconnect only for fonts - critical path */}
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-        <link rel="canonical" href="https://avniproject.org/" />
-        <meta name="theme-color" content="#419372" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover" />
         <meta name="format-detection" content="telephone=no" />
       </head>
       <body className="font-noto">

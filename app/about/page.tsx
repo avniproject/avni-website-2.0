@@ -12,6 +12,7 @@ import Footer from '@/components/layout/Footer';
 export const metadata: Metadata = {
   title: 'About Us - Avni | Shaping Tomorrow, Today',
   description: 'Learn about Avni, an open-source platform supporting community health workers and grassroots organizations across India since 2016.',
+  alternates: { canonical: '/about/' },
 };
 
 export default function AboutPage() {
