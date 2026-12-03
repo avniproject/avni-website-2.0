@@ -1,7 +1,7 @@
 /**
  * Announcement Banner
  * A strip under the header on the homepage. For now it celebrates Avni's tenth year
- * (the project started in mid-2016) and the new website that launches with it.
+ * (the project started in mid-2016), thanking the partners who built it with us.
  * Fixed under the 72px header: 36px tall on phones, 44px from md up, which the hero's
  * top padding (108px / 120px / 140px) already leaves room for.
  */
@@ -19,8 +19,8 @@ export default function AnnouncementBanner() {
         </span>
         <PartyPopper size={18} className="hidden sm:block flex-shrink-0 text-white" aria-hidden />
         <p className="font-anek font-semibold text-[13px] sm:text-base md:text-lg leading-tight text-white truncate [text-shadow:0_1px_1px_rgba(120,40,0,0.25)]">
-          <span className="hidden sm:inline">Celebrating 10 years of Avni, with a brand-new website</span>
-          <span className="sm:hidden">10 years of Avni, new website!</span>
+          <span className="hidden sm:inline">10 years of building Avni with our partners. Thank you!</span>
+          <span className="sm:hidden">10 years with our partners. Thank you!</span>
         </p>
         <Link
           href="/about/"
