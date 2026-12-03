@@ -16,3 +16,20 @@
 /events  /resources/events/  301
 /faq/  /resources/faq/  301
 /faq  /resources/faq/  301
+
+# Old pages folded into new ones
+/privacy/  /privacy-policy/  301
+/privacy  /privacy-policy/  301
+/credits/  /about/  301
+/credits  /about/  301
+/samanvay-foundation/  /about/  301
+/samanvay-foundation  /about/  301
+/usage-statistics/  /about/  301
+/usage-statistics  /about/  301
+/demo/  /getting-started/#demo  301
+/demo  /getting-started/#demo  301
+/contact/*  /contact/  301
+
+# Old blog tag pages: the new blog filters by category and sector instead
+/tags/*  /blog/  301
+/tags  /blog/  301
