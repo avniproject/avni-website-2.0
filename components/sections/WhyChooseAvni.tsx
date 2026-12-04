@@ -36,14 +36,14 @@ const benefits = [
 
 export default function WhyChooseAvni() {
   return (
-    <Section spacing="lg" className="bg-[#F5F5F5]">
+    <Section spacing="none" className="py-14 md:py-16">
       <Container>
         {/* Header */}
-        <div className="text-center mb-12 md:mb-16 lg:mb-[60px]">
-          <p className="font-anek font-medium text-xs md:text-sm leading-tight text-[#fba47e] uppercase mb-3 md:mb-4">
+        <div className="text-center mb-10 md:mb-12">
+          <p className="font-anek font-semibold tracking-wide text-xs md:text-sm leading-tight text-[#B8481F] uppercase mb-3">
             WHY NGOS CHOOSE AVNI
           </p>
-          <h2 className="font-anek font-bold text-3xl md:text-4xl lg:text-5xl leading-tight text-[#0b2540] mb-4 md:mb-6">
+          <h2 className="font-anek font-bold text-3xl md:text-4xl lg:text-5xl leading-tight text-[#0b2540] mb-3">
             Built For Non-Profits, By People Who Work With Them
           </h2>
           <p className="font-noto text-sm md:text-base leading-relaxed text-[#000000] max-w-3xl mx-auto px-4">

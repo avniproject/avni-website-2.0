@@ -1,6 +1,6 @@
 /**
  * Solutions That Power Your Programs
- * The original Figma layout (two columns of grey cards), with the current wording; each links to its use case
+ * The original Figma cards and icons, three across, with the current wording; each card links to its use case
  */
 
 import Image from "next/image";
@@ -53,11 +53,11 @@ const solutions = [
 
 export default function Solutions() {
   return (
-    <Section spacing="lg">
+    <Section spacing="none" bg="gray" className="py-14 md:py-16">
       <Container>
         {/* Header */}
-        <div className="text-center mb-12 md:mb-16">
-          <h2 className="font-anek font-bold text-3xl md:text-4xl lg:text-5xl leading-tight text-[#0b2540] mb-4 md:mb-6">
+        <div className="text-center mb-10 md:mb-12">
+          <h2 className="font-anek font-bold text-3xl md:text-4xl lg:text-5xl leading-tight text-[#0b2540] mb-3">
             Solutions That Power Your Programs
           </h2>
           <p className="font-noto text-sm md:text-base leading-relaxed text-[#000000] max-w-3xl mx-auto">
@@ -65,48 +65,27 @@ export default function Solutions() {
           </p>
         </div>
 
-        {/* Solutions Grid - 1→2 columns */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8">
+        {/* Three across on laptops, the last two centred; each whole card opens its use case */}
+        <div className="flex flex-wrap justify-center gap-5 md:gap-6 max-w-6xl mx-auto">
           {solutions.map((solution) => (
-            <div
+            <Link
               key={solution.id}
-              className="bg-[#F5F5F5] rounded-2xl p-6 md:p-8 hover:shadow-lg transition-all duration-300"
+              href={solution.ctaLink}
+              className="group flex flex-col w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-white rounded-2xl p-6 md:p-7 border border-transparent hover:border-[#F3C7B0] hover:shadow-lg transition-all duration-300"
             >
-              <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 items-start">
-                {/* Icon */}
-                <div className="flex-shrink-0">
-                  <div className="relative w-12 h-12 md:w-16 md:h-16">
-                    <Image
-                      src={solution.icon}
-                      alt=""
-                      fill
-                      className="object-contain"
-                    />
-                  </div>
-                </div>
-
-                {/* Content */}
-                <div className="flex-1">
-                  {/* Title */}
-                  <h3 className="font-anek font-bold text-lg md:text-xl leading-tight text-[#0b2540] mb-3">
-                    {solution.title}
-                  </h3>
-
-                  {/* Description */}
-                  <p className="font-noto text-sm md:text-base leading-relaxed text-[#000000] mb-4">
-                    {solution.description}
-                  </p>
-
-                  {/* CTA Link */}
-                  <Link
-                    href={solution.ctaLink}
-                    className="font-noto font-bold text-sm leading-tight text-[#419372] hover:underline inline-flex items-center gap-1"
-                  >
-                    {solution.cta}
-                  </Link>
-                </div>
+              <div className="relative w-12 h-12 md:w-14 md:h-14 mb-5">
+                <Image src={solution.icon} alt="" fill className="object-contain" />
               </div>
-            </div>
+              <h3 className="font-anek font-bold text-lg md:text-xl leading-tight text-[#0b2540] mb-2">
+                {solution.title}
+              </h3>
+              <p className="font-noto text-sm md:text-base leading-relaxed text-[#000000] mb-5">
+                {solution.description}
+              </p>
+              <span className="mt-auto font-noto font-bold text-sm leading-tight text-[#419372] group-hover:underline">
+                {solution.cta}
+              </span>
+            </Link>
           ))}
         </div>
       </Container>

@@ -36,14 +36,14 @@ const features = [
 
 export default function Transparency() {
   return (
-    <Section spacing="lg" className="bg-white">
+    <Section spacing="none" className="py-14 md:py-16">
       <Container>
         {/* Header */}
-        <div className="text-center mb-12 md:mb-16 lg:mb-[60px]">
-          <p className="font-anek font-medium text-xs md:text-sm leading-tight text-[#fba47e] uppercase mb-3 md:mb-4">
+        <div className="text-center mb-10 md:mb-12">
+          <p className="font-anek font-semibold tracking-wide text-xs md:text-sm leading-tight text-[#B8481F] uppercase mb-3">
             FOR DONORS
           </p>
-          <h2 className="font-anek font-bold text-3xl md:text-4xl lg:text-5xl leading-tight text-[#0b2540] mb-4 md:mb-6">
+          <h2 className="font-anek font-bold text-3xl md:text-4xl lg:text-5xl leading-tight text-[#0b2540] mb-3">
             Transparency You Can Trust
           </h2>
           <p className="font-noto text-sm md:text-base leading-relaxed text-[#000000] max-w-3xl mx-auto px-4">
@@ -52,7 +52,7 @@ export default function Transparency() {
         </div>
 
         {/* Features Grid - 1→2 columns */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 lg:gap-x-20 lg:gap-y-[60px]">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10 lg:gap-x-20 max-w-5xl mx-auto">
           {features.map((feature) => (
             <div key={feature.id} className="flex gap-4 md:gap-6 items-start">
               {/* Icon */}
