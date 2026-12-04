@@ -90,7 +90,7 @@ const teamPhoto = null as { src: string; alt: string; caption: string } | null;
 const team: { name: string; role: string; photo: string; linkedin?: string }[] = [];
 
 const work = [
-  { title: 'Build open-source platforms', text: 'Bahmni for hospitals, Avni for field programmes. Free to use, with no licence fee.' },
+  { title: 'Build Avni in the open', text: 'Avni is open source and free to use, with no licence fee, and it keeps growing with what NGOs need in the field.' },
   { title: 'Provide implementation support', text: 'We help NGOs set up Avni for their programme, train their teams and stay with them as they grow.' },
   { title: 'Strengthen the tech ecosystem', text: 'Conferences, Launchpad and an open community, so more of the development sector can use technology well.' },
 ];
