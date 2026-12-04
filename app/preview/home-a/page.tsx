@@ -9,6 +9,7 @@ import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, Check } from 'lucide-react';
+import Hero from '@/components/sections/Hero';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import TrustedBy from '@/components/sections/TrustedBy';
@@ -113,35 +114,12 @@ export default async function HomePreviewA() {
     <>
       <Header />
       <main className="[&_p]:hyphens-none">
-        {/* Hero: frontline workers themselves, full width, with who Avni is for on top */}
-        <section className="relative mt-[72px] md:min-h-[640px] lg:min-h-[680px] flex items-end md:items-center overflow-hidden bg-[#1c1917]">
-          {/* On phones the photo sits above the words and fades into the dark band; from md up the words sit on it */}
-          <div className="absolute inset-x-0 top-0 h-[340px] md:h-auto md:inset-0">
-            <Image src="/img/2023-10-04-my-reflections-from-first-Avni-field-visit-after-joining-as-ba/dharampur_arogya_saheli.webp" alt="A room full of Arogya Sahelis, community health workers, raising their hands at a meeting" fill priority sizes="100vw" className="object-cover object-[65%_60%] md:object-[70%_center]" />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/0 via-black/10 to-[#1c1917] md:bg-gradient-to-r md:from-black/80 md:via-black/50 md:to-black/0" aria-hidden="true" />
-          </div>
-          <div className={`relative ${WIDTH} w-full pt-[290px] pb-12 md:py-20`}>
-            <div className="max-w-xl">
-              <p className="font-noto text-sm font-semibold text-white/85 mb-3">Open source · For NGOs and their frontline teams</p>
-              <h1 className="font-anek font-bold text-4xl sm:text-5xl lg:text-[60px] leading-[1.05] text-white mb-5 md:w-[min(680px,90vw)]">
-                The app for <Highlight variant="underline">frontline teams</Highlight> at NGOs
-              </h1>
-              <p className="font-noto text-lg leading-relaxed text-white/90 mb-8">
-                Frontline workers collect data on the phone, even offline. Supervisors see who needs a follow-up. Managers see progress as it happens.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-3 mb-8">
-                <PrimaryButton href="/signup">Get started <ArrowRight size={16} /></PrimaryButton>
-                <BookDemoLink className={demoButton}>Book a demo</BookDemoLink>
-              </div>
-              <ul className="flex flex-wrap gap-x-6 gap-y-2 font-noto text-sm text-white/90">
-                {['Free plan to start', 'Works offline', 'Used by 70+ NGOs'].map(t => (
-                  <li key={t} className="flex items-center gap-1.5"><Check size={16} className="text-[#FFD84D]" /> {t}</li>
-                ))}
-              </ul>
-              <p className="font-noto text-xs text-white/70 mt-10">Arogya Sahelis at their monthly meeting · Dharampur, Gujarat</p>
-            </div>
-          </div>
-        </section>
+        {/* Hero: the homepage banner (same photo and layout), with A's wording */}
+        <Hero
+          badge="Open source · For NGOs and their frontline teams"
+          title={<>The app for <Highlight>frontline teams</Highlight> at NGOs</>}
+          subtitle="Frontline workers collect data on the phone, even offline. Supervisors see who needs a follow-up. Managers see progress as it happens."
+        />
 
         <TrustedBy />
 

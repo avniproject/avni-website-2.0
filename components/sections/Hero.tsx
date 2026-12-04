@@ -8,7 +8,15 @@ import { VideoModal } from "@/components/ui";
 import BookDemoLink from "@/components/ui/BookDemoLink";
 import Container from "@/components/ui/Container";
 
-export default function Hero() {
+// The homepage banner. Previews pass their own badge, headline and subtitle to try other wording
+// on the same photo and layout; the homepage uses the defaults.
+interface HeroProps {
+  badge?: string;
+  title?: React.ReactNode;
+  subtitle?: string;
+}
+
+export default function Hero({ badge, title, subtitle }: HeroProps = {}) {
   const [isVideoOpen, setIsVideoOpen] = useState(false);
   return (
     <section className="relative bg-[#fcfcfc] pt-[108px] md:pt-[120px] lg:pt-[140px]">
@@ -18,11 +26,13 @@ export default function Hero() {
         <div className="w-full lg:w-1/2 order-2 lg:order-1">
           {/* Top badge */}
           <p className="font-anek font-bold text-xs md:text-sm lg:text-base leading-tight text-[#B8481F] uppercase mb-4 md:mb-6 lg:mb-[26px] text-center lg:text-left">
-            OPEN SOURCE • MADE IN INDIA • AI Powered
+            {badge ?? 'OPEN SOURCE • MADE IN INDIA • AI Powered'}
           </p>
           
           {/* Main Heading */}
-          <h1 className="font-anek font-medium text-4xl md:text-5xl lg:text-6xl 2xl:text-[86px] leading-tight md:leading-tight lg:leading-[1.05] text-[#0b2540] mb-4 md:mb-6 lg:mb-[19px] text-center lg:text-left">
+          {/* Previews' longer headlines run a size smaller so they stay within three or four lines */}
+          <h1 className={`font-anek font-medium ${title ? 'text-[34px] md:text-5xl lg:text-[50px] leading-[1.12]' : 'text-4xl md:text-5xl lg:text-6xl 2xl:text-[86px] leading-tight md:leading-tight lg:leading-[1.05]'} text-[#0b2540] mb-4 md:mb-6 lg:mb-[19px] text-center lg:text-left`}>
+            {title ?? <>
             <span className="relative inline z-10">
               Digitise your
               <span className="absolute bottom-[2px] md:bottom-[4px] lg:bottom-[8px] left-0 right-0 h-[10px] md:h-[14px] lg:h-[18px] bg-[#FFD84D] z-[-1]"></span>
@@ -32,11 +42,12 @@ export default function Hero() {
               <span className="absolute bottom-[2px] md:bottom-[4px] lg:bottom-[8px] left-0 right-0 h-[10px] md:h-[14px] lg:h-[18px] bg-[#FFD84D] z-[-1]"></span>
             </span><br />
             Transform Lives!
+            </>}
           </h1>
           
           {/* Subtitle */}
           <p className="font-noto text-base md:text-lg lg:text-xl leading-relaxed text-[#344054] mb-6 md:mb-8 lg:mb-[40px] max-w-xl mx-auto lg:mx-0 text-center lg:text-left">
-            Avni is the open-source app NGOs use to run field programmes: collect data on the phone, even offline, follow up every person, and see progress live.
+            {subtitle ?? 'Avni is the open-source app NGOs use to run field programmes: collect data on the phone, even offline, follow up every person, and see progress live.'}
           </p>
           
           {/* Buttons */}
@@ -58,7 +69,7 @@ export default function Hero() {
           <div className="w-full max-w-xl h-[1px] bg-[#D9D9D9] mb-6 md:mb-8 lg:mb-[30px] mx-auto lg:mx-0"></div>
           
           {/* Stats Group */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-8 lg:gap-[108px] max-w-xl mx-auto lg:mx-0">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-8 lg:gap-12 max-w-xl mx-auto lg:mx-0">
             {/* Stat 1 */}
             <div className="relative pl-4 md:pl-[22px] text-center sm:text-left">
               <div className="absolute left-0 top-0 w-[4px] h-[32px] bg-[#FFD166] hidden sm:block"></div>

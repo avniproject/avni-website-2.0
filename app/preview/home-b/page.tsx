@@ -11,6 +11,7 @@ import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, BarChart3, CalendarCheck, Check, ListChecks, Plug, UsersRound, WifiOff, LucideIcon } from 'lucide-react';
+import Hero from '@/components/sections/Hero';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import BookDemoLink from '@/components/ui/BookDemoLink';
@@ -119,26 +120,15 @@ export default async function HomePreviewB() {
     <>
       <Header />
       <main className="[&_p]:hyphens-none">
-        {/* Hero: the promise, then partners at work in five kinds of programme */}
-        <section className="bg-white pt-[112px] lg:pt-[124px] pb-14 md:pb-20">
-          <div className={`relative ${WIDTH} text-center`}>
-            <p className="inline-flex items-center gap-2 rounded-full border border-[#D6E6DD] bg-[#F3F8F5] px-4 py-1.5 font-noto text-[13px] font-semibold text-[#2a7559] mb-6">
-              Open source · Made in India for NGOs
-            </p>
-            <h1 className="font-anek text-[33px] sm:text-[56px] lg:text-[64px] leading-[1.04] tracking-[-0.01em] text-[#0b2540] mb-6">
-              <span className="font-light">Every visit </span><span className="font-semibold whitespace-nowrap"><Highlight>recorded.</Highlight></span><br />
-              <span className="font-light">Every person </span><span className="font-semibold whitespace-nowrap"><Highlight>followed up.</Highlight></span><br />
-              <span className="font-light">Every programme </span><span className="font-semibold whitespace-nowrap"><Highlight>measured.</Highlight></span>
-            </h1>
-            <p className="font-noto text-lg md:text-xl leading-relaxed text-[#475467] max-w-2xl mx-auto mb-7">
-              Avni is the app NGO frontline teams use to run field programmes: collect data on the phone, even offline, follow up each person over time, and see progress live.
-            </p>
-            <div className="flex flex-col sm:flex-row justify-center gap-3 mb-5">
-              <Link href="/signup" className={PRIMARY}>Get started <ArrowRight size={16} /></Link>
-              <BookDemoLink className={SECONDARY}>Book a demo</BookDemoLink>
-            </div>
-            <p className="font-noto text-sm text-[#667085] mb-10">Free plan to start · Works offline · No coding needed</p>
-          </div>
+        {/* Hero: the homepage banner (same photo and layout), with B's wording */}
+        <Hero
+          badge="Open source · Made in India for NGOs"
+          title={<>Every visit <Highlight>recorded.</Highlight><br />Every person <Highlight>followed up.</Highlight><br />Every programme <Highlight>measured.</Highlight></>}
+          subtitle="Avni is the app NGO frontline teams use to run field programmes: collect data on the phone, even offline, follow up each person over time, and see progress live."
+        />
+
+        {/* Partners at work in five kinds of programme */}
+        <section className="bg-white pt-6 pb-14 md:pb-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <ul className="flex lg:grid lg:grid-cols-5 gap-4 overflow-x-auto lg:overflow-visible snap-x snap-mandatory pb-2 -mx-4 px-4 sm:mx-0 sm:px-0">
               {atWork.map(({ src, alt, sector, where }, i) => (
