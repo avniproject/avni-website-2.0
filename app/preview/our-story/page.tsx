@@ -71,7 +71,7 @@ const eras: Era[] = [
     points: [
       'The first Avni conference brings NGOs and partners together in Goa, 2023',
       'Avni joins the Digital Public Goods Registry, 2024',
-      'Avni Launchpad starts: 49 applications, 13 organisations in the first cohort, 2025',
+      'Avni starts Launchpad in 2025 to help NGOs go digital, and has run four cohorts so far',
       'The third conference brings 18 NGOs to Mahabalipuram, 2025',
       'Ten years on: 60+ nonprofits, more than 11 million people reached',
     ],
