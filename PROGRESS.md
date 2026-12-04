@@ -6,32 +6,68 @@ A plain-language view of where the new website stands, what has been done, and w
 
 ## At a glance
 
-The new website is mostly built and running on a preview address. Roughly **40–60 hours of our own work** are left before launch, plus time waiting on a few people for access and decisions.
+The new website is mostly built and running on a preview address. Roughly **40–60 hours of build work** are left before launch, most of it Nupoor's, plus a few hours each from Siddharth, Himesh, Arjun and the sector owners. Who does what is in the next section.
 
 - **Live preview:** [avni-website-new.netlify.app](https://avni-website-new.netlify.app). The current site at avniproject.org is untouched until launch day.
 - **Biggest open decision:** which homepage design to use. Previews A and B are with Arjun for review.
 - **Biggest open content gap:** the About / Our story page. The old sites have almost no written history, so it needs the team's input.
 - **Goal:** launch in Avni's 10th year, with the "10 years of Avni" ribbon on the homepage.
 
-## Time left
+## Time left, and who does it
 
-About 50 hours of our work, or 6–8 working days, if review feedback comes back within a day or two. These are rough estimates; feedback rounds are the biggest unknown.
+About 50 hours of build work, mostly Nupoor's, or 6–8 working days if review feedback comes back within a day or two. Others need a few hours each. These are rough estimates; feedback rounds are the biggest unknown.
 
-| Item | Hours (rough) | Needs from others | Card |
+**Hours per person**
+
+| Person | What they own | Hours (rough) |
+| --- | --- | --- |
+| Nupoor | Building and fixing pages, Our story draft, phone checks, launch-day testing; shares the technical access work | 36–48 |
+| Siddharth | Switching on the one inbox for requests; shares the technical access work | 4–6 |
+| Himesh | Shares the technical access work (domain, anti-spam, tracking, Search Console) | 2–3 |
+| Arjun | Homepage choice, reviewing Our story, Water and Agriculture texts | 4–6 |
+| Anjali | Healthcare text; Pricing inputs | 2–3 |
+| Mohit | Education and Livelihood texts; Pricing inputs | 3–5 |
+| Ashok | Sports text | 1 |
+| Syed | Pricing inputs | 1 |
+| To be decided | Social Security, Child Protection, Waste Management, Legal Aid and Human Rights texts | 1 each |
+
+**Item by item**
+
+| Item | Owner | Hours (rough) | Card |
 | --- | --- | --- | --- |
-| Choose the homepage and make it the real homepage (with the ribbon) | 6–8 | Arjun's choice | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| About / Our story page | 6–10 | History, team list, funders we can name | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| Read through every page for wrong or placeholder text (Services, Solutions, Use cases) | 6–8 | Bizdev review of the sector texts | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| Check the whole site on phones and fix what breaks | 5–6 | — | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| One inbox for requests: switch the flow on and test it end to end | 2–3 | n8n owner imports the flow | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
-| Sign-up form: test after the anti-spam check is fixed | 1 | Domain added to reCAPTCHA | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
-| Security settings on the server (card #390) | 2 | — | [#390](https://github.com/avniproject/avni-product-ops/issues/390) |
-| Visitor tracking (Google Analytics, Clarity) | 1 | The tracking IDs | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
-| Connect to Google Search Console, submit the page list | 1 | Access to the avniproject.org domain account | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
-| Check the seven demo logins still work | 1 | — | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| Launch day: point avniproject.org to the new site, test old links and forms | 3–4 | Whoever manages the domain | [#389](https://github.com/avniproject/avni-product-ops/issues/389) |
-| Feedback rounds and fixes | 8–10 | Team reviews | [#383](https://github.com/avniproject/avni-product-ops/issues/383) |
-| **Total** | **42–55** | |  |
+| Choose the homepage | Arjun | 1–2 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| Make the chosen homepage the real homepage (with the ribbon) | Nupoor | 6–8 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| About / Our story page: draft and build | Nupoor | 6–10 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| About / Our story page: review | Arjun | 1 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| Read through every page for wrong or placeholder text | Nupoor | 6–8 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| Review the sector texts on Solutions | Sector owners (see below) | 1–2 each | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| Check the whole site on phones and fix what breaks | Nupoor | 5–6 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| One inbox for requests: import the flow, connect Notion and Mailchimp, check the Calendly plan, test end to end | Siddharth | 2–3 | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
+| Anti-spam (reCAPTCHA): allow the preview address, then test sign-up | Nupoor, Siddharth, Himesh | 1 | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
+| Security settings on the server | Nupoor | 2 | [#390](https://github.com/avniproject/avni-product-ops/issues/390) |
+| Visitor tracking (Google Analytics, Clarity) | Nupoor, Siddharth, Himesh | 1 | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
+| Connect to Google Search Console, submit the page list | Nupoor, Siddharth, Himesh | 1 | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
+| Check the seven demo logins still work | Nupoor | 1 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| Launch day: point avniproject.org to the new site, test old links and forms | Nupoor, Siddharth, Himesh | 3–4 | [#389](https://github.com/avniproject/avni-product-ops/issues/389) |
+| Feedback rounds and fixes | Nupoor | 8–10 | [#383](https://github.com/avniproject/avni-product-ops/issues/383) |
+
+**Sector texts on the Solutions page: who reviews which**
+
+| Sector | Owner |
+| --- | --- |
+| Healthcare | Anjali |
+| Education | Mohit |
+| Livelihood | Mohit |
+| Sports | Ashok |
+| Water & Sanitation | Arjun |
+| Agriculture | Arjun |
+| Social Security | To be decided |
+| Child Protection | To be decided |
+| Waste Management | To be decided |
+| Legal Aid | To be decided |
+| Human Rights | To be decided |
+
+Pricing page inputs: Mohit, Syed and Anjali.
 
 ## Done so far
 
@@ -54,16 +90,17 @@ Siddharth's first build (9–12 Nov 2025) gave the design, page templates and te
 
 ## Waiting on others
 
-Six things are blocked on a person, access or a decision. None of them is much work once unblocked.
+These block Nupoor's work until they are done. None is much work once started.
 
-| What | Who | What's needed | Card |
+| What | Owner | What's needed | Card |
 | --- | --- | --- | --- |
 | Homepage choice (A or B, and which hero) | Arjun | Choices in the "Homepage review" tab of the review sheet | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| Our story content | Team / founders | Year Samanvay started and who started it; the first programme Avni was built for; why and when OpenCHS was renamed Avni; one moment from the 10 years worth telling; current team list; funders we can name | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| One inbox for requests | Whoever runs our n8n account | Import the ready-made flow, connect Notion and Mailchimp, switch it on. Also confirm whether our Calendly plan allows sending demo bookings to it | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
-| Sign-up form on the preview | Whoever manages our Google reCAPTCHA (anti-spam) | Add avni-website-new.netlify.app to the allowed sites. Until then, sign-up fails on the preview (it works on avniproject.org) | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
-| Visitor tracking | Whoever manages Google Analytics / Clarity | The two tracking IDs | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
-| Google Search Console and launch | Whoever manages the avniproject.org domain | Access to verify the domain, and to point it to the new site on launch day | [#389](https://github.com/avniproject/avni-product-ops/issues/389) |
+| Our story content | Nupoor drafts, Arjun reviews | Year Samanvay started and who started it; the first programme Avni was built for; why and when OpenCHS was renamed Avni; one moment from the 10 years worth telling; current team list; funders we can name | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| One inbox for requests | Siddharth | Import the ready-made flow, connect Notion and Mailchimp, switch it on; confirm whether our Calendly plan allows sending demo bookings to it | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
+| Sign-up form on the preview | Nupoor, Siddharth, Himesh | Add avni-website-new.netlify.app to the allowed sites in Google reCAPTCHA. Until then, sign-up fails on the preview (it works on avniproject.org) | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
+| Visitor tracking | Nupoor, Siddharth, Himesh | The Google Analytics and Clarity tracking IDs | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
+| Google Search Console and launch | Nupoor, Siddharth, Himesh | Access to the avniproject.org domain account, to verify it and to point it to the new site on launch day | [#389](https://github.com/avniproject/avni-product-ops/issues/389) |
+| Sector texts | Sector owners | Review of each sector's text on Solutions (owners listed above) | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 
 ## Still to do
 
@@ -71,7 +108,7 @@ Six things are blocked on a person, access or a decision. None of them is much w
 
 - [ ] Make the chosen homepage the real homepage, with the ribbon
 - [ ] Write and build the About / Our story page
-- [ ] Read every page for wrong or placeholder text; bizdev reviews the 11 sector texts
+- [ ] Read every page for wrong or placeholder text; sector owners review their sector texts
 - [ ] Check the whole site on phones
 - [ ] Switch on and test the one inbox for requests; then remove the duplicate copy that contact forms still send to Netlify
 - [ ] Test sign-up end to end
@@ -100,7 +137,7 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
-| 4 Dec 2026 | Hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
+| 4 Dec 2026 | Owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
 | 3 Dec 2026 | Fixed the hidden-from-Google bug; forwarding for every old address; Getting Started page; 10-year ribbon in place of the expired Launchpad strip |
 | 30 Nov 2026 | One pair of buttons sitewide; one inbox for requests (built, not yet switched on); 48 missing videos added |
 | 29 Nov 2026 | Homepage drafts A and B for review; author photos and roles |
