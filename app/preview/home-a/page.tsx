@@ -93,12 +93,6 @@ const reasons = [
   { title: 'A team that visits the field', text: 'An India-based team in your time zone.' },
 ];
 
-const numbers = [
-  { value: '11.1M', label: 'people served' },
-  { value: '70+', label: 'NGOs use Avni' },
-  { value: '26 of 27', label: 'partners renewed in 2025' },
-  { value: '10 years', label: 'of building with NGOs' },
-];
 
 const FEATURED_SECTORS = ['Healthcare', 'Water & Sanitation', 'Education'];
 
@@ -176,17 +170,9 @@ export default async function HomePreviewA() {
           </div>
         </section>
 
-        {/* Why NGOs choose Avni, with the numbers */}
+        {/* Why NGOs choose Avni (the numbers are in the banner, so not repeated here) */}
         <section className="bg-[#F8F7F4] py-16 md:py-24">
           <div className={WIDTH}>
-            <dl className="grid grid-cols-2 lg:grid-cols-4 gap-y-8 border-b border-[#E4E2DC] pb-12 mb-12">
-              {numbers.map(({ value, label }) => (
-                <div key={label} className="lg:border-l lg:first:border-l-0 border-[#E4E2DC] lg:pl-8 lg:first:pl-0">
-                  <dt className="font-anek font-bold text-4xl md:text-5xl text-[#0b2540]">{value}</dt>
-                  <dd className="font-noto text-[15px] text-[#475467] mt-1">{label}</dd>
-                </div>
-              ))}
-            </dl>
             <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] gap-10">
               <div>
                 <p className={EYEBROW}>Why NGOs choose Avni</p>

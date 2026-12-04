@@ -64,12 +64,6 @@ const capabilities: { icon: LucideIcon; title: string; text: string }[] = [
   { icon: Plug, title: 'Connects to your tools', text: 'WhatsApp through Glific or Wati, calls and SMS through Exotel, hospital records in Bahmni.' },
 ];
 
-const numbers = [
-  { value: '11.1M', label: 'people served' },
-  { value: '70+', label: 'NGOs use Avni' },
-  { value: '26 of 27', label: 'partners renewed in 2025' },
-  { value: '10 years', label: 'building with NGOs' },
-];
 
 // The three plans on the Pricing page, from doing it yourself to having it built for you
 const paths = [
@@ -220,14 +214,6 @@ export default async function HomePreviewB() {
               <p className={EYEBROW}>In the field</p>
               <h2 className={H2}>Used for health, education, water, livelihoods and more</h2>
             </div>
-            <dl className="grid grid-cols-2 lg:grid-cols-4 gap-y-8 mb-14">
-              {numbers.map(({ value, label }) => (
-                <div key={label} className="lg:border-l lg:first:border-l-0 border-[#E2DFD8] lg:pl-8 lg:first:pl-0">
-                  <dt className="font-anek font-semibold text-4xl md:text-5xl text-[#0b2540]">{value}</dt>
-                  <dd className="font-noto text-[15px] text-[#475467] mt-1">{label}</dd>
-                </div>
-              ))}
-            </dl>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14">
               {featured.map(({ sector, title, image, href }) => (
                 <Link key={href} href={href} className="group flex flex-col rounded-2xl bg-white overflow-hidden border border-[#EAE7E0] hover:shadow-lg transition-shadow">
