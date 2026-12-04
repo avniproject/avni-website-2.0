@@ -32,7 +32,7 @@ export default function Testimonials() {
             IN THEIR WORDS
           </p>
           <h2 className="font-anek font-bold text-3xl md:text-4xl lg:text-5xl leading-tight text-[#0b2540]">
-            What Our Partners Say
+            What NGO Teams Say About Avni
           </h2>
         </div>
 

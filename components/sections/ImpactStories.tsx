@@ -46,13 +46,13 @@ export default function ImpactStories({ stories }: { stories: ImpactStory[] }) {
         {/* Header */}
         <div className="text-center mb-8 md:mb-10">
           <p className="font-anek font-semibold tracking-wide text-xs md:text-sm leading-tight text-[#B8481F] uppercase mb-3 md:mb-4">
-            AVNI SCALING ACROSS SECTORS
+            IN THE FIELD
           </p>
           <h2 className="font-anek font-bold text-3xl md:text-4xl lg:text-5xl xl:text-[64px] leading-tight text-[#0b2540] mb-3 md:mb-4">
             Impact Stories
           </h2>
           <p className="font-noto text-sm md:text-base lg:text-lg xl:text-[20px] leading-relaxed text-[#000000]">
-            Empowering Every Mission, Adapting To Every Context
+            Used for health, education, water, livelihoods and more
           </p>
         </div>
 

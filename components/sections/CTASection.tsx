@@ -1,5 +1,5 @@
 /**
- * CTA Section - Built By Non-Profits, For Non-Profits
+ * CTA Section - See how Avni fits your programme
  * Exact Figma design implementation
  */
 
@@ -32,15 +32,12 @@ export default function CTASection() {
           <div className="flex-1 text-center lg:text-left">
             {/* Title */}
             <h2 className="font-anek font-bold text-3xl md:text-4xl lg:text-5xl leading-tight text-[#0b2540] mb-4 md:mb-6">
-              Built By Non-Profits, <span className="whitespace-nowrap">For Non-Profits</span>
+              See How Avni Fits <span className="whitespace-nowrap">Your Programme</span>
             </h2>
 
             {/* Description */}
-            <p className="font-noto text-sm md:text-base leading-relaxed text-[#000000] mb-2">
-              Ready to Transform Your Field Operations?
-            </p>
             <p className="font-noto text-sm md:text-base leading-relaxed text-[#000000] mb-6 md:mb-8">
-              Start your journey with Avni today.
+              Start free, or talk to us about your programme and we will show you Avni with an example close to your work.
             </p>
             <p className="font-anek font-bold text-sm md:text-base leading-relaxed text-[#0b2540] mb-6 md:mb-8">
               No credit card required.

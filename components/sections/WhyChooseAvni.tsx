@@ -1,5 +1,5 @@
 /**
- * Why Choose Avni
+ * Why NGOs choose Avni
  * A bento grid: two large cards with real visuals (the form designer, a field visit) and two compact
  * cards stacked beside them that carry a single number (licence fee, partner renewals). Each links to its proof.
  */
@@ -98,10 +98,10 @@ export default function WhyChooseAvni() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-10 md:mb-12">
             <p className="font-anek font-semibold tracking-wide text-xs md:text-sm leading-tight text-[#B8481F] uppercase mb-3">
-              SUSTAINABLE TECHNOLOGY FOR NGOS
+              WHY NGOS CHOOSE AVNI
             </p>
             <h2 className="font-anek font-bold text-3xl md:text-4xl lg:text-5xl leading-tight text-[#0b2540]">
-              Why Choose Avni?
+              Built For Non-Profits, By People Who Work With Them
             </h2>
           </div>
 
