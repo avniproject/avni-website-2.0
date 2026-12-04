@@ -16,7 +16,7 @@ export interface Testimonial {
   href: string; // the case study or blog post the quote comes from
 }
 
-export const TESTIMONIALS_SHOWN = 6;
+export const TESTIMONIALS_SHOWN = 3;
 
 export const testimonials: Testimonial[] = [
   {
