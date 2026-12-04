@@ -96,21 +96,20 @@ const work = [
 ];
 
 function MilestoneCard({ m }: { m: Milestone }) {
+  // Photo beside the text rather than above it, so each step stays short
   return (
-    <div className="rounded-2xl bg-white border border-[#EAE7E0] overflow-hidden shadow-[0_8px_30px_rgba(11,37,64,0.06)]">
+    <div className="flex rounded-2xl bg-white border border-[#EAE7E0] overflow-hidden shadow-[0_8px_30px_rgba(11,37,64,0.06)]">
       {m.photo && (
-        <figure>
-          <div className="relative aspect-[16/9]">
-            <Image src={m.photo.src} alt={m.photo.alt} fill sizes="(max-width: 768px) 90vw, 460px" className="object-cover" />
-          </div>
-          <figcaption className="px-5 pt-2 font-noto text-xs text-[#667085]">{m.photo.caption}</figcaption>
+        <figure className="relative w-[38%] flex-shrink-0 min-h-[150px]">
+          <Image src={m.photo.src} alt={m.photo.alt} fill sizes="(max-width: 768px) 35vw, 180px" className="object-cover" />
+          <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-black/0 px-2.5 pt-6 pb-1.5 font-noto text-[10px] leading-tight text-white">{m.photo.caption}</figcaption>
         </figure>
       )}
-      <div className="p-5 md:p-6">
-        <h3 className="font-anek font-bold text-xl md:text-2xl text-[#0b2540] mb-2"><span className="sr-only">{m.year}: </span>{m.title}</h3>
-        <p className="font-noto text-[15px] leading-relaxed text-[#475467]">{m.text}</p>
+      <div className="p-4 md:p-5">
+        <h3 className="font-anek font-bold text-lg md:text-xl text-[#0b2540] mb-1"><span className="sr-only">{m.year}: </span>{m.title}</h3>
+        <p className="font-noto text-sm leading-relaxed text-[#475467]">{m.text}</p>
         {m.link && (
-          <Link href={m.link.href} className="inline-flex items-center gap-1.5 mt-3 font-noto text-sm font-semibold text-[#2a7559] hover:text-[#1f5a43]">
+          <Link href={m.link.href} className="inline-flex items-center gap-1.5 mt-2 font-noto text-sm font-semibold text-[#2a7559] hover:text-[#1f5a43]">
             {m.link.label} <ArrowRight size={14} />
           </Link>
         )}
@@ -133,7 +132,7 @@ export default function OurStoryPreview() {
       <Header />
       <main className="pt-[72px] [&_p]:hyphens-none">
         {/* Hero: ten years, and why we exist */}
-        <section className="bg-[#FFF7EE] py-16 md:py-24">
+        <section className="bg-[#FFF7EE] py-14 md:py-20">
           <div className={`${WIDTH} max-w-4xl text-center`}>
             <p className={EYEBROW}>Our story · 2016–2026</p>
             <h1 className="font-anek font-bold text-4xl sm:text-5xl lg:text-[60px] leading-[1.05] text-[#0b2540] mb-6">
@@ -146,24 +145,23 @@ export default function OurStoryPreview() {
         </section>
 
         {/* The journey: a line down the middle with years on it, milestones either side (one side on phones) */}
-        <section className="bg-white py-16 md:py-24">
+        <section className="bg-white py-14 md:py-20">
           <div className={WIDTH}>
-            <div className="max-w-2xl mb-12 md:mb-16 md:mx-auto md:text-center">
+            <div className="max-w-2xl mb-10 md:mb-12 md:mx-auto md:text-center">
               <p className={EYEBROW}>Avni’s journey</p>
               <h2 className={H2}>From one health programme to 60+ nonprofits</h2>
             </div>
             <ol className="relative" aria-label="Avni’s journey, year by year">
               <span className="absolute top-0 bottom-0 left-[11px] md:left-1/2 md:-translate-x-1/2 w-[3px] bg-[linear-gradient(180deg,#F7B53D,#EE5A2C_60%,#2a7559)] rounded-full" aria-hidden />
+              {/* on desktop each step tucks up beside the previous one, which sits on the other side of the line */}
               {journey.map((m, i) => (
-                <li key={m.year} className="relative grid grid-cols-[24px_minmax(0,1fr)] md:grid-cols-[minmax(0,1fr)_48px_minmax(0,1fr)] gap-x-4 md:gap-x-8 pb-10 md:pb-14 last:pb-0">
+                <li key={m.year} className={`relative grid grid-cols-[24px_minmax(0,1fr)] md:grid-cols-[minmax(0,1fr)_48px_minmax(0,1fr)] gap-x-4 md:gap-x-8 pb-6 md:pb-0 last:pb-0 ${i ? 'md:-mt-16' : ''}`}>
                   {/* marker on the line */}
                   <span className="col-start-1 md:col-start-2 row-start-1 flex justify-center pt-2" aria-hidden>
                     <span className="w-[14px] h-[14px] rotate-45 rounded-[3px] bg-white border-[3px] border-[#EE5A2C]" />
                   </span>
-                  {/* desktop: the year, large, on the side of the line the card isn't on */}
-                  <p className={`hidden md:block row-start-1 pt-0 font-anek font-extrabold text-6xl lg:text-7xl leading-none text-[#EE5A2C] ${i % 2 ? 'md:col-start-1 text-right' : 'md:col-start-3'}`} aria-hidden>{m.year}</p>
                   <FadeIn className={`col-start-2 row-start-1 ${i % 2 ? 'md:col-start-3' : 'md:col-start-1'}`}>
-                    <div className="mb-3 md:hidden"><YearTag year={m.year} /></div>
+                    <div className={`mb-2 ${i % 2 ? '' : 'md:text-right'}`}><YearTag year={m.year} /></div>
                     <MilestoneCard m={m} />
                   </FadeIn>
                 </li>
