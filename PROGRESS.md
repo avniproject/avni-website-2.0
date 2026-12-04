@@ -6,7 +6,7 @@ A plain-language view of where the new website stands, what has been done, and w
 
 ## At a glance
 
-The new website is mostly built and running on a preview address. Roughly **40–60 hours of build work** are left before launch, most of it Nupoor's, plus a few hours each from Siddharth, Himesh, Arjun and the sector owners. Who does what is in the next section.
+The new website is mostly built and running on a preview address. Roughly **20 hours of Nupoor's work** are left before launch (about 3 working days), plus Siddharth's items (his estimate) and a few hours each from Himesh, Arjun and the sector owners. Who does what is in the next section.
 
 - **Live preview:** [avni-website-new.netlify.app](https://avni-website-new.netlify.app). The current site at avniproject.org is untouched until launch day.
 - **Biggest open decision:** which homepage design to use. Previews A and B are with Arjun for review.
@@ -15,13 +15,13 @@ The new website is mostly built and running on a preview address. Roughly **40�
 
 ## Time left, and who does it
 
-About 50 hours of build work, mostly Nupoor's, or 6–8 working days if review feedback comes back within a day or two. Others need a few hours each. These are rough estimates; feedback rounds are the biggest unknown.
+About 17–25 hours of Nupoor's work, or about 3 working days, if review feedback comes back within a day or two. Others need a few hours each. Most of the building is already done, so what is left is mainly swapping in the chosen homepage, one new page, checking, and launch. Feedback rounds are the biggest unknown.
 
 **Hours per person**
 
 | Person | What they own | Hours (rough) |
 | --- | --- | --- |
-| Nupoor | Building and fixing pages, Our story draft, phone checks, launch-day testing; shares the technical access work | 36–48 |
+| Nupoor | Making the chosen homepage live, Our story page, reading every page, phone checks, feedback fixes, launch-day testing; shares the technical access work | 17–25 |
 | Siddharth | Features page; the leads database (one inbox for requests); a health check of the website and its automations; testing the CMS; analytics and SEO with Nupoor; shares the technical access work | Siddharth to estimate |
 | Himesh | Shares the technical access work (domain switch on launch day, anti-spam) | 2–3 |
 | Arjun | Homepage choice, reviewing Our story, Water and Agriculture texts | 4–6 |
@@ -36,23 +36,23 @@ About 50 hours of build work, mostly Nupoor's, or 6–8 working days if review f
 | Item | Owner | Hours (rough) | Card |
 | --- | --- | --- | --- |
 | Choose the homepage | Arjun | 1–2 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| Make the chosen homepage the real homepage (with the ribbon) | Nupoor | 6–8 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| About / Our story page: draft and build | Nupoor | 6–10 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| Make the chosen homepage the real homepage (with the ribbon) | Nupoor | 2–3 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| About / Our story page: gather the answers, draft and build | Nupoor | 3–5 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | About / Our story page: review | Arjun | 1 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| Read through every page for wrong or placeholder text | Nupoor | 6–8 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| Read through every page for wrong or placeholder text | Nupoor | 3–4 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Review the sector texts on Solutions | Sector owners (see below) | 1–2 each | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| Check the whole site on phones and fix what breaks | Nupoor | 5–6 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| Check the whole site on phones and fix what breaks | Nupoor | 2–3 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Leads database (one inbox for requests): import the flow, connect Notion and Mailchimp, check the Calendly plan, test end to end | Siddharth | Siddharth to estimate | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
 | Health check of the website and its automations: alerts if the site goes down, and regular checks that the lead-gathering flows (forms to Notion and Mailchimp, demo bookings, other automated actions) are still running | Siddharth | Siddharth to estimate | [#384](https://github.com/avniproject/avni-product-ops/issues/384) |
 | Features page | Siddharth | Siddharth to estimate | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Test the CMS: publish and edit a post end to end | Siddharth | Siddharth to estimate | [#385](https://github.com/avniproject/avni-product-ops/issues/385) |
 | Anti-spam (reCAPTCHA): allow the preview address, then test sign-up | Nupoor, Siddharth, Himesh | 1 | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
-| Security settings on the server | Nupoor | 2 | [#390](https://github.com/avniproject/avni-product-ops/issues/390) |
+| Security settings on the server: already in place, review that they don't block anything | Nupoor | 1 | [#390](https://github.com/avniproject/avni-product-ops/issues/390) |
 | Visitor tracking (Google Analytics, Clarity) | Nupoor, Siddharth | 1 | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
 | Connect to Google Search Console, submit the page list | Nupoor, Siddharth | 1 | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
-| Check the seven demo logins still work | Nupoor | 1 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| Launch day: point avniproject.org to the new site, test old links and forms | Nupoor, Siddharth, Himesh | 3–4 | [#389](https://github.com/avniproject/avni-product-ops/issues/389) |
-| Feedback rounds and fixes | Nupoor | 8–10 | [#383](https://github.com/avniproject/avni-product-ops/issues/383) |
+| Check the seven demo logins still work | Nupoor | 0.5 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| Launch day: point avniproject.org to the new site, test old links and forms | Nupoor, Siddharth, Himesh | 2–3 | [#389](https://github.com/avniproject/avni-product-ops/issues/389) |
+| Feedback rounds and fixes | Nupoor | 3–5 | [#383](https://github.com/avniproject/avni-product-ops/issues/383) |
 
 **Sector texts on the Solutions page: who reviews which**
 
@@ -118,7 +118,7 @@ These block Nupoor's work until they are done. None is much work once started.
 - [ ] Features page (Siddharth)
 - [ ] Test the CMS end to end (Siddharth)
 - [ ] Test sign-up end to end
-- [ ] Add security settings on the server (card #390)
+- [ ] Review the security settings on the server (already in place; card #390)
 - [ ] Add visitor tracking (Nupoor, Siddharth)
 - [ ] Check the demo logins on the Getting Started page
 - [ ] Launch day: switch avniproject.org to the new site, test old links and forms
@@ -143,7 +143,7 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
-| 4 Dec 2026 | Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
+| 4 Dec 2026 | Hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
 | 3 Dec 2026 | Fixed the hidden-from-Google bug; forwarding for every old address; Getting Started page; 10-year ribbon in place of the expired Launchpad strip |
 | 30 Nov 2026 | One pair of buttons sitewide; one inbox for requests (built, not yet switched on); 48 missing videos added |
 | 29 Nov 2026 | Homepage drafts A and B for review; author photos and roles |
