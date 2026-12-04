@@ -25,7 +25,7 @@ export interface ImpactStory {
 
 const ADVANCE_MS = 7000;
 
-export default function ImpactStories({ stories }: { stories: ImpactStory[] }) {
+export default function ImpactStories({ stories, title = 'Impact Stories' }: { stories: ImpactStory[]; title?: string }) {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
 
@@ -49,7 +49,7 @@ export default function ImpactStories({ stories }: { stories: ImpactStory[] }) {
             IN THE FIELD
           </p>
           <h2 className="font-anek font-bold text-3xl md:text-4xl lg:text-5xl xl:text-[64px] leading-tight text-[#0b2540] mb-3 md:mb-4">
-            Impact Stories
+            {title}
           </h2>
           <p className="font-noto text-sm md:text-base lg:text-lg xl:text-[20px] leading-relaxed text-[#000000]">
             Used for health, education, water, livelihoods and more
