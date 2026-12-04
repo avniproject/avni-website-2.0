@@ -14,6 +14,7 @@ import Footer from '@/components/layout/Footer';
 import TrustedBy from '@/components/sections/TrustedBy';
 import BookDemoLink from '@/components/ui/BookDemoLink';
 import FadeIn from '@/components/ui/FadeIn';
+import Highlight from '@/components/ui/Highlight';
 import PreviewNote from '@/components/preview/PreviewNote';
 import { getAllCaseStudies } from '@/lib/markdown';
 import { testimonials } from '@/data/testimonials';
@@ -112,29 +113,32 @@ export default async function HomePreviewA() {
     <>
       <Header />
       <main className="[&_p]:hyphens-none">
-        {/* Hero: who it is for, what it does, one main action */}
-        <section className="bg-white pt-[120px] lg:pt-[136px] pb-12 md:pb-16">
-          <div className={`${WIDTH} grid grid-cols-1 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] gap-10 lg:gap-16 items-center`}>
-            <div>
-              <p className={EYEBROW}>Open source · For NGOs and their frontline teams</p>
-              <h1 className="font-anek font-bold text-4xl sm:text-5xl lg:text-[60px] leading-[1.05] text-[#0b2540] mb-5">
-                The app for frontline teams at NGOs
+        {/* Hero: frontline workers themselves, full width, with who Avni is for on top */}
+        <section className="relative mt-[72px] md:min-h-[640px] lg:min-h-[680px] flex items-end md:items-center overflow-hidden bg-[#1c1917]">
+          {/* On phones the photo sits above the words and fades into the dark band; from md up the words sit on it */}
+          <div className="absolute inset-x-0 top-0 h-[340px] md:h-auto md:inset-0">
+            <Image src="/img/2023-10-04-my-reflections-from-first-Avni-field-visit-after-joining-as-ba/dharampur_arogya_saheli.webp" alt="A room full of Arogya Sahelis, community health workers, raising their hands at a meeting" fill priority sizes="100vw" className="object-cover object-[65%_60%] md:object-[70%_center]" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/0 via-black/10 to-[#1c1917] md:bg-gradient-to-r md:from-black/80 md:via-black/50 md:to-black/0" aria-hidden="true" />
+          </div>
+          <div className={`relative ${WIDTH} w-full pt-[290px] pb-12 md:py-20`}>
+            <div className="max-w-xl">
+              <p className="font-noto text-sm font-semibold text-white/85 mb-3">Open source · For NGOs and their frontline teams</p>
+              <h1 className="font-anek font-bold text-4xl sm:text-5xl lg:text-[60px] leading-[1.05] text-white mb-5 md:w-[min(680px,90vw)]">
+                The app for <Highlight variant="underline">frontline teams</Highlight> at NGOs
               </h1>
-              <p className="font-noto text-lg leading-relaxed text-[#475467] mb-8 max-w-xl">
+              <p className="font-noto text-lg leading-relaxed text-white/90 mb-8">
                 Frontline workers collect data on the phone, even offline. Supervisors see who needs a follow-up. Managers see progress as it happens.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 mb-8">
-                <PrimaryButton href="/signup">Try Avni free <ArrowRight size={16} /></PrimaryButton>
+                <PrimaryButton href="/signup">Get started <ArrowRight size={16} /></PrimaryButton>
                 <BookDemoLink className={demoButton}>Book a demo</BookDemoLink>
               </div>
-              <ul className="flex flex-wrap gap-x-6 gap-y-2 font-noto text-sm text-[#475467]">
+              <ul className="flex flex-wrap gap-x-6 gap-y-2 font-noto text-sm text-white/90">
                 {['Free plan to start', 'Works offline', 'Used by 60+ NGOs'].map(t => (
-                  <li key={t} className="flex items-center gap-1.5"><Check size={16} className="text-[#2a7559]" /> {t}</li>
+                  <li key={t} className="flex items-center gap-1.5"><Check size={16} className="text-[#FFD84D]" /> {t}</li>
                 ))}
               </ul>
-            </div>
-            <div className="relative aspect-[960/1120] w-full max-w-[440px] mx-auto rounded-3xl overflow-hidden">
-              <Image src="/img/preview/field-worker.webp" alt="A health worker records a visit on Avni with a woman at her doorstep" fill priority sizes="(max-width: 1024px) 90vw, 440px" className="object-cover" />
+              <p className="font-noto text-xs text-white/70 mt-10">Arogya Sahelis at their monthly meeting · Dharampur, Gujarat</p>
             </div>
           </div>
         </section>
@@ -146,7 +150,7 @@ export default async function HomePreviewA() {
           <div className={WIDTH}>
             <div className="max-w-2xl mb-12">
               <p className={EYEBROW}>How it works</p>
-              <h2 className={H2}>From the first form to the funder report, in one app</h2>
+              <h2 className={H2}>From the first form to the funder report, <Highlight>in one app</Highlight></h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {steps.map((step, i) => (
@@ -270,7 +274,7 @@ export default async function HomePreviewA() {
                 <p className="font-noto text-[17px] leading-relaxed text-[#475467]">Start free, or talk to us about your programme and we will show you Avni with an example close to your work.</p>
               </div>
               <div className="flex flex-col sm:flex-row gap-3 flex-shrink-0">
-                <PrimaryButton href="/signup">Try Avni free <ArrowRight size={16} /></PrimaryButton>
+                <PrimaryButton href="/signup">Get started <ArrowRight size={16} /></PrimaryButton>
                 <BookDemoLink className={demoButton}>Book a demo</BookDemoLink>
               </div>
             </div>
@@ -278,7 +282,7 @@ export default async function HomePreviewA() {
         </section>
       </main>
       <Footer />
-      <PreviewNote name="Preview A" idea="Leads with who Avni is for (frontline teams at NGOs), beside a field photo, then how it works with real screens." />
+      <PreviewNote name="Preview A" idea="Opens on frontline workers themselves, full width, with who Avni is for on top; then how it works with real screens." />
     </>
   );
 }

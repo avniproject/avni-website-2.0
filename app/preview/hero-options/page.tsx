@@ -29,7 +29,7 @@ const PHOTOS = {
   homeVisit: { src: '/img/how-avni-has-become-pillar-of-community-MIS-at-ASHWINI/ASHWINI_Community_Pro_1.webp', alt: 'A health worker checks a child at the doorway of a thatched home', caption: 'A home visit · Ashwini, Gudalur' },
   sahelis: { src: '/img/2023-10-04-my-reflections-from-first-Avni-field-visit-after-joining-as-ba/dharampur_arogya_saheli.webp', alt: 'A room full of Arogya Sahelis in pink saris, hands raised', caption: 'Arogya Sahelis at their monthly meeting · Dharampur, Gujarat' },
   child: { src: '/img/2024-09-17-My-First-Field-Visit-to-Harsha-Trust-Seeing-Avni’s-Impact-in-Action/APF_Blog_3.webp', alt: 'A field worker measures a young child', caption: 'Child growth monitoring · Harsha Trust, Odisha' },
-  water: { src: '/img/2022-04-19-field-visit-rejuvenating-water-bodies/lake1-pooja-pic3.webp', alt: 'Villagers and field staff at the pooja that opens desilting work on a lake', caption: 'Start of lake desilting work · Grama Vikas, Kolar' },
+  water: { src: '/img/2024-11-11-jal-jeevan-mission-arghyam/1.webp', alt: 'Villagers gathered for a meeting in front of a house', caption: 'A village meeting · Jal Jeevan Mission, with Arghyam' },
   sports: { src: '/img/2026-07-20-visiting-khelmel-raigarh/khelmel-4.webp', alt: 'Children playing on a village ground', caption: 'Sports for children · Khelmel, Raigarh' },
   crafts: { src: '/img/2026-08-06-udgam-handicrafts-mumbai/udgam-6.webp', alt: 'A register and a phone side by side as work moves to Avni', caption: 'From register to phone · Udgam, Mumbai' },
   teens: { src: '/img/2025-05-02-ihmp-strengthening-adolescent-health/I2.webp', alt: 'Adolescent girls at a session with a tablet', caption: 'Adolescent health sessions · IHMP' },

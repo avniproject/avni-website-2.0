@@ -15,6 +15,7 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import BookDemoLink from '@/components/ui/BookDemoLink';
 import FadeIn from '@/components/ui/FadeIn';
+import Highlight from '@/components/ui/Highlight';
 import PreviewNote from '@/components/preview/PreviewNote';
 import { getAllCaseStudies } from '@/lib/markdown';
 import { testimonials } from '@/data/testimonials';
@@ -94,6 +95,15 @@ const paths = [
   },
 ];
 
+// Partners at work, one photo for each kind of programme, all from visits written up on the blog
+const atWork = [
+  { src: '/img/how-avni-has-become-pillar-of-community-MIS-at-ASHWINI/ASHWINI_Community_Pro_1.webp', alt: 'A health worker checks a child at the doorway of a thatched home', sector: 'Health', where: 'Ashwini, Gudalur' },
+  { src: '/img/2024-11-11-jal-jeevan-mission-arghyam/1.webp', alt: 'Villagers gathered for a meeting in front of a house', sector: 'Water', where: 'Jal Jeevan Mission, with Arghyam' },
+  { src: '/img/2025-05-02-ihmp-strengthening-adolescent-health/I2.webp', alt: 'Adolescent girls at a session with a tablet', sector: 'Adolescents', where: 'IHMP' },
+  { src: '/img/2026-07-20-visiting-khelmel-raigarh/khelmel-4.webp', alt: 'Children playing on a village ground', sector: 'Sports', where: 'Khelmel, Raigarh' },
+  { src: '/img/2026-08-06-udgam-handicrafts-mumbai/udgam-6.webp', alt: 'A register and a phone side by side as records move to Avni', sector: 'Livelihoods', where: 'Udgam, Mumbai' },
+];
+
 const FEATURED_SECTORS = ['Healthcare', 'Water & Sanitation', 'Education'];
 
 export default async function HomePreviewB() {
@@ -109,17 +119,16 @@ export default async function HomePreviewB() {
     <>
       <Header />
       <main className="[&_p]:hyphens-none">
-        {/* Hero: the promise, then the product */}
-        <section className="relative bg-white pt-[112px] lg:pt-[124px] overflow-hidden">
-          <div className="absolute inset-x-0 bottom-0 h-[58%] bg-gradient-to-b from-white to-[#EEF5F1]" aria-hidden="true" />
+        {/* Hero: the promise, then partners at work in five kinds of programme */}
+        <section className="bg-white pt-[112px] lg:pt-[124px] pb-14 md:pb-20">
           <div className={`relative ${WIDTH} text-center`}>
             <p className="inline-flex items-center gap-2 rounded-full border border-[#D6E6DD] bg-[#F3F8F5] px-4 py-1.5 font-noto text-[13px] font-semibold text-[#2a7559] mb-6">
               Open source · Made in India for NGOs
             </p>
             <h1 className="font-anek text-[33px] sm:text-[56px] lg:text-[64px] leading-[1.04] tracking-[-0.01em] text-[#0b2540] mb-6">
-              <span className="font-light">Every visit </span><span className="font-semibold whitespace-nowrap">recorded.</span><br />
-              <span className="font-light">Every person </span><span className="font-semibold whitespace-nowrap">followed up.</span><br />
-              <span className="font-light">Every programme </span><span className="font-semibold whitespace-nowrap text-[#2a7559]">measured.</span>
+              <span className="font-light">Every visit </span><span className="font-semibold whitespace-nowrap"><Highlight>recorded.</Highlight></span><br />
+              <span className="font-light">Every person </span><span className="font-semibold whitespace-nowrap"><Highlight>followed up.</Highlight></span><br />
+              <span className="font-light">Every programme </span><span className="font-semibold whitespace-nowrap"><Highlight>measured.</Highlight></span>
             </h1>
             <p className="font-noto text-lg md:text-xl leading-relaxed text-[#475467] max-w-2xl mx-auto mb-7">
               Avni is the app NGO frontline teams use to run field programmes: collect data on the phone, even offline, follow up each person over time, and see progress live.
@@ -129,8 +138,43 @@ export default async function HomePreviewB() {
               <BookDemoLink className={SECONDARY}>Book a demo</BookDemoLink>
             </div>
             <p className="font-noto text-sm text-[#667085] mb-10">Free plan to start · Works offline · No coding needed</p>
+          </div>
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <ul className="flex lg:grid lg:grid-cols-5 gap-4 overflow-x-auto lg:overflow-visible snap-x snap-mandatory pb-2 -mx-4 px-4 sm:mx-0 sm:px-0">
+              {atWork.map(({ src, alt, sector, where }, i) => (
+                <li key={sector} className={`snap-start flex-shrink-0 w-[68%] sm:w-[40%] lg:w-auto ${i % 2 ? 'lg:mt-8' : ''}`}>
+                  <figure>
+                    <div className="relative aspect-[4/5] rounded-2xl overflow-hidden">
+                      <Image src={src} alt={alt} fill priority={i < 3} sizes="(max-width: 640px) 68vw, (max-width: 1024px) 40vw, 240px" className="object-cover" />
+                      <span className="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 font-noto text-xs font-semibold text-[#0b2540]">{sector}</span>
+                    </div>
+                    <figcaption className="mt-2 font-noto text-xs text-[#667085]">{where}</figcaption>
+                  </figure>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
 
-            {/* Product stage: real screens, in the order the work happens */}
+        {/* Partners */}
+        <section className="bg-white py-12 md:py-14 border-b border-[#EFEDE8]">
+          <div className={WIDTH}>
+            <p className="text-center font-noto text-[15px] text-[#475467] mb-8">Trusted by <span className="font-semibold text-[#0b2540]">60+ NGOs</span> across India</p>
+            <ul className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-x-8 gap-y-6 items-center">
+              {logos.map(p => (
+                <li key={p.name} className="relative h-12">
+                  <Image src={p.logo} alt={p.name} fill sizes="140px" className="object-contain" />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* How it works: real screens, in the order the work happens */}
+        <section className="bg-gradient-to-b from-white to-[#EEF5F1] pt-16 md:pt-24">
+          <div className={`${WIDTH} text-center`}>
+            <p className={EYEBROW}>How it works</p>
+            <h2 className={`${H2} mb-12`}>One app, from the first form to the funder report</h2>
             <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] gap-10 md:gap-8 items-end pb-14 md:pb-20">
               <FadeIn className="hidden md:block">
                 <Browser label="App Designer">
@@ -155,20 +199,6 @@ export default async function HomePreviewB() {
                 <StageLabel n={3}>See progress</StageLabel>
               </FadeIn>
             </div>
-          </div>
-        </section>
-
-        {/* Partners */}
-        <section className="bg-white py-12 md:py-14 border-b border-[#EFEDE8]">
-          <div className={WIDTH}>
-            <p className="text-center font-noto text-[15px] text-[#475467] mb-8">Trusted by <span className="font-semibold text-[#0b2540]">60+ NGOs</span> across India</p>
-            <ul className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-x-8 gap-y-6 items-center">
-              {logos.map(p => (
-                <li key={p.name} className="relative h-12">
-                  <Image src={p.logo} alt={p.name} fill sizes="140px" className="object-contain" />
-                </li>
-              ))}
-            </ul>
           </div>
         </section>
 
@@ -279,7 +309,7 @@ export default async function HomePreviewB() {
         </section>
       </main>
       <Footer />
-      <PreviewNote name="Preview B (recommended)" idea="Leads with the promise for all three roles, then real Avni screens in the order the work happens, proof, and three ways to start." />
+      <PreviewNote name="Preview B (recommended)" idea="Leads with the promise for all three roles and partners at work in five kinds of programme, then real Avni screens in the order the work happens, proof, and three ways to start." />
     </>
   );
 }
