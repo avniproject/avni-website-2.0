@@ -81,6 +81,44 @@ export default function HeroOptions() {
           <p className="font-noto text-[15px] text-[#475467]">Same words and buttons in each, only the placement of photos changes. All photos are from partner visits already on the site. Options 5 to 7 are shorter takes on the full-width photo, for preview A.</p>
         </div>
 
+        {/* 8. Preview B as a homepage: a short promise, then people and the app as one big picture */}
+        <OptionLabel n={8} title="B, made to feel like a homepage" note="Shorter words, then one big picture right in the first screen: five photos edge to edge with the Avni app rising out of the middle. Captions move into the photos, so it reads as a front door, not a report." />
+        <section className="relative bg-white pt-12 md:pt-16 overflow-hidden">
+          <div className="absolute inset-x-0 bottom-0 h-[45%] bg-[#EEF5F1]" aria-hidden />
+          <div className={`relative ${WIDTH} text-center`}>
+            <h2 className="font-anek text-[34px] sm:text-[52px] lg:text-[60px] leading-[1.05] text-[#0b2540] mb-5">
+              <span className="font-light">Every visit </span><span className="font-semibold"><Highlight>recorded.</Highlight></span>{' '}
+              <br className="hidden sm:block" />
+              <span className="font-light">Every programme </span><span className="font-semibold"><Highlight>measured.</Highlight></span>
+            </h2>
+            <p className={`${LEDE} max-w-2xl mx-auto mb-7`}>Avni is the open-source app NGO frontline teams use to run field programmes, even offline.</p>
+            <div className="flex justify-center mb-12 md:mb-14"><Buttons /></div>
+          </div>
+          <div className="relative">
+            <ul className="grid grid-cols-3 lg:grid-cols-5 gap-2 md:gap-3 px-2 md:px-3">
+              {[
+                { p: PHOTOS.homeVisit, sector: 'Health' },
+                { p: PHOTOS.water, sector: 'Water' },
+                { p: PHOTOS.teens, sector: 'Adolescents' },
+                { p: PHOTOS.sports, sector: 'Sports' },
+                { p: PHOTOS.crafts, sector: 'Livelihoods' },
+              ].map(({ p, sector }, i) => (
+                <li key={sector} className={`relative h-[220px] sm:h-[300px] lg:h-[380px] rounded-xl overflow-hidden ${i > 2 ? 'hidden lg:block' : ''}`}>
+                  <Image src={p.src} alt={p.alt} title={p.caption} fill sizes="(max-width: 1024px) 33vw, 20vw" className="object-cover" />
+                  <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/60 to-black/0" aria-hidden />
+                  {/* the photo under the phone (middle of three on phones, of five on desktop) drops its label */}
+                  <p className={`absolute left-3 bottom-3 right-3 text-left ${i === 1 ? 'max-lg:hidden' : ''} ${i === 2 ? 'lg:hidden' : ''}`}>
+                    <span className="block font-anek font-semibold text-white text-base md:text-lg leading-tight">{sector}</span>
+                    <span className="hidden md:block font-noto text-[11px] text-white/80">{p.caption.split(' · ')[1]}</span>
+                  </p>
+                </li>
+              ))}
+            </ul>
+            <div className="absolute left-1/2 -translate-x-1/2 -top-6 md:-top-10"><Phone width="w-[120px] sm:w-[150px] lg:w-[190px]" /></div>
+          </div>
+          <div className="h-10 md:h-14" />
+        </section>
+
         {/* Shorter takes on the full-width photo, for preview A */}
         <OptionLabel n={5} title="Half and half" note="Words on white on the left, the photo fills the right half to the edge of the screen. About half the height of the full-width banner." />
         <section className="bg-white">
