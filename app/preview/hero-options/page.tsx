@@ -11,6 +11,7 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import Header from '@/components/layout/Header';
 import BookDemoLink from '@/components/ui/BookDemoLink';
+import Highlight from '@/components/ui/Highlight';
 
 export const metadata: Metadata = {
   title: 'Hero options | Avni',
@@ -77,8 +78,56 @@ export default function HeroOptions() {
       <main className="pt-[72px] [&_p]:hyphens-none">
         <div className={`${WIDTH} py-8`}>
           <h1 className="font-anek font-bold text-2xl text-[#0b2540] mb-1">Homepage hero: four ways to show people</h1>
-          <p className="font-noto text-[15px] text-[#475467]">Same words and buttons in each, only the placement of photos changes. All photos are from partner visits already on the site.</p>
+          <p className="font-noto text-[15px] text-[#475467]">Same words and buttons in each, only the placement of photos changes. All photos are from partner visits already on the site. Options 5 to 7 are shorter takes on the full-width photo, for preview A.</p>
         </div>
+
+        {/* Shorter takes on the full-width photo, for preview A */}
+        <OptionLabel n={5} title="Half and half" note="Words on white on the left, the photo fills the right half to the edge of the screen. About half the height of the full-width banner." />
+        <section className="bg-white">
+          <div className="grid grid-cols-1 lg:grid-cols-2 lg:min-h-[500px]">
+            <div className="relative h-[240px] sm:h-[320px] lg:h-auto lg:order-2">
+              <Image src={PHOTOS.sahelis.src} alt={PHOTOS.sahelis.alt} fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover object-[65%_center]" />
+              <p className="absolute right-3 bottom-3 rounded-full bg-black/55 px-3 py-1 font-noto text-[11px] text-white">{PHOTOS.sahelis.caption}</p>
+            </div>
+            <div className="flex items-center px-4 sm:px-6 lg:pl-[max(2rem,calc((100vw-72rem)/2+2rem))] lg:pr-14 py-12 lg:py-16">
+              <div className="max-w-xl">
+                <p className="font-noto text-sm font-semibold text-[#2a7559] mb-3">Open source · For NGOs and their frontline teams</p>
+                <h2 className={`${H1} mb-5`}>The app for <Highlight>frontline teams</Highlight> at NGOs</h2>
+                <p className={`${LEDE} mb-8`}>Frontline workers collect data on the phone, even offline. Supervisors see who needs a follow-up. Managers see progress as it happens.</p>
+                <Buttons />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <OptionLabel n={6} title="Short banner" note="Same full-width photo with the words on it, cut to about 440px tall, with fewer lines of text." />
+        <section className="relative h-[440px] sm:h-[460px] flex items-center overflow-hidden bg-[#1c1917]">
+          <Image src={PHOTOS.sahelis.src} alt={PHOTOS.sahelis.alt} fill sizes="100vw" className="object-cover object-[70%_45%]" />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/55 to-black/10" aria-hidden />
+          <div className={`relative ${WIDTH} w-full`}>
+            <div className="max-w-2xl">
+              <h2 className="font-anek font-bold text-4xl sm:text-5xl lg:text-[56px] leading-[1.05] text-white mb-4">The app for <Highlight variant="underline">frontline teams</Highlight> at NGOs</h2>
+              <p className="font-noto text-lg leading-relaxed text-white/90 mb-7 max-w-lg">Collect data on the phone, even offline. Follow up every person. See progress as it happens.</p>
+              <Buttons />
+            </div>
+          </div>
+          <p className="absolute right-4 bottom-3 font-noto text-[11px] text-white/75">{PHOTOS.sahelis.caption}</p>
+        </section>
+
+        <OptionLabel n={7} title="Words first, then a wide photo strip" note="Words and buttons on white, side by side; under them a wide, shallow strip of the photo across the screen." />
+        <section className="bg-white pt-12 md:pt-16">
+          <div className={`${WIDTH} grid grid-cols-1 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] gap-6 lg:gap-12 items-end mb-10`}>
+            <h2 className={H1}>The app for <Highlight>frontline teams</Highlight> at NGOs</h2>
+            <div>
+              <p className={`${LEDE} mb-6`}>Frontline workers collect data on the phone, even offline. Supervisors see who needs a follow-up. Managers see progress as it happens.</p>
+              <Buttons />
+            </div>
+          </div>
+          <div className="relative h-[220px] sm:h-[280px] lg:h-[320px]">
+            <Image src={PHOTOS.sahelis.src} alt={PHOTOS.sahelis.alt} fill sizes="100vw" className="object-cover object-[50%_55%]" />
+            <p className="absolute right-4 bottom-3 rounded-full bg-black/55 px-3 py-1 font-noto text-[11px] text-white">{PHOTOS.sahelis.caption}</p>
+          </div>
+        </section>
 
         {/* 1. Split: one strong photo with the app on top of it */}
         <OptionLabel n={1} title="Person and product together" note="One field photo on the right, the Avni app laid over its corner. Says: real people use this, and here is what they use." />
