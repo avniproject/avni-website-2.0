@@ -8,16 +8,7 @@ import { VideoModal } from "@/components/ui";
 import BookDemoLink from "@/components/ui/BookDemoLink";
 import Container from "@/components/ui/Container";
 
-// The homepage banner. Previews pass their own badge, headline and subtitle to try other wording
-// on the same photo and layout; the homepage uses the defaults.
-interface HeroProps {
-  badge?: string;
-  title?: React.ReactNode;
-  subtitle?: string;
-  smallerTitle?: boolean;
-}
-
-export default function Hero({ badge, title, subtitle, smallerTitle }: HeroProps = {}) {
+export default function Hero() {
   const [isVideoOpen, setIsVideoOpen] = useState(false);
   return (
     <section className="relative bg-[#fcfcfc] pt-[108px] md:pt-[120px] lg:pt-[140px]">
@@ -27,13 +18,11 @@ export default function Hero({ badge, title, subtitle, smallerTitle }: HeroProps
         <div className="w-full lg:w-1/2 order-2 lg:order-1">
           {/* Top badge */}
           <p className="font-anek font-bold text-xs md:text-sm lg:text-base leading-tight text-[#B8481F] uppercase mb-4 md:mb-6 lg:mb-[26px] text-center lg:text-left">
-            {badge ?? 'Open source • For NGOs and their frontline teams'}
+            Open source • For NGOs and their frontline teams
           </p>
           
           {/* Main Heading */}
-          {/* A long headline can run a size smaller so it stays within four lines */}
-          <h1 className={`font-anek font-medium ${smallerTitle ? 'text-[34px] md:text-5xl lg:text-[50px] leading-[1.12]' : 'text-4xl md:text-5xl lg:text-6xl 2xl:text-[86px] leading-tight md:leading-tight lg:leading-[1.05]'} text-[#0b2540] mb-4 md:mb-6 lg:mb-[19px] text-center lg:text-left`}>
-            {title ?? <>
+          <h1 className="font-anek font-medium text-4xl md:text-5xl lg:text-6xl 2xl:text-[86px] leading-tight md:leading-tight lg:leading-[1.05] text-[#0b2540] mb-4 md:mb-6 lg:mb-[19px] text-center lg:text-left">
             The app for{' '}
             <span className="relative inline z-10">
               frontline
@@ -44,12 +33,11 @@ export default function Hero({ badge, title, subtitle, smallerTitle }: HeroProps
               <span className="absolute bottom-[2px] md:bottom-[4px] lg:bottom-[8px] left-0 right-0 h-[10px] md:h-[14px] lg:h-[18px] bg-[#FFD84D] z-[-1]"></span>
             </span>{' '}
             at NGOs
-            </>}
           </h1>
           
           {/* Subtitle */}
           <p className="font-noto text-base md:text-lg lg:text-xl leading-relaxed text-[#344054] mb-6 md:mb-8 lg:mb-[40px] max-w-xl mx-auto lg:mx-0 text-center lg:text-left">
-            {subtitle ?? 'Frontline workers collect data on the phone, even offline. Supervisors see who needs a follow-up. Managers see progress as it happens.'}
+            Frontline workers collect data on the phone, even offline. Supervisors see who needs a follow-up. Managers see progress as it happens.
           </p>
           
           {/* Buttons */}
