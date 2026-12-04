@@ -65,7 +65,7 @@ const capabilities: { icon: LucideIcon; title: string; text: string }[] = [
 
 const numbers = [
   { value: '11.1M', label: 'people served' },
-  { value: '60+', label: 'NGOs use Avni' },
+  { value: '70+', label: 'NGOs use Avni' },
   { value: '26 of 27', label: 'partners renewed in 2025' },
   { value: '10 years', label: 'building with NGOs' },
 ];
@@ -159,7 +159,7 @@ export default async function HomePreviewB() {
         {/* Partners */}
         <section className="bg-white py-12 md:py-14 border-b border-[#EFEDE8]">
           <div className={WIDTH}>
-            <p className="text-center font-noto text-[15px] text-[#475467] mb-8">Trusted by <span className="font-semibold text-[#0b2540]">60+ NGOs</span> across India</p>
+            <p className="text-center font-noto text-[15px] text-[#475467] mb-8">Trusted by <span className="font-semibold text-[#0b2540]">70+ NGOs</span> across India</p>
             <ul className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-x-8 gap-y-6 items-center">
               {logos.map(p => (
                 <li key={p.name} className="relative h-12">

@@ -94,7 +94,7 @@ const reasons = [
 
 const numbers = [
   { value: '11.1M', label: 'people served' },
-  { value: '60+', label: 'NGOs use Avni' },
+  { value: '70+', label: 'NGOs use Avni' },
   { value: '26 of 27', label: 'partners renewed in 2025' },
   { value: '10 years', label: 'of building with NGOs' },
 ];
@@ -134,7 +134,7 @@ export default async function HomePreviewA() {
                 <BookDemoLink className={demoButton}>Book a demo</BookDemoLink>
               </div>
               <ul className="flex flex-wrap gap-x-6 gap-y-2 font-noto text-sm text-white/90">
-                {['Free plan to start', 'Works offline', 'Used by 60+ NGOs'].map(t => (
+                {['Free plan to start', 'Works offline', 'Used by 70+ NGOs'].map(t => (
                   <li key={t} className="flex items-center gap-1.5"><Check size={16} className="text-[#FFD84D]" /> {t}</li>
                 ))}
               </ul>

@@ -76,7 +76,7 @@ export const pageMetadata = {
   
   about: {
     title: 'About Avni - Empowering NGOs with Digital Tools',
-    description: 'Learn about Avni\'s mission to digitize field work for NGOs. Open-source platform built by nonprofits, for nonprofits, serving 11M+ individuals across 60+ organizations.',
+    description: 'Learn about Avni\'s mission to digitize field work for NGOs. Open-source platform built by nonprofits, for nonprofits, serving 11M+ individuals across 70+ organizations.',
     keywords: ['about avni', 'NGO technology', 'digital transformation', 'nonprofit software'],
   },
   

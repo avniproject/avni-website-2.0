@@ -10,7 +10,7 @@ The new website is mostly built and running on a preview address. Roughly **20 h
 
 - **Live preview:** [avni-website-new.netlify.app](https://avni-website-new.netlify.app). The current site at avniproject.org is untouched until launch day.
 - **Biggest open decision:** which homepage design to use. Previews A and B are with Arjun for review.
-- **Biggest open content gap:** the About / Our story page. The old sites have almost no written history, so it needs the team's input.
+- **Our story is live on the About page.** Still to add: the team photos, and Arjun's fact check.
 - **Goal:** launch in Avni's 10th year, with the "10 years of Avni" ribbon on the homepage.
 
 ## For reviewers: what to look at and where to give feedback
@@ -20,7 +20,7 @@ Find your name, open the preview, then write your inputs in the linked tab of th
 | Reviewer | What to review | Preview | Give your inputs here |
 | --- | --- | --- | --- |
 | Arjun | Homepage: choose A or B, and the hero | [Preview A](https://avni-website-new.netlify.app/preview/home-a/) · [Preview B](https://avni-website-new.netlify.app/preview/home-b/) · [Hero options](https://avni-website-new.netlify.app/preview/hero-options/) | [Homepage review tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=5) |
-| Arjun | Our story (new About page): facts and wording, and whether to name founders | [Our story](https://avni-website-new.netlify.app/preview/our-story/) | [Page owners tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=1106664628), Notes column |
+| Arjun | Our story (new About page): facts and wording, and whether to name founders | [Our story](https://avni-website-new.netlify.app/about/) | [Page owners tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=1106664628), Notes column |
 | Arjun | Water and Agriculture sector texts | [Water](https://avni-website-new.netlify.app/solutions/?sector=water-sanitation) · [Agriculture](https://avni-website-new.netlify.app/solutions/?sector=agriculture) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
 | Anjali | Healthcare sector text | [Healthcare](https://avni-website-new.netlify.app/solutions/?sector=healthcare) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
 | Mohit | Education and Livelihood sector texts | [Education](https://avni-website-new.netlify.app/solutions/?sector=education) · [Livelihood](https://avni-website-new.netlify.app/solutions/?sector=livelihood) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
@@ -31,13 +31,13 @@ Find your name, open the preview, then write your inputs in the linked tab of th
 
 ## Time left, and who does it
 
-About 17–25 hours of Nupoor's work, or about 3 working days, if review feedback comes back within a day or two. Others need a few hours each. Most of the building is already done, so what is left is mainly swapping in the chosen homepage, one new page, checking, and launch. Feedback rounds are the biggest unknown.
+About 15–22 hours of Nupoor's work, or about 3 working days, if review feedback comes back within a day or two. Others need a few hours each. Most of the building is already done, so what is left is mainly swapping in the chosen homepage, checking, and launch. Feedback rounds are the biggest unknown.
 
 **Hours per person**
 
 | Person | What they own | Hours (rough) |
 | --- | --- | --- |
-| Nupoor | Making the chosen homepage live, Our story page, reading every page, phone checks, feedback fixes, launch-day testing; shares the technical access work | 17–25 |
+| Nupoor | Making the chosen homepage live, Our story team photos, reading every page, phone checks, feedback fixes, launch-day testing; shares the technical access work | 15–22 |
 | Siddharth | Features page; the leads database (one inbox for requests); a health check of the website and its automations; testing the CMS; analytics and SEO with Nupoor; shares the technical access work | Siddharth to estimate |
 | Himesh | Shares the technical access work (domain switch on launch day, anti-spam) | 2–3 |
 | Arjun | Homepage choice, reviewing Our story, Water and Agriculture texts | 4–6 |
@@ -53,7 +53,7 @@ About 17–25 hours of Nupoor's work, or about 3 working days, if review feedbac
 | --- | --- | --- | --- |
 | Choose the homepage | Arjun | 1–2 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Make the chosen homepage the real homepage (with the ribbon) | Nupoor | 2–3 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| About / Our story page: gather the answers, draft and build | Nupoor | 3–5 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| About / Our story page: add the team photos and Arjun's changes | Nupoor | 1–2 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | About / Our story page: review | Arjun | 1 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Read through every page for wrong or placeholder text | Nupoor | 3–4 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Review the sector texts on Solutions | Sector owners (see below) | 1–2 each | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
@@ -126,7 +126,8 @@ These block Nupoor's work until they are done. None is much work once started.
 **Before launch**
 
 - [ ] Make the chosen homepage the real homepage, with the ribbon
-- [ ] Write and build the About / Our story page
+- [x] Write and build the About / Our story page (now the About page)
+- [ ] Add the Founders and team section to Our story (photos from Nupoor)
 - [ ] Read every page for wrong or placeholder text; sector owners review their sector texts
 - [x] Check the whole site on phones (4 Dec: 19 pages checked; nothing scrolls sideways, no broken images; footer fixed)
 - [ ] Switch on and test the leads database (one inbox for requests); then remove the duplicate copy that contact forms still send to Netlify (Siddharth)
@@ -159,7 +160,7 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
-| 4 Dec 2026 | Phone check of all 19 pages, footer fixed for phones; Our story draft, redone in a calmer style (the story in a few paragraphs, the journey in four eras, a Founders and team section waiting for photos); a For reviewers section with preview and feedback links; hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
+| 4 Dec 2026 | NGO count updated from 60+ to 70+ on every page; Phone check of all 19 pages, footer fixed for phones; Our story, redone in a calmer style and made the About page (the story in a few paragraphs, the journey in four eras, a Founders and team section waiting for photos); a For reviewers section with preview and feedback links; hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
 | 3 Dec 2026 | Fixed the hidden-from-Google bug; forwarding for every old address; Getting Started page; 10-year ribbon in place of the expired Launchpad strip |
 | 30 Nov 2026 | One pair of buttons sitewide; one inbox for requests (built, not yet switched on); 48 missing videos added |
 | 29 Nov 2026 | Homepage drafts A and B for review; author photos and roles |

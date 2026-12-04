@@ -65,7 +65,7 @@ export default async function CaseStudiesPage() {
                 Ready to Transform Your Field Operations?
               </h2>
               <p className="font-noto text-lg text-gray-700 mb-8">
-                Join 60+ NGOs using Avni to digitize their field work and measure impact.
+                Join 70+ NGOs using Avni to digitize their field work and measure impact.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a

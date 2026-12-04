@@ -1,149 +1,254 @@
 /**
- * About Page
- * Complete about section with hero, mission cards, and newsletter subscription
+ * About: Our story
+ * Presented the way atecf.org/about does it: the story told in a few paragraphs, the journey
+ * grouped into four eras on one line, photos standing on their own, and every section shaped the
+ * same (small label, heading, short text, space). Every fact comes from Samanvay's deck, the old
+ * Avni and Samanvay sites, the blog's yearly reviews, or the team.
  */
 
+import { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import type { Metadata } from 'next';
+import { ArrowRight } from 'lucide-react';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
+import BookDemoLink from '@/components/ui/BookDemoLink';
+import Highlight from '@/components/ui/Highlight';
 
 export const metadata: Metadata = {
-  title: 'About Us - Avni | Shaping Tomorrow, Today',
-  description: 'Learn about Avni, an open-source platform supporting community health workers and grassroots organizations across India since 2016.',
+  title: 'Our story | Avni',
+  description: 'Avni is built by Samanvay Foundation, a non-profit technology organisation in Bengaluru. Ten years of making technology work for the last mile, from Bahmni to 70+ nonprofits and 11 million people.',
   alternates: { canonical: '/about/' },
 };
+
+const NARROW = 'max-w-2xl mx-auto px-4 sm:px-6 text-center';
+const WIDE = 'max-w-6xl mx-auto px-4 sm:px-6 lg:px-8';
+const LABEL = 'font-noto text-sm font-semibold tracking-[0.16em] uppercase text-[#C2410C] mb-4';
+const H2 = 'font-anek font-bold text-3xl md:text-[38px] leading-tight text-[#0b2540]';
+const BODY = 'font-noto text-[18px] md:text-[20px] leading-[1.8] text-[#475467]';
+const LINK = 'font-semibold text-[#2a7559] hover:text-[#1f5a43]';
+const PRIMARY = 'inline-flex items-center justify-center gap-2 h-12 px-6 rounded-full bg-[#2a7559] text-white font-noto text-[15px] font-semibold hover:bg-[#1f5a43] transition-colors';
+const SECONDARY = 'inline-flex items-center justify-center h-12 px-6 rounded-full border border-[#D0D5DD] bg-white text-[#0b2540] font-noto text-[15px] font-semibold hover:border-[#2a7559] hover:text-[#2a7559] transition-colors';
+
+interface Era {
+  years: string;
+  title: string;
+  points: React.ReactNode[];
+}
+
+const eras: Era[] = [
+  {
+    years: '2012–2016',
+    title: 'Before Avni',
+    points: [
+      'The team that would start Samanvay builds and scales Bahmni, an open-source hospital system',
+      'Bahmni now runs at 500+ sites',
+      'It won the UNDP award for the most important open source product of 2024',
+    ],
+  },
+  {
+    years: '2016–2018',
+    title: 'The beginning',
+    points: [
+      'Samanvay Foundation is set up in Bengaluru in 2016',
+      'It builds OpenCHS, the platform that becomes Avni, for community health workers below the primary health centre',
+      <>Ashwini and SEWA Rural are the first partners, in 2017 (<Link href="/blog/how-avni-has-become-pillar-of-community-MIS-at-ASHWINI/" className={LINK}>Ashwini’s story</Link>)</>,
+      'Calcutta Kids moves its health workers onto Avni in 2018',
+      'Social Alpha backs development until 2020; Project Tech4Dev (Chintu Gudiya Foundation) from 2018',
+    ],
+  },
+  {
+    years: '2019–2022',
+    title: 'Beyond health',
+    points: [
+      <>Avni starts tracking the rejuvenation of water bodies with ATE Chandra Foundation in 2019 (<Link href="/resources/case-studies/2025-04-30-restoring-waterbodies-avni-atecf/" className={LINK}>the story</Link>)</>,
+      'Water, education and social welfare programmes follow',
+      'Avni (अवनि, “earth”) becomes a platform for field work of every kind',
+    ],
+  },
+  {
+    years: '2023–2026',
+    title: 'A community and a public good',
+    points: [
+      'The first Avni conference brings NGOs and partners together in Goa, 2023',
+      'Avni joins the Digital Public Goods Registry, 2024',
+      'Avni starts Launchpad in 2025 to help NGOs go digital, and has run four cohorts so far',
+      'Ten years on: 70+ nonprofits, more than 11 million people reached',
+    ],
+  },
+];
+
+const photos = [
+  { src: '/img/how-avni-has-become-pillar-of-community-MIS-at-ASHWINI/ASHWINI_training.webp', alt: 'The Ashwini community health team standing outside their centre', caption: 'The Ashwini team, Gudalur, 2017 onwards' },
+  { src: '/img/2023-01-12-avni-conference-goa/common/avni-tshirt-group-photo.webp', alt: 'Everyone at the first Avni conference in matching Avni T-shirts on a lawn in Goa', caption: 'The first Avni conference, Goa, 2023' },
+  { src: '/img/2025-12-22-avni-in-2025/Launchpad-1.webp', alt: 'Sessions and a group photo from the first Avni Launchpad cohort', caption: 'The first Launchpad cohort, 2025' },
+];
+
+// Founders and team: one section. Filled in from the photos and roles Nupoor shares; until then
+// the section stays hidden. Founders go first and say so in their role.
+const teamPhoto = null as { src: string; alt: string; caption: string } | null;
+const team: { name: string; role: string; photo: string; linkedin?: string }[] = [];
+
+const work = [
+  { title: 'Build open-source platforms', text: 'Bahmni for hospitals, Avni for field programmes. Free to use, with no licence fee.' },
+  { title: 'Provide implementation support', text: 'We help NGOs set up Avni for their programme, train their teams and stay with them as they grow.' },
+  { title: 'Strengthen the tech ecosystem', text: 'Conferences, Launchpad and an open community, so more of the development sector can use technology well.' },
+];
 
 export default function AboutPage() {
   return (
     <>
       <Header />
-      <main className="bg-white min-h-screen pt-[72px]">
-      {/* Hero Section */}
-      <section className="relative px-6 lg:px-16 xl:px-24 py-16 lg:py-24">
-        <div className="max-w-[1440px] mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
-            {/* Left Content */}
-            <div className="space-y-6 max-w-[580px]">
-              <p className="font-anek font-bold text-[14px] leading-[20px] text-[#fba57f] uppercase tracking-[0.5px]">
-                WHO ARE WE?
-              </p>
-              
-              <h1 className="font-anek font-medium text-[48px] sm:text-[64px] lg:text-[80px] leading-[1.1] text-[#0b2540] -mt-2">
-                Shaping Tomorrow,{' '}
-                <span className="relative inline-block">
-                  <span className="relative z-10">Today!</span>
-                  <span className="absolute bottom-[6px] left-0 right-0 h-[10px] bg-[#FFD84D] -z-0"></span>
-                </span>
-              </h1>
-              
-              <p className="text-[18px] lg:text-[20px] leading-[1.6] text-[rgba(0,0,0,0.75)] font-noto pt-2">
-                Avni started in 2016 as an open-source platform to support community health workers at the grassroots level. It has since evolved to serve diverse fieldwork needs across sectors like water, education, social welfare, and health. The name <span className="font-semibold text-[#419372]">Avni (अवनि)</span> means "earth" in Hindi, symbolising its deep connection to the ground realities it serves.
-              </p>
-            </div>
-
-            {/* Right Content - India Map (SVG already contains markers) */}
-            <div className="relative flex justify-center lg:justify-end">
-              <div className="relative w-full max-w-[600px] lg:max-w-[684px] aspect-[1/1]">
-                <Image
-                  src="/icons/general/indian-map.svg"
-                  alt="India Map showing Avni's reach across 40 NGOs and 25 States"
-                  fill
-                  className="object-contain"
-                  priority
-                />
-              </div>
-            </div>
+      <main className="pt-[72px] [&_p]:hyphens-none [&_li]:hyphens-none">
+        {/* Opening */}
+        <section className="bg-[#FFF7EE] py-20 md:py-28">
+          <div className={NARROW}>
+            <p className={LABEL}>Our story</p>
+            <h1 className="font-anek font-bold text-4xl sm:text-5xl lg:text-[56px] leading-[1.08] text-[#0b2540]">
+              Ten years of making technology work for the <Highlight>last mile</Highlight>
+            </h1>
           </div>
-        </div>
-      </section>
+        </section>
 
-      {/* Mission Cards Section */}
-      <section className="relative px-6 lg:px-16 xl:px-24 py-20 lg:py-28 bg-[#f5f5f5]">
-        <div className="max-w-[1440px] mx-auto">
-          {/* Top Row - 2 Columns */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 mb-20 lg:mb-24">
-            {/* Left Column - Mission Statement */}
-            <div>
-              <h2 className="font-anek font-bold text-[28px] lg:text-[36px] leading-[1.3] text-[#0a1f3d] tracking-tight">
-                Avni was designed to make the most of scarce philanthropic resources — creating an{' '}
-                <span className="bg-[#FFD84D] px-1.5 py-1 box-decoration-clone">affordable, scalable, and comprehensive digital tool</span>
-                {' '}for all non-profit organisations.
-              </h2>
-            </div>
-
-            {/* Right Column - Team Description */}
-            <div className="space-y-7">
-              <p className="font-noto font-normal text-[16px] lg:text-[17px] leading-[1.75] text-[#4a5568] tracking-[0.01em]">
-                Avni was built by a team of technologists and practitioners who have spent decades creating technology that serves real people — especially those working on the frontlines of social change.
+        {/* Who we are: the story in a few paragraphs */}
+        <section className="bg-white py-20 md:py-24">
+          <div className={NARROW}>
+            <p className={LABEL}>Who we are</p>
+            <div className={`${BODY} space-y-5`}>
+              <p>
+                Avni is built by Samanvay Foundation, a non-profit technology organisation in Bengaluru. Our vision is to make technology affordable, accessible and practical for the last mile.
               </p>
-              <p className="font-noto font-normal text-[16px] lg:text-[17px] leading-[1.75] text-[#4a5568] tracking-[0.01em]">
-                Together, they bring over two decades each of experience in software design, consulting, and large-scale product development. Having worked with ThoughtWorks, governments, and non-profits, they have seen firsthand how technology can empower grassroots programs — and where it often falls short.
+              <p>
+                Before Samanvay, our founding team built Bahmni, an open-source hospital system now used at more than 500 sites. In 2016 we set out to do the same for the people who work outside hospitals: community health workers in villages and slums.
+              </p>
+              <p>
+                That work became Avni. Ten years on, it is a recognised digital public good, used by more than 70 nonprofits across health, water, education, livelihoods and more, and has reached more than 11 million people.
               </p>
             </div>
           </div>
+        </section>
 
-          {/* Bottom Row - 3 Value Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-7 lg:gap-8">
-            {/* Card 1 - Collaborative */}
-            <div className="bg-white rounded-[18px] px-7 py-8 lg:px-8 lg:py-9 space-y-4 shadow-[0_4px_12px_rgba(0,0,0,0.06)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.1)] transition-shadow">
-              <h3 className="font-anek font-bold text-[20px] lg:text-[22px] leading-[1.35] text-[#0a1f3d]">
-                Collaborative And Sustainable By Design
-              </h3>
-              <p className="font-noto font-normal text-[15px] lg:text-[16px] leading-[1.7] text-[#5a6c7d]">
-                Avni was created through partnerships with NGOs and governments, using shared learning and open-source principles to make digital transformation affordable and long-lasting.
-              </p>
+        {/* The journey: four eras on one line */}
+        <section className="bg-[#F7F6F2] py-20 md:py-24">
+          <div className={WIDE}>
+            <div className="text-center mb-14">
+              <p className={LABEL}>Avni’s journey</p>
+              <h2 className={H2}>From one health programme to 70+ nonprofits</h2>
             </div>
+            <ol className="grid grid-cols-1 md:grid-cols-4 gap-10 md:gap-8">
+              {eras.map((era, i) => (
+                <li key={era.years} className="relative pl-7 md:pl-0 md:pt-9">
+                  {/* the line: down the left on phones, across the top from md */}
+                  {i < eras.length - 1 && (
+                    <span className="absolute left-[5px] top-2 -bottom-10 w-px md:left-0 md:-right-8 md:top-[5px] md:bottom-auto md:w-auto md:h-px bg-[#E4C9A8]" aria-hidden />
+                  )}
+                  <span className="absolute left-0 top-1 md:top-0 w-[11px] h-[11px] rotate-45 rounded-[2px] bg-[#EE5A2C]" aria-hidden />
+                  <p className="font-anek font-bold text-2xl text-[#EE5A2C] leading-none mb-2">{era.years}</p>
+                  <h3 className="font-anek font-bold text-xl text-[#0b2540] mb-4">{era.title}</h3>
+                  <ul className="space-y-3">
+                    {era.points.map((point, j) => (
+                      <li key={j} className="font-noto text-[15px] leading-relaxed text-[#475467]">{point}</li>
+                    ))}
+                  </ul>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
 
-            {/* Card 2 - Tech Expertise */}
-            <div className="bg-white rounded-[18px] px-7 py-8 lg:px-8 lg:py-9 space-y-4 shadow-[0_4px_12px_rgba(0,0,0,0.06)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.1)] transition-shadow">
-              <h3 className="font-anek font-bold text-[20px] lg:text-[22px] leading-[1.35] text-[#0a1f3d]">
-                Tech Expertise, Grounded In Field Reality
-              </h3>
-              <p className="font-noto font-normal text-[15px] lg:text-[16px] leading-[1.7] text-[#5a6c7d]">
-                With decades of experience in software design and implementation, the Avni team combines technical excellence with a deep understanding of the challenges faced by fieldworkers and non-profits.
-              </p>
+        {/* Photos, on their own */}
+        <section className="bg-white py-20 md:py-24">
+          <div className={WIDE}>
+            <div className="text-center mb-12">
+              <p className={LABEL}>Along the way</p>
+              <h2 className={H2}>The people who made it happen</h2>
             </div>
+            <div className="relative aspect-[16/7] rounded-2xl overflow-hidden mb-4">
+              <Image src="/img/2025-12-22-avni-in-2025/Mahaballipuram.webp" alt="NGO partners and the Avni team at the third Avni conference" fill sizes="(max-width: 1152px) 100vw, 1152px" className="object-cover" />
+            </div>
+            <p className="font-noto text-sm text-[#667085] text-center mb-10">The third Avni conference, Mahabalipuram, 2025</p>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              {photos.map((p) => (
+                <figure key={p.src}>
+                  <div className="relative aspect-[4/3] rounded-xl overflow-hidden mb-3">
+                    <Image src={p.src} alt={p.alt} fill sizes="(max-width: 640px) 100vw, 370px" className="object-cover" />
+                  </div>
+                  <figcaption className="font-noto text-sm text-[#667085] text-center">{p.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+            <p className={`${BODY} text-center max-w-2xl mx-auto mt-12`}>
+              Thank you to every partner, field worker and supporter who has been part of this journey.
+            </p>
+          </div>
+        </section>
 
-            {/* Card 3 - Purpose Driven */}
-            <div className="bg-white rounded-[18px] px-7 py-8 lg:px-8 lg:py-9 space-y-4 shadow-[0_4px_12px_rgba(0,0,0,0.06)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.1)] transition-shadow">
-              <h3 className="font-anek font-bold text-[20px] lg:text-[22px] leading-[1.35] text-[#0a1f3d]">
-                Purpose-Driven. Impact-Proven.
-              </h3>
-              <p className="font-noto font-normal text-[15px] lg:text-[16px] leading-[1.7] text-[#5a6c7d]">
-                Since 2016, the team has grown Avni into a trusted platform that supports over 60 NGOs across multiple sectors — helping them turn data into insights, and insights into impact.
-              </p>
+        {/* What we do: three columns, no boxes */}
+        <section className="bg-[#FFF7EE] py-20 md:py-24">
+          <div className={WIDE}>
+            <div className="text-center mb-12">
+              <p className={LABEL}>What we do</p>
+              <h2 className={H2}>Three things, for ten years</h2>
+            </div>
+            <ol className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12 text-center">
+              {work.map((w) => (
+                <li key={w.title}>
+                  <h3 className="font-anek font-bold text-xl text-[#0b2540] mb-3">{w.title}</h3>
+                  <p className="font-noto text-[15px] leading-relaxed text-[#475467]">{w.text}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        {/* Founders and team: one group photo of everyone, then each person */}
+        {(teamPhoto || team.length > 0) && (
+        <section className="bg-[#F7F6F2] py-20 md:py-24">
+          <div className={WIDE}>
+            <div className="text-center mb-12">
+              <p className={LABEL}>Founders and team</p>
+              <h2 className={H2}>The people behind Avni</h2>
+            </div>
+            {teamPhoto && (
+              <figure className="mb-14">
+                <div className="relative aspect-[16/7] rounded-2xl overflow-hidden mb-4">
+                  <Image src={teamPhoto.src} alt={teamPhoto.alt} fill sizes="(max-width: 1152px) 100vw, 1152px" className="object-cover" />
+                </div>
+                <figcaption className="font-noto text-sm text-[#667085] text-center">{teamPhoto.caption}</figcaption>
+              </figure>
+            )}
+            {team.length > 0 && (
+              <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-10 text-center">
+                {team.map((p) => (
+                  <li key={p.name}>
+                    <div className="relative aspect-square rounded-2xl overflow-hidden mb-4 bg-[#F7F6F2]">
+                      <Image src={p.photo} alt={p.name} fill sizes="(max-width: 640px) 50vw, 270px" className="object-cover" />
+                    </div>
+                    <p className="font-anek font-bold text-lg text-[#0b2540]">
+                      {p.linkedin ? <a href={p.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-[#2a7559]">{p.name}</a> : p.name}
+                    </p>
+                    <p className="font-noto text-sm text-[#667085]">{p.role}</p>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </section>
+        )}
+
+        {/* Next step */}
+        <section className="bg-white py-20 md:py-24">
+          <div className={NARROW}>
+            <h2 className={`${H2} mb-4`}>Be part of the next ten years</h2>
+            <p className={`${BODY} mb-8`}>Start with Avni for your programme, or talk to us about what you need.</p>
+            <div className="flex flex-col sm:flex-row justify-center gap-3">
+              <Link href="/signup" className={PRIMARY}>Get started <ArrowRight size={16} /></Link>
+              <BookDemoLink className={SECONDARY}>Book a demo</BookDemoLink>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Newsletter Subscription Section */}
-      <section className="relative px-6 lg:px-16 xl:px-24 py-20 lg:py-24 bg-[#e9eaf8]">
-        <div className="max-w-[800px] mx-auto text-center space-y-6">
-          <h2 className="font-anek font-bold text-[32px] lg:text-[36px] leading-[1.2] text-[#0b2540]">
-            Stay Connected With Avni
-          </h2>
-          
-          <p className="font-noto text-[18px] lg:text-[20px] leading-[1.6] text-[rgba(0,0,0,0.75)] max-w-[680px] mx-auto">
-            Get the latest updates, releases, and event news in your inbox. Join to engage with the growing Avni community.
-          </p>
-
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 pt-4 max-w-[540px] mx-auto">
-            <input
-              type="email"
-              placeholder="Enter Your Email"
-              className="w-full sm:flex-1 h-[52px] px-6 border border-[#d0d0d0] rounded-[26px] text-[16px] font-noto placeholder:text-[#999] focus:outline-none focus:border-[#419372] focus:ring-2 focus:ring-[#419372]/20 transition-all bg-white"
-            />
-            <button className="w-full sm:w-auto px-8 h-[52px] bg-[#419372] text-white font-anek font-semibold text-[18px] rounded-[26px] hover:bg-[#357a5e] active:scale-[0.98] transition-all shadow-md hover:shadow-lg whitespace-nowrap">
-              Subscribe
-            </button>
-          </div>
-        </div>
-      </section>
-    </main>
-    <Footer />
+        </section>
+      </main>
+      <Footer />
     </>
   );
 }

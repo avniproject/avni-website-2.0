@@ -74,7 +74,7 @@ export default function Hero() {
             {/* Stat 3 */}
             <div className="relative pl-4 md:pl-[22px] text-center sm:text-left">
               <div className="absolute left-0 top-0 w-[4px] h-[32px] bg-[#FFD166] hidden sm:block"></div>
-              <p className="font-anek font-bold text-xl md:text-2xl lg:text-[24px] leading-tight text-[#000000] mb-2">60+</p>
+              <p className="font-anek font-bold text-xl md:text-2xl lg:text-[24px] leading-tight text-[#000000] mb-2">70+</p>
               <p className="font-anek font-medium text-sm md:text-base lg:text-[20px] leading-tight text-[#000000] whitespace-nowrap">NGOs Empowered</p>
             </div>
           </div>
