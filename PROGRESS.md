@@ -43,7 +43,7 @@ About 50 hours of build work, mostly Nupoor's, or 6–8 working days if review f
 | Review the sector texts on Solutions | Sector owners (see below) | 1–2 each | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Check the whole site on phones and fix what breaks | Nupoor | 5–6 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Leads database (one inbox for requests): import the flow, connect Notion and Mailchimp, check the Calendly plan, test end to end | Siddharth | 2–3 | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
-| Health check of the website and its automations: alerts if the site goes down, and regular checks that the lead-gathering flows (forms to Notion and Mailchimp, demo bookings, other automated actions) are still running | Siddharth | Siddharth to estimate | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
+| Health check of the website and its automations: alerts if the site goes down, and regular checks that the lead-gathering flows (forms to Notion and Mailchimp, demo bookings, other automated actions) are still running | Siddharth | Siddharth to estimate | [#384](https://github.com/avniproject/avni-product-ops/issues/384) |
 | Features page | Siddharth | Siddharth to estimate | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Test the CMS: publish and edit a post end to end | Siddharth | Siddharth to estimate | [#385](https://github.com/avniproject/avni-product-ops/issues/385) |
 | Anti-spam (reCAPTCHA): allow the preview address, then test sign-up | Nupoor, Siddharth, Himesh | 1 | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
