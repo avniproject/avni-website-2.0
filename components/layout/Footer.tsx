@@ -179,9 +179,10 @@ export default function Footer() {
 
         {/* Bottom Section */}
         <div className="border-t border-white/20 pt-[32px]">
-          <div className="flex justify-between items-center">
+          {/* Phones: social icons on top, the copyright line under them; side by side from sm up */}
+          <div className="flex flex-col-reverse items-start gap-5 sm:flex-row sm:justify-between sm:items-center">
             {/* Copyright */}
-            <p className="font-noto text-[12px] leading-[16px] text-white/60">
+            <p className="font-noto text-[12px] leading-[18px] text-white/60">
               ALL RIGHTS RESERVED ©AVNI-PROJECT | OPEN SOURCE | MADE WITH <span className="text-red-500">❤️</span> IN INDIA
             </p>
 

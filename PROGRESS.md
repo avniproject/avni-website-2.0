@@ -128,7 +128,7 @@ These block Nupoor's work until they are done. None is much work once started.
 - [ ] Make the chosen homepage the real homepage, with the ribbon
 - [ ] Write and build the About / Our story page
 - [ ] Read every page for wrong or placeholder text; sector owners review their sector texts
-- [ ] Check the whole site on phones
+- [x] Check the whole site on phones (4 Dec: 19 pages checked; nothing scrolls sideways, no broken images; footer fixed)
 - [ ] Switch on and test the leads database (one inbox for requests); then remove the duplicate copy that contact forms still send to Netlify (Siddharth)
 - [ ] Health check of the website and its automations: site-down alerts, and checks that the lead-gathering flows keep running (Siddharth)
 - [ ] Features page (Siddharth)
@@ -159,7 +159,7 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
-| 4 Dec 2026 | Our story draft (timeline of Avni's journey); a For reviewers section with preview and feedback links; hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
+| 4 Dec 2026 | Phone check of all 19 pages, footer fixed for phones; Our story draft (timeline of Avni's journey); a For reviewers section with preview and feedback links; hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
 | 3 Dec 2026 | Fixed the hidden-from-Google bug; forwarding for every old address; Getting Started page; 10-year ribbon in place of the expired Launchpad strip |
 | 30 Nov 2026 | One pair of buttons sitewide; one inbox for requests (built, not yet switched on); 48 missing videos added |
 | 29 Nov 2026 | Homepage drafts A and B for review; author photos and roles |
