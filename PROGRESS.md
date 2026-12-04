@@ -1,4 +1,4 @@
-# Avni website: progress in plain words
+# Avni website: progress 
 
 _Last updated: 4 Dec 2026_
 
