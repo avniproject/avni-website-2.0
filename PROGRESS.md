@@ -114,7 +114,7 @@ These block Nupoor's work until they are done. None is much work once started.
 | What | Owner | What's needed | Card |
 | --- | --- | --- | --- |
 | Homepage choice (A or B, and which hero) | Arjun | Choices in the "Homepage review" tab of the review sheet | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| Our story content | Nupoor drafts, Arjun reviews | Year Samanvay started and who started it; the first programme Avni was built for; why and when OpenCHS was renamed Avni; one moment from the 10 years worth telling; current team list; funders we can name | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
+| Our story content | Nupoor drafts, Arjun reviews | Team photos, names and roles (Nupoor has them); year Samanvay started and who started it; the first programme Avni was built for; why and when OpenCHS was renamed Avni; one moment from the 10 years worth telling; current team list; funders we can name | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Leads database (one inbox for requests) | Siddharth | Import the ready-made flow, connect Notion and Mailchimp, switch it on; confirm whether our Calendly plan allows sending demo bookings to it | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
 | Sign-up form on the preview | Nupoor, Siddharth, Himesh | Add avni-website-new.netlify.app to the allowed sites in Google reCAPTCHA. Until then, sign-up fails on the preview (it works on avniproject.org) | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
 | Visitor tracking | Nupoor, Siddharth | The Google Analytics and Clarity tracking IDs | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
@@ -159,7 +159,7 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
-| 4 Dec 2026 | Phone check of all 19 pages, footer fixed for phones; Our story draft (timeline of Avni's journey); a For reviewers section with preview and feedback links; hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
+| 4 Dec 2026 | Phone check of all 19 pages, footer fixed for phones; Our story draft, redone in a calmer style (the story in a few paragraphs, the journey in four eras, a Founders and team section waiting for photos); a For reviewers section with preview and feedback links; hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
 | 3 Dec 2026 | Fixed the hidden-from-Google bug; forwarding for every old address; Getting Started page; 10-year ribbon in place of the expired Launchpad strip |
 | 30 Nov 2026 | One pair of buttons sitewide; one inbox for requests (built, not yet switched on); 48 missing videos added |
 | 29 Nov 2026 | Homepage drafts A and B for review; author photos and roles |
