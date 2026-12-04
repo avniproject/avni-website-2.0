@@ -117,7 +117,7 @@ export default async function HomePreviewA() {
         {/* Hero: the homepage banner (same photo and layout), with A's wording */}
         <Hero
           badge="Open source · For NGOs and their frontline teams"
-          title={<>The app for <Highlight>frontline teams</Highlight> at NGOs</>}
+          title={<>The app for <Highlight>frontline</Highlight> <Highlight>teams</Highlight> at NGOs</>}
           subtitle="Frontline workers collect data on the phone, even offline. Supervisors see who needs a follow-up. Managers see progress as it happens."
         />
 

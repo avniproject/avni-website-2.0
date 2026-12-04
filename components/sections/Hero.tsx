@@ -14,9 +14,10 @@ interface HeroProps {
   badge?: string;
   title?: React.ReactNode;
   subtitle?: string;
+  smallerTitle?: boolean;
 }
 
-export default function Hero({ badge, title, subtitle }: HeroProps = {}) {
+export default function Hero({ badge, title, subtitle, smallerTitle }: HeroProps = {}) {
   const [isVideoOpen, setIsVideoOpen] = useState(false);
   return (
     <section className="relative bg-[#fcfcfc] pt-[108px] md:pt-[120px] lg:pt-[140px]">
@@ -30,8 +31,8 @@ export default function Hero({ badge, title, subtitle }: HeroProps = {}) {
           </p>
           
           {/* Main Heading */}
-          {/* Previews' longer headlines run a size smaller so they stay within three or four lines */}
-          <h1 className={`font-anek font-medium ${title ? 'text-[34px] md:text-5xl lg:text-[50px] leading-[1.12]' : 'text-4xl md:text-5xl lg:text-6xl 2xl:text-[86px] leading-tight md:leading-tight lg:leading-[1.05]'} text-[#0b2540] mb-4 md:mb-6 lg:mb-[19px] text-center lg:text-left`}>
+          {/* A long headline can run a size smaller so it stays within four lines */}
+          <h1 className={`font-anek font-medium ${smallerTitle ? 'text-[34px] md:text-5xl lg:text-[50px] leading-[1.12]' : 'text-4xl md:text-5xl lg:text-6xl 2xl:text-[86px] leading-tight md:leading-tight lg:leading-[1.05]'} text-[#0b2540] mb-4 md:mb-6 lg:mb-[19px] text-center lg:text-left`}>
             {title ?? <>
             <span className="relative inline z-10">
               Digitise your

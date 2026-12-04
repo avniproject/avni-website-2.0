@@ -124,6 +124,7 @@ export default async function HomePreviewB() {
         <Hero
           badge="Open source · Made in India for NGOs"
           title={<>Every visit <Highlight>recorded.</Highlight><br />Every person <Highlight>followed up.</Highlight><br />Every programme <Highlight>measured.</Highlight></>}
+          smallerTitle
           subtitle="Avni is the app NGO frontline teams use to run field programmes: collect data on the phone, even offline, follow up each person over time, and see progress live."
         />
 
