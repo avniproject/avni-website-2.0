@@ -13,6 +13,22 @@ The new website is mostly built and running on a preview address. Roughly **20 h
 - **Biggest open content gap:** the About / Our story page. The old sites have almost no written history, so it needs the team's input.
 - **Goal:** launch in Avni's 10th year, with the "10 years of Avni" ribbon on the homepage.
 
+## For reviewers: what to look at and where to give feedback
+
+Find your name, open the preview, then write your inputs in the linked tab of the team inputs sheet (needs your Samanvay Google login). The [Page owners tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=1106664628) lists every review with its status.
+
+| Reviewer | What to review | Preview | Give your inputs here |
+| --- | --- | --- | --- |
+| Arjun | Homepage: choose A or B, and the hero | [Preview A](https://avni-website-new.netlify.app/preview/home-a/) · [Preview B](https://avni-website-new.netlify.app/preview/home-b/) · [Hero options](https://avni-website-new.netlify.app/preview/hero-options/) | [Homepage review tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=5) |
+| Arjun | Our story (new About page): facts and wording, and whether to name founders | [Our story](https://avni-website-new.netlify.app/preview/our-story/) | [Page owners tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=1106664628), Notes column |
+| Arjun | Water and Agriculture sector texts | [Water](https://avni-website-new.netlify.app/solutions/?sector=water-sanitation) · [Agriculture](https://avni-website-new.netlify.app/solutions/?sector=agriculture) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
+| Anjali | Healthcare sector text | [Healthcare](https://avni-website-new.netlify.app/solutions/?sector=healthcare) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
+| Mohit | Education and Livelihood sector texts | [Education](https://avni-website-new.netlify.app/solutions/?sector=education) · [Livelihood](https://avni-website-new.netlify.app/solutions/?sector=livelihood) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
+| Ashok | Sports sector text | [Sports](https://avni-website-new.netlify.app/solutions/?sector=sports) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
+| Mohit, Syed, Anjali | Every price and plan detail | [Pricing](https://avni-website-new.netlify.app/pricing/) | [Pricing inputs tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=2) |
+| Sales and MarCom | FAQ: correct the questions, add real ones from demos and support | [FAQ](https://avni-website-new.netlify.app/resources/faq/) | [FAQ suggestions tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=4) |
+| To be decided | Social Security, Child Protection, Waste Management, Legal Aid and Human Rights texts; the five use cases | [Solutions](https://avni-website-new.netlify.app/solutions/) · [Use cases](https://avni-website-new.netlify.app/use-cases/) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
+
 ## Time left, and who does it
 
 About 17–25 hours of Nupoor's work, or about 3 working days, if review feedback comes back within a day or two. Others need a few hours each. Most of the building is already done, so what is left is mainly swapping in the chosen homepage, one new page, checking, and launch. Feedback rounds are the biggest unknown.
@@ -143,7 +159,7 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
-| 4 Dec 2026 | Hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
+| 4 Dec 2026 | Our story draft (timeline of Avni's journey); a For reviewers section with preview and feedback links; hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
 | 3 Dec 2026 | Fixed the hidden-from-Google bug; forwarding for every old address; Getting Started page; 10-year ribbon in place of the expired Launchpad strip |
 | 30 Nov 2026 | One pair of buttons sitewide; one inbox for requests (built, not yet switched on); 48 missing videos added |
 | 29 Nov 2026 | Homepage drafts A and B for review; author photos and roles |
