@@ -22,8 +22,8 @@ About 50 hours of build work, mostly Nupoor's, or 6–8 working days if review f
 | Person | What they own | Hours (rough) |
 | --- | --- | --- |
 | Nupoor | Building and fixing pages, Our story draft, phone checks, launch-day testing; shares the technical access work | 36–48 |
-| Siddharth | Features page; the leads database (one inbox for requests); a health check of the website and its automations; testing the CMS; shares the technical access work | Siddharth to estimate (about 4–6 for the leads database alone) |
-| Himesh | Shares the technical access work (domain, anti-spam, tracking, Search Console) | 2–3 |
+| Siddharth | Features page; the leads database (one inbox for requests); a health check of the website and its automations; testing the CMS; analytics and SEO with Nupoor; shares the technical access work | Siddharth to estimate (about 4–6 for the leads database alone) |
+| Himesh | Shares the technical access work (domain switch on launch day, anti-spam) | 2–3 |
 | Arjun | Homepage choice, reviewing Our story, Water and Agriculture texts | 4–6 |
 | Anjali | Healthcare text; Pricing inputs | 2–3 |
 | Mohit | Education and Livelihood texts; Pricing inputs | 3–5 |
@@ -48,8 +48,8 @@ About 50 hours of build work, mostly Nupoor's, or 6–8 working days if review f
 | Test the CMS: publish and edit a post end to end | Siddharth | Siddharth to estimate | [#385](https://github.com/avniproject/avni-product-ops/issues/385) |
 | Anti-spam (reCAPTCHA): allow the preview address, then test sign-up | Nupoor, Siddharth, Himesh | 1 | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
 | Security settings on the server | Nupoor | 2 | [#390](https://github.com/avniproject/avni-product-ops/issues/390) |
-| Visitor tracking (Google Analytics, Clarity) | Nupoor, Siddharth, Himesh | 1 | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
-| Connect to Google Search Console, submit the page list | Nupoor, Siddharth, Himesh | 1 | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
+| Visitor tracking (Google Analytics, Clarity) | Nupoor, Siddharth | 1 | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
+| Connect to Google Search Console, submit the page list | Nupoor, Siddharth | 1 | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
 | Check the seven demo logins still work | Nupoor | 1 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Launch day: point avniproject.org to the new site, test old links and forms | Nupoor, Siddharth, Himesh | 3–4 | [#389](https://github.com/avniproject/avni-product-ops/issues/389) |
 | Feedback rounds and fixes | Nupoor | 8–10 | [#383](https://github.com/avniproject/avni-product-ops/issues/383) |
@@ -101,7 +101,7 @@ These block Nupoor's work until they are done. None is much work once started.
 | Our story content | Nupoor drafts, Arjun reviews | Year Samanvay started and who started it; the first programme Avni was built for; why and when OpenCHS was renamed Avni; one moment from the 10 years worth telling; current team list; funders we can name | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Leads database (one inbox for requests) | Siddharth | Import the ready-made flow, connect Notion and Mailchimp, switch it on; confirm whether our Calendly plan allows sending demo bookings to it | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
 | Sign-up form on the preview | Nupoor, Siddharth, Himesh | Add avni-website-new.netlify.app to the allowed sites in Google reCAPTCHA. Until then, sign-up fails on the preview (it works on avniproject.org) | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
-| Visitor tracking | Nupoor, Siddharth, Himesh | The Google Analytics and Clarity tracking IDs | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
+| Visitor tracking | Nupoor, Siddharth | The Google Analytics and Clarity tracking IDs | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
 | Google Search Console and launch | Nupoor, Siddharth, Himesh | Access to the avniproject.org domain account, to verify it and to point it to the new site on launch day | [#389](https://github.com/avniproject/avni-product-ops/issues/389) |
 | Sector texts | Sector owners | Review of each sector's text on Solutions (owners listed above) | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 
@@ -119,15 +119,15 @@ These block Nupoor's work until they are done. None is much work once started.
 - [ ] Test the CMS end to end (Siddharth)
 - [ ] Test sign-up end to end
 - [ ] Add security settings on the server (card #390)
-- [ ] Add visitor tracking
+- [ ] Add visitor tracking (Nupoor, Siddharth)
 - [ ] Check the demo logins on the Getting Started page
 - [ ] Launch day: switch avniproject.org to the new site, test old links and forms
 
 **After launch**
 
-- [ ] Connect Google Search Console and submit the list of pages
-- [ ] Check each page's title and description as they appear in Google
-- [ ] A share picture (the preview on WhatsApp or LinkedIn) for each main page
+- [ ] Connect Google Search Console and submit the list of pages (Nupoor, Siddharth)
+- [ ] Check each page's title and description as they appear in Google (Nupoor, Siddharth)
+- [ ] A share picture (the preview on WhatsApp or LinkedIn) for each main page (Nupoor, Siddharth)
 - [ ] "Contact Sales" in the header menu: change to "Book a demo" if agreed (the header was left as-is on purpose)
 
 ## Keeping this up to date
@@ -143,7 +143,7 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
-| 4 Dec 2026 | Siddharth picks up the Features page, the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
+| 4 Dec 2026 | Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
 | 3 Dec 2026 | Fixed the hidden-from-Google bug; forwarding for every old address; Getting Started page; 10-year ribbon in place of the expired Launchpad strip |
 | 30 Nov 2026 | One pair of buttons sitewide; one inbox for requests (built, not yet switched on); 48 missing videos added |
 | 29 Nov 2026 | Homepage drafts A and B for review; author photos and roles |
