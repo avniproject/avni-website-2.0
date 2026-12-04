@@ -6,7 +6,7 @@ A plain-language view of where the new website stands, what has been done, and w
 
 ## At a glance
 
-The new website is mostly built and running on a preview address. Roughly **20 hours of Nupoor's work** are left before launch (about 3 working days), plus Siddharth's items (his estimate) and a few hours each from Himesh, Arjun and the sector owners. Who does what is in the next section.
+The new website is mostly built and running on a preview address. Roughly **13–20 hours of Nupoor's work** are left before launch (2–3 working days), plus Siddharth's items (his estimate) and a few hours each from Himesh, Arjun and the sector owners. Who does what is in the next section.
 
 - **Live preview:** [avni-website-new.netlify.app](https://avni-website-new.netlify.app). The current site at avniproject.org is untouched until launch day.
 - **Homepage decided:** keep the designer's homepage design, with Preview A's wording. Arjun to review the wording on the homepage itself.
@@ -15,9 +15,9 @@ The new website is mostly built and running on a preview address. Roughly **20 h
 
 ## For reviewers: what to look at and where to give feedback
 
-Find your name, open the preview, then write your inputs in the linked tab of the team inputs sheet (needs your Samanvay Google login). The [Page owners tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=1106664628) lists every review with its status.
+Find your name, open the page, then write your inputs in the linked tab of the team inputs sheet (needs your Samanvay Google login). The [Page owners tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=1106664628) lists every review with its status.
 
-| Reviewer | What to review | Preview | Give your inputs here |
+| Reviewer | What to review | Page | Give your inputs here |
 | --- | --- | --- | --- |
 | Arjun | Homepage wording (the design stays as it is) | [Homepage](https://avni-website-new.netlify.app/) | [Homepage review tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=5) |
 | Arjun | Our story (new About page): facts and wording, and whether to name founders | [Our story](https://avni-website-new.netlify.app/about/) | [Page owners tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=1106664628), Notes column |
