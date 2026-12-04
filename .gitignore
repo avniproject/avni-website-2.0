@@ -80,6 +80,7 @@ lerna-debug.log*
 # Documentation (EXCLUDE ALL EXCEPT README.md and content/)
 *.md
 !README.md
+!PROGRESS.md
 !content/**/*.md
 !content/**/*.mdx
 
