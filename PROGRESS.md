@@ -22,7 +22,7 @@ About 50 hours of build work, mostly Nupoor's, or 6–8 working days if review f
 | Person | What they own | Hours (rough) |
 | --- | --- | --- |
 | Nupoor | Building and fixing pages, Our story draft, phone checks, launch-day testing; shares the technical access work | 36–48 |
-| Siddharth | Features page; the leads database (one inbox for requests); a health check of the website and its automations; testing the CMS; analytics and SEO with Nupoor; shares the technical access work | Siddharth to estimate (about 4–6 for the leads database alone) |
+| Siddharth | Features page; the leads database (one inbox for requests); a health check of the website and its automations; testing the CMS; analytics and SEO with Nupoor; shares the technical access work | Siddharth to estimate |
 | Himesh | Shares the technical access work (domain switch on launch day, anti-spam) | 2–3 |
 | Arjun | Homepage choice, reviewing Our story, Water and Agriculture texts | 4–6 |
 | Anjali | Healthcare text; Pricing inputs | 2–3 |
@@ -42,7 +42,7 @@ About 50 hours of build work, mostly Nupoor's, or 6–8 working days if review f
 | Read through every page for wrong or placeholder text | Nupoor | 6–8 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Review the sector texts on Solutions | Sector owners (see below) | 1–2 each | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Check the whole site on phones and fix what breaks | Nupoor | 5–6 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
-| Leads database (one inbox for requests): import the flow, connect Notion and Mailchimp, check the Calendly plan, test end to end | Siddharth | 2–3 | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
+| Leads database (one inbox for requests): import the flow, connect Notion and Mailchimp, check the Calendly plan, test end to end | Siddharth | Siddharth to estimate | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
 | Health check of the website and its automations: alerts if the site goes down, and regular checks that the lead-gathering flows (forms to Notion and Mailchimp, demo bookings, other automated actions) are still running | Siddharth | Siddharth to estimate | [#384](https://github.com/avniproject/avni-product-ops/issues/384) |
 | Features page | Siddharth | Siddharth to estimate | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Test the CMS: publish and edit a post end to end | Siddharth | Siddharth to estimate | [#385](https://github.com/avniproject/avni-product-ops/issues/385) |
