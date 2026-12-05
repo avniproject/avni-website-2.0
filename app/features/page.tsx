@@ -18,7 +18,7 @@ import { featureGroups } from '@/data/feature-groups';
 import { addOns } from '@/data/pricing';
 
 export const metadata: Metadata = {
-  title: 'Features - Avni',
+  title: 'Features',
   description: 'Build your field app without code, work offline in your language, guide field workers with decision support, and use your data in reports and other systems.',
   openGraph: {
     title: 'Features - Avni',

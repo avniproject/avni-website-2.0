@@ -41,7 +41,7 @@ export async function generateMetadata({
   const shareImage = frontmatter.image || frontmatter.logo || '/og-image.jpg';
 
   return {
-    title: `${frontmatter.title} - Avni Case Study`,
+    title: frontmatter.title,
     description: frontmatter.description,
     keywords: frontmatter.tags || [frontmatter.sector, 'case study', 'NGO', 'digital transformation'],
     alternates: { canonical: `/resources/case-studies/${slug}/` },

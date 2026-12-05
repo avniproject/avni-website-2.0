@@ -29,15 +29,19 @@ export async function generateMetadata({
   }
 
   const shareImage = blog.frontmatter.image || '/og-image.jpg';
+  // Some imported posts have no real description (empty or a row of dashes); use the opening words instead
+  const given = blog.frontmatter.description || '';
+  const opening = (blog.htmlContent ?? '').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/g, ' ').replace(/\s+/g, ' ').trim();
+  const description = /[a-z]{3}/i.test(given) ? given : opening.slice(0, 155).replace(/\s\S*$/, '') + '…';
 
   return {
-    title: `${blog.frontmatter.title} - Avni Blog`,
-    description: blog.frontmatter.description,
+    title: blog.frontmatter.title,
+    description,
     keywords: blog.frontmatter.tags || [],
     alternates: { canonical: `/blog/${blog.slug}/` },
     openGraph: {
       title: blog.frontmatter.title,
-      description: blog.frontmatter.description,
+      description,
       url: `/blog/${blog.slug}`,
       type: 'article',
       publishedTime: blog.frontmatter.date,
@@ -52,7 +56,7 @@ export async function generateMetadata({
     twitter: {
       card: 'summary_large_image',
       title: blog.frontmatter.title,
-      description: blog.frontmatter.description,
+      description,
       images: [shareImage],
     },
   };

@@ -13,7 +13,7 @@ import BookDemoLink from '@/components/ui/BookDemoLink';
 import ContactForm from '@/components/contact/ContactForm';
 
 export const metadata: Metadata = {
-  title: 'Contact Us - Avni',
+  title: 'Contact Us',
   description: 'Get in touch with the Avni team about digitising your field programme, partnerships, pricing or support.',
   openGraph: {
     title: 'Contact Us - Avni',

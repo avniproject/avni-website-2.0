@@ -61,9 +61,9 @@ export default function SolutionsClient({ caseStudies }: { caseStudies: Record<s
         {/* Hero Section */}
         <section className="relative px-6 lg:px-16 xl:px-24 py-12 lg:py-16">
           <div className="max-w-[1440px] mx-auto">
-            <p className="font-anek font-bold text-[14px] leading-[20px] text-[#fba57f] uppercase tracking-[0.5px] mb-8">
-              AVNI SOLUTIONS
-            </p>
+            <h1 className="font-anek font-bold text-[14px] leading-[20px] text-[#fba57f] uppercase tracking-[0.5px] mb-8">
+              Avni solutions for every sector
+            </h1>
 
             {/* Mobile Horizontal Scroll */}
             <div className="lg:hidden overflow-x-auto pb-2 -mx-6 px-6 mb-8">

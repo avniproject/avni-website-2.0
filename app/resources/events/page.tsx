@@ -18,7 +18,7 @@ import { getAllEvents, SUBSCRIBE_URL } from '@/lib/events';
 import { getBlogsByCategory } from '@/lib/markdown';
 
 export const metadata: Metadata = {
-  title: 'Events - Avni',
+  title: 'Events',
   description: 'Upcoming Avni webinars, community meetups and workshops, and stories from past events.',
   openGraph: {
     title: 'Events - Avni',

@@ -14,7 +14,7 @@ import FaqBrowser from '@/components/faq/FaqBrowser';
 import { faqCategories } from '@/data/faqs';
 
 export const metadata: Metadata = {
-  title: 'FAQ - Avni',
+  title: 'FAQ',
   description: 'Answers to common questions about getting started with Avni, pricing and hosting, open source and data.',
   openGraph: {
     title: 'FAQ - Avni',

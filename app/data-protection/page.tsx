@@ -19,7 +19,7 @@ import Section from '@/components/ui/Section';
 import FadeIn from '@/components/ui/FadeIn';
 
 export const metadata: Metadata = {
-  title: 'Data Protection and the DPDP Act - Avni',
+  title: 'Data Protection and the DPDP Act',
   description: 'How Avni protects your beneficiaries’ data today, and how we are preparing for India’s Digital Personal Data Protection (DPDP) Act.',
   openGraph: {
     title: 'Data Protection and the DPDP Act - Avni',

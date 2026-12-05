@@ -16,7 +16,7 @@ import BookDemoLink from '@/components/ui/BookDemoLink';
 import Highlight from '@/components/ui/Highlight';
 
 export const metadata: Metadata = {
-  title: 'Our story | Avni',
+  title: 'Our Story',
   description: 'Avni is built by Samanvay Foundation, a non-profit technology organisation in Bengaluru. Ten years of making technology work for the last mile, from Bahmni to 70+ nonprofits and 11 million people.',
   alternates: { canonical: '/about/' },
 };

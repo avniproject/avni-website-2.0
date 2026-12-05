@@ -18,7 +18,7 @@ import { faqCategories } from '@/data/faqs';
 import FaqList from '@/components/faq/FaqList';
 
 export const metadata: Metadata = {
-  title: 'Pricing - Avni',
+  title: 'Pricing',
   description: 'Avni is open source and free to use. Our plans cover help to build your app and hosting on the Avni cloud.',
   openGraph: {
     title: 'Pricing - Avni',

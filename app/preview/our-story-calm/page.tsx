@@ -2,4 +2,4 @@
 import type { Metadata } from 'next';
 export { default } from '../../about/page';
 
-export const metadata: Metadata = { title: 'Our story | Avni', robots: { index: false, follow: false }, alternates: { canonical: '/about/' } };
+export const metadata: Metadata = { title: 'Our Story', robots: { index: false, follow: false }, alternates: { canonical: '/about/' } };

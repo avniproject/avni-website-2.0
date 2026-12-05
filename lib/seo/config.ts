@@ -69,8 +69,8 @@ export const siteConfig = {
 // Page-specific SEO metadata
 export const pageMetadata = {
   home: {
-    title: 'Avni - The App for Frontline Teams at NGOs',
-    description: 'Empower NGOs with simple, sustainable digital tools for field data collection, case management, and impact measurement. Open source, made in India, AI-powered.',
+    title: 'The App for Frontline Teams at NGOs',
+    description: 'Avni is the open-source app NGO frontline teams use for case management and monitoring and evaluation: collect data offline, follow up every person, see progress live.',
     keywords: ['field data collection', 'NGO software', 'mobile health', 'case management', 'impact measurement'],
   },
   

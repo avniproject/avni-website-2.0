@@ -15,7 +15,7 @@ import FadeIn from '@/components/ui/FadeIn';
 import { galleryAlbums, GalleryPhoto } from '@/data/media-gallery';
 
 export const metadata: Metadata = {
-  title: 'Media Gallery - Avni',
+  title: 'Media Gallery',
   description: 'Photos of Avni in the field, at community events, and of the team behind it.',
   openGraph: {
     title: 'Media Gallery - Avni',

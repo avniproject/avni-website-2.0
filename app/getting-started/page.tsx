@@ -19,7 +19,7 @@ import FaqList from '@/components/faq/FaqList';
 import { faqCategories } from '@/data/faqs';
 
 export const metadata: Metadata = {
-  title: 'Getting Started - Avni',
+  title: 'Getting Started',
   description: 'Three ways to start with Avni: build it yourself on the free plan, build it with our training, or have us build it for you. Try the demo app today.',
   openGraph: {
     title: 'Getting Started - Avni',

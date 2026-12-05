@@ -7,7 +7,6 @@ Allow: /
 
 # Disallow private/admin areas
 Disallow: /api/
-Disallow: /_next/
 Disallow: /admin/
 Disallow: /*.json$
 Disallow: /*?*utm_*
@@ -33,5 +32,3 @@ Crawl-delay: 10
 Sitemap: https://avniproject.org/sitemap.xml
 Sitemap: https://avniproject.org/sitemap-0.xml
 
-# Host
-Host: https://avniproject.org

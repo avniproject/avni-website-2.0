@@ -11,7 +11,7 @@ import Section from '@/components/ui/Section';
 import CopyEmailButton from '@/components/privacy-policy/CopyEmailButton';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy | Avni',
+  title: 'Privacy Policy',
   description: 'Learn how Avni collects, uses, and protects your personal information. Our commitment to your privacy and data security.',
   keywords: ['privacy policy', 'data protection', 'personal information', 'avni'],
   openGraph: {
