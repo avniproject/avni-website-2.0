@@ -25,7 +25,7 @@ export default function Obstacles() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             <figure className="relative aspect-[4/3] rounded-2xl overflow-hidden">
               <Image
-                src="/img/2024-09-17-My-First-Field-Visit-to-Harsha-Trust-Seeing-Avni’s-Impact-in-Action/APF_Blog_3.webp"
+                src="/img/2024-09-17-My-First-Field-Visit-to-Harsha-Trust-Seeing-Avni’s-Impact-in-Action/APF_Blog_3-face-blurred.webp"
                 alt="A child at a home visit by a Harsha Trust health worker"
                 fill
                 sizes="(max-width: 1024px) 100vw, 550px"

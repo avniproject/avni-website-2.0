@@ -85,13 +85,14 @@ export default async function HomeStoryPreview() {
       <AnnouncementBanner />
       <main>
         <Hero />
-        <TrustedBy />
+        <TrustedBy recognitions />
         <Obstacles />
         <HowAvniSolves />
         <GoDigitalSteps />
         <UseCases />
         <ImpactStories stories={impactStories} title="Stories From The Field" />
-        <Testimonials />
+        {/* a frontline worker's voice alongside a founder and doctors */}
+        <Testimonials ids={['calcutta-kids', 'sewa-rural-leads', 'project-potential']} />
         <CTASection />
         <Newsletter />
       </main>

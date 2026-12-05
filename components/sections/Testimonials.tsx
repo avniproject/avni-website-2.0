@@ -20,8 +20,11 @@ const ACCENTS = [
   { quote: 'text-[#E0A800]/40', edge: 'border-t-[#F5C518]' },
 ];
 
-export default function Testimonials() {
-  const shown = testimonials.slice(0, TESTIMONIALS_SHOWN);
+// ids: show these testimonials, in this order, instead of the first TESTIMONIALS_SHOWN
+export default function Testimonials({ ids }: { ids?: string[] } = {}) {
+  const shown = ids
+    ? ids.flatMap(id => testimonials.filter(t => t.id === id))
+    : testimonials.slice(0, TESTIMONIALS_SHOWN);
 
   return (
     <Section spacing="none" bg="butter" className="pt-14 md:pt-16 pb-10 md:pb-12">

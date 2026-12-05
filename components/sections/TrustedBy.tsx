@@ -5,7 +5,8 @@ import Link from "next/link";
 import Section from "@/components/ui/Section";
 import { partners } from "@/data";
 
-export default function TrustedBy() {
+// recognitions: also show the DPG Registry and Economic Survey recognitions under the logos
+export default function TrustedBy({ recognitions = false }: { recognitions?: boolean }) {
   return (
     <Section spacing="none" className="pt-12 md:pt-16 pb-6 md:pb-8">
       <div className="w-full">
@@ -73,6 +74,20 @@ export default function TrustedBy() {
             ))}
           </div>
         </div>
+
+        {recognitions && (
+          <div className="mt-8 md:mt-10 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-5 px-4 text-center">
+            <span className="font-noto text-sm text-[#475467]">Recognised by</span>
+            <a href="https://www.digitalpublicgoods.net/r/avni" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-[#EAECF0] bg-white px-4 py-2 hover:border-[#419372]">
+              <Image src="/footer/DPG.png" alt="" width={28} height={28} className="h-6 w-auto" />
+              <span className="font-noto text-sm font-semibold text-[#0b2540]">Digital Public Goods Registry</span>
+            </a>
+            <span className="inline-flex items-center gap-2 rounded-full border border-[#EAECF0] bg-white px-4 py-2">
+              <Image src="/footer/economic_survey.png" alt="" width={28} height={28} className="h-6 w-auto" />
+              <span className="font-noto text-sm font-semibold text-[#0b2540]">Economic Survey of India 2024–25</span>
+            </span>
+          </div>
+        )}
       </div>
 
       <style jsx>{`

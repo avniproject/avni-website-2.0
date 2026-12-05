@@ -203,7 +203,7 @@ export default async function HomeFramerPreview() {
             <h2 className={`${SERIF} text-4xl md:text-5xl text-center max-w-3xl mx-auto mb-12`}>The obstacles most NGOs face, that we solve</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
               <figure className="relative aspect-[4/3] rounded-lg overflow-hidden">
-                <Image src={img('2024-09-17-My-First-Field-Visit-to-Harsha-Trust-Seeing-Avni’s-Impact-in-Action', 'APF_Blog_3.webp')} alt="A child being measured during a home visit by a Harsha Trust health worker" fill sizes="(max-width: 768px) 90vw, 540px" className="object-cover" />
+                <Image src={img('2024-09-17-My-First-Field-Visit-to-Harsha-Trust-Seeing-Avni’s-Impact-in-Action', 'APF_Blog_3-face-blurred.webp')} alt="A child being measured during a home visit by a Harsha Trust health worker" fill sizes="(max-width: 768px) 90vw, 540px" className="object-cover" />
               </figure>
               <ol className="border-t border-[#D7C9B7]">
                 {obstacles.map((o, i) => (
