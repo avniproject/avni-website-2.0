@@ -10,6 +10,10 @@ import { pageMetadata } from '@/lib/seo/config';
 import { getAllCaseStudies } from '@/lib/markdown';
 import { sectors } from '@/data/sectors';
 import type { ImpactStory } from '@/components/sections/ImpactStories';
+import Obstacles from '@/components/sections/story/Obstacles';
+import HowAvniSolves from '@/components/sections/story/HowAvniSolves';
+import GoDigitalSteps from '@/components/sections/story/GoDigitalSteps';
+import UseCases from '@/components/sections/story/UseCases';
 
 export const metadata: Metadata = generateSEOMetadata({
   title: pageMetadata.home.title,
@@ -22,19 +26,7 @@ export const metadata: Metadata = generateSEOMetadata({
 const TrustedBy = dynamic(() => import("@/components/sections/TrustedBy"), {
   loading: () => <div className="h-32" />
 });
-const WhatAvniDoes = dynamic(() => import("@/components/sections/WhatAvniDoes"), {
-  loading: () => <div className="h-screen" />
-});
 const ImpactStories = dynamic(() => import("@/components/sections/ImpactStories"), {
-  loading: () => <div className="h-screen" />
-});
-const WhyChooseAvni = dynamic(() => import("@/components/sections/WhyChooseAvni"), {
-  loading: () => <div className="h-screen" />
-});
-const Solutions = dynamic(() => import("@/components/sections/Solutions"), {
-  loading: () => <div className="h-screen" />
-});
-const Transparency = dynamic(() => import("@/components/sections/Transparency"), {
   loading: () => <div className="h-screen" />
 });
 const Testimonials = dynamic(() => import("@/components/sections/Testimonials"), {
@@ -90,13 +82,15 @@ export default async function Home() {
       <AnnouncementBanner />
       <main>
         <Hero />
-        <TrustedBy />
-        <WhatAvniDoes />
-        <ImpactStories stories={impactStories} />
-        <WhyChooseAvni />
-        <Solutions />
-        <Transparency />
-        <Testimonials />
+        {/* The story for a new visitor: the problem, how Avni solves it, how to start, what it's used for, then proof */}
+        <TrustedBy recognitions />
+        <Obstacles />
+        <HowAvniSolves />
+        <GoDigitalSteps />
+        <UseCases />
+        <ImpactStories stories={impactStories} title="Stories From The Field" />
+        {/* a frontline worker's voice alongside a founder and doctors */}
+        <Testimonials ids={['calcutta-kids', 'sewa-rural-leads', 'project-potential']} />
         <CTASection />
         <Newsletter />
       </main>
