@@ -63,8 +63,8 @@ About 13–20 hours of Nupoor's work, or about 3 working days, if review feedbac
 | Features page | Siddharth | Siddharth to estimate | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Test the CMS: publish and edit a post end to end | Siddharth | Siddharth to estimate | [#385](https://github.com/avniproject/avni-product-ops/issues/385) |
 | Anti-spam (reCAPTCHA): allow the preview address, then test sign-up | Nupoor, Siddharth, Himesh | 1 | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
-| Security settings on the server: already in place, review that they don't block anything | Nupoor | 1 | [#390](https://github.com/avniproject/avni-product-ops/issues/390) |
-| Visitor tracking (Google Analytics, Clarity) | Nupoor, Siddharth | 1 | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
+| Security: reviewed and tightened (HTTPS-only rule, one headers file, images no longer cached for a year). Left: two-step login on Netlify and GitHub, protect the main branch, server-side reCAPTCHA check in n8n | Siddharth, Himesh | 1 | [#390](https://github.com/avniproject/avni-product-ops/issues/390) |
+| Visitor tracking (Google Analytics, Clarity): code ready and tested, switches on when the IDs are added in Netlify | Nupoor, Siddharth | 0.5 | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
 | Connect to Google Search Console, submit the page list | Nupoor, Siddharth | 1 | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
 | Check the seven demo logins still work | Nupoor | 0.5 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Launch day: point avniproject.org to the new site, test old links and forms | Nupoor, Siddharth, Himesh | 2–3 | [#389](https://github.com/avniproject/avni-product-ops/issues/389) |
@@ -135,7 +135,8 @@ These block Nupoor's work until they are done. None is much work once started.
 - [ ] Features page (Siddharth)
 - [ ] Test the CMS end to end (Siddharth)
 - [ ] Test sign-up end to end
-- [ ] Review the security settings on the server (already in place; card #390)
+- [x] Security settings reviewed and tightened (card #390)
+- [x] SEO basics fixed: titles no longer say Avni twice, homepage description, Google allowed to read style and script files, Solutions page heading, blog posts without descriptions
 - [ ] Add visitor tracking (Nupoor, Siddharth)
 - [ ] Check the demo logins on the Getting Started page
 - [ ] Launch day: switch avniproject.org to the new site, test old links and forms
@@ -167,7 +168,7 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
-| 5 Dec 2026 | Hindi version planned for after launch; Metabase, Superset and Jasper named in Monitoring and Evaluation; New homepage storyline made the homepage; storyline built in the current design (problems, how Avni solves them with monitoring and evaluation and data safety, four steps, use cases, stories from the field), with wording from ACT's annual report and Arjun's and Ashok's earlier feedback; recognitions under the partner logos; a frontline worker's testimonial; child's face blurred in a photo; app screenshots taken from Siddharth's MCH practice app |
+| 5 Dec 2026 | Security headers tightened and moved to one file; analytics code ready (GA4, Clarity, key actions tracked); SEO basics fixed; Hindi version planned for after launch; Metabase, Superset and Jasper named in Monitoring and Evaluation; New homepage storyline made the homepage; storyline built in the current design (problems, how Avni solves them with monitoring and evaluation and data safety, four steps, use cases, stories from the field), with wording from ACT's annual report and Arjun's and Ashok's earlier feedback; recognitions under the partner logos; a frontline worker's testimonial; child's face blurred in a photo; app screenshots taken from Siddharth's MCH practice app |
 | 4 Dec 2026 | Homepage: kept the designer's design and put Preview A's wording on it; preview pages A, B and hero options deleted; NGO count updated from 60+ to 70+ on every page; Phone check of all 19 pages, footer fixed for phones; Our story, redone in a calmer style and made the About page (the story in a few paragraphs, the journey in four eras, a Founders and team section waiting for photos); a For reviewers section with preview and feedback links; hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
 | 3 Dec 2026 | Fixed the hidden-from-Google bug; forwarding for every old address; Getting Started page; 10-year ribbon in place of the expired Launchpad strip |
 | 30 Nov 2026 | One pair of buttons sitewide; one inbox for requests (built, not yet switched on); 48 missing videos added |
