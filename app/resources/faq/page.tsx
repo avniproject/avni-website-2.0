@@ -12,6 +12,7 @@ import Section from '@/components/ui/Section';
 import BookDemoLink from '@/components/ui/BookDemoLink';
 import FaqBrowser from '@/components/faq/FaqBrowser';
 import { faqCategories } from '@/data/faqs';
+import { FAQSchema } from '@/components/seo/StructuredData';
 
 export const metadata: Metadata = {
   title: 'FAQ',
@@ -29,6 +30,7 @@ export const metadata: Metadata = {
 export default function FaqPage() {
   return (
     <>
+      <FAQSchema faqs={faqCategories.flatMap(c => c.faqs)} />
       <Header />
 
       <main className="min-h-screen bg-[#F5F5F5] pt-[72px]">

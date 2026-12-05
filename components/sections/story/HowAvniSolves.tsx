@@ -12,7 +12,7 @@ import { BADGE, EYEBROW, H2, num } from './styles';
 const answers: { title: string; text: string; icon: typeof Blocks; link?: { href: string; label: string } }[] = [
   { title: 'No Coding Needed', text: 'Your team builds forms, visit schedules and rules in a browser. We train you to do it yourself, and help as the programme grows.', icon: Blocks },
   { title: 'Works Offline', text: 'Every feature of the field app works without internet, in the worker’s own language. Phones sync when they get a signal.', icon: WifiOff },
-  { title: 'Monitoring And Evaluation', text: 'Avni flags missed follow-ups, irregular participation and people who need more support, so teams act in time. Live dashboards and reports in Metabase, Superset or Jasper show managers and funders what is changing.', icon: LineChart },
+  { title: 'Programme Monitoring', text: 'Avni flags missed follow-ups, irregular participation and people who need more support, so teams act in time. Dashboards in the app, and reports in Metabase, Superset or Jasper, give managers and funders the data for monitoring and evaluation.', icon: LineChart },
   { title: 'Safe And Private', text: 'Your data stays in India. You decide who sees and changes what, and every record shows who created and last changed it.', icon: ShieldCheck,
     link: { href: '/data-protection', label: 'Getting ready for the DPDP Act' } },
 ];
@@ -26,7 +26,7 @@ export default function HowAvniSolves() {
             <p className={EYEBROW}>THE ANSWER</p>
             <h2 className={H2}>How Avni Solves These Problems</h2>
             <p className="font-noto text-sm md:text-base lg:text-lg leading-relaxed text-[#475467] mt-3 max-w-2xl mx-auto">
-              Case management, monitoring and evaluation in one platform. Your teams see whom they reach, where gaps appear and when to act, and give better service to the people they serve.
+              Collect data, manage cases and monitor programmes in one platform. Your teams see whom they reach, where gaps appear and when to act, and give better service to the people they serve.
             </p>
           </div>
           <div className="relative h-[220px] md:h-[340px] rounded-t-2xl overflow-hidden">

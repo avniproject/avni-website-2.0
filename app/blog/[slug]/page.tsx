@@ -12,6 +12,8 @@ import { getPostAuthors } from '@/lib/authors';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import { getBlogBySlug, getAllBlogSlugs } from '@/lib/markdown';
+import { seoDescription } from '@/lib/seo/description';
+import { BlogPostingSchema } from '@/components/seo/StructuredData';
 
 // Generate metadata for SEO
 export async function generateMetadata({
@@ -29,10 +31,7 @@ export async function generateMetadata({
   }
 
   const shareImage = blog.frontmatter.image || '/og-image.jpg';
-  // Some imported posts have no real description (empty or a row of dashes); use the opening words instead
-  const given = blog.frontmatter.description || '';
-  const opening = (blog.htmlContent ?? '').replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/g, ' ').replace(/\s+/g, ' ').trim();
-  const description = /[a-z]{3}/i.test(given) ? given : opening.slice(0, 155).replace(/\s\S*$/, '') + '…';
+  const description = seoDescription(blog.frontmatter.description, blog.htmlContent);
 
   return {
     title: blog.frontmatter.title,
@@ -84,6 +83,15 @@ export default async function BlogPostPage({
 
   return (
     <>
+      <BlogPostingSchema
+        title={frontmatter.title}
+        description={seoDescription(frontmatter.description, htmlContent)}
+        url={`/blog/${blog.slug}/`}
+        image={frontmatter.image || undefined}
+        publishedAt={frontmatter.date}
+        author={frontmatter.author}
+        keywords={frontmatter.tags || []}
+      />
       <Header />
 
       <main className="min-h-screen bg-white pt-[72px]">

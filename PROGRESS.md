@@ -20,7 +20,7 @@ Find your name, open the page, then write your inputs in the linked tab of the t
 | Reviewer | What to review | Page | Give your inputs here |
 | --- | --- | --- | --- |
 | Arjun | Homepage wording (the design stays as it is) | [Homepage](https://avni-website-new.netlify.app/) | [Homepage review tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=5) |
-| Arjun | Searches we want to be found for: say OK, change or drop for each of the 24 searches and the suggested wording | [SEO-SEARCHES.md](SEO-SEARCHES.md) | The **Arjun** column in that file (or the Homepage review tab, with row numbers) |
+| Arjun | Searches we want to be found for: say OK, change or drop for each of the 21 searches and the suggested wording | [SEO-SEARCHES.md](SEO-SEARCHES.md) | The **Arjun** column in that file (or the Homepage review tab, with row numbers) |
 | Arjun | Our story (new About page): facts and wording, and whether to name founders | [Our story](https://avni-website-new.netlify.app/about/) | [Page owners tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=1106664628), Notes column |
 | Arjun | Water and Agriculture sector texts | [Water](https://avni-website-new.netlify.app/solutions/?sector=water-sanitation) · [Agriculture](https://avni-website-new.netlify.app/solutions/?sector=agriculture) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
 | Anjali | Healthcare sector text | [Healthcare](https://avni-website-new.netlify.app/solutions/?sector=healthcare) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |

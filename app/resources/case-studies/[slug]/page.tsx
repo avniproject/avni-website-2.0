@@ -14,6 +14,8 @@ import Footer from '@/components/layout/Footer';
 import Container from '@/components/ui/Container';
 import Section from '@/components/ui/Section';
 import { getCaseStudyBySlug, getAllCaseStudySlugs } from '@/lib/markdown';
+import { seoDescription } from '@/lib/seo/description';
+import { BlogPostingSchema } from '@/components/seo/StructuredData';
 import { getSectorColor } from '@/lib/filters';
 
 // Generate static params for all case studies
@@ -42,12 +44,12 @@ export async function generateMetadata({
 
   return {
     title: frontmatter.title,
-    description: frontmatter.description,
+    description: seoDescription(frontmatter.description, caseStudy.htmlContent),
     keywords: frontmatter.tags || [frontmatter.sector, 'case study', 'NGO', 'digital transformation'],
     alternates: { canonical: `/resources/case-studies/${slug}/` },
     openGraph: {
       title: frontmatter.title,
-      description: frontmatter.description,
+      description: seoDescription(frontmatter.description, caseStudy.htmlContent),
       url: `/resources/case-studies/${slug}`,
       type: 'article',
       publishedTime: frontmatter.date,
@@ -62,7 +64,7 @@ export async function generateMetadata({
     twitter: {
       card: 'summary_large_image',
       title: frontmatter.title,
-      description: frontmatter.description,
+      description: seoDescription(frontmatter.description, caseStudy.htmlContent),
       images: [shareImage],
     },
   };
@@ -84,6 +86,16 @@ export default async function CaseStudyPage({
 
   return (
     <>
+      <BlogPostingSchema
+        type="Article"
+        title={frontmatter.title}
+        description={seoDescription(frontmatter.description, htmlContent)}
+        url={`/resources/case-studies/${slug}/`}
+        image={frontmatter.image || frontmatter.logo || undefined}
+        publishedAt={frontmatter.date}
+        author={frontmatter.author}
+        keywords={frontmatter.tags || []}
+      />
       <Header />
 
       <main className="min-h-screen bg-white pt-[72px]">

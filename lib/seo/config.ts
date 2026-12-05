@@ -70,7 +70,7 @@ export const siteConfig = {
 export const pageMetadata = {
   home: {
     title: 'The App for Frontline Teams at NGOs',
-    description: 'Avni is the open-source app NGO frontline teams use for case management and monitoring and evaluation: collect data offline, follow up every person, see progress live.',
+    description: 'The open-source app NGO frontline teams use to collect data, manage cases and monitor programmes: works offline, follows up every person, shows progress live.',
     keywords: ['field data collection', 'NGO software', 'mobile health', 'case management', 'impact measurement'],
   },
   
