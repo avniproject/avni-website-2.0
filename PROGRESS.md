@@ -146,6 +146,7 @@ These block Nupoor's work until they are done. None is much work once started.
 - [ ] Check each page's title and description as they appear in Google (Nupoor, Siddharth)
 - [ ] A share picture (the preview on WhatsApp or LinkedIn) for each main page (Nupoor, Siddharth)
 - [ ] "Contact Sales" in the header menu: change to "Book a demo" if agreed (the header was left as-is on purpose)
+- [ ] Hindi version: an English / हिंदी switch at the top, and proper Hindi pages for Home, Our story, Pricing, Getting started, Solutions, Use cases, FAQ and Contact (blogs and case studies stay in English). About 3–4 days, plus a review by a Hindi-speaking teammate (to be decided). Decided 5 Dec 2026 to do it after launch, once the English wording settles (Nupoor)
 
 ## Keeping this up to date
 
