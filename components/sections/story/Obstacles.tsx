@@ -10,7 +10,7 @@ import { BADGE, EYEBROW, H2, num } from './styles';
 const obstacles = [
   { title: 'Paper Registers', text: 'Paper-based data collection is slow, error-prone and hard to scale. Data arrives late or gets lost, and chances to act in time are missed.' },
   { title: 'Generic Tools That Don’t Fit', text: 'Generic data collection tools are hard to fit to a real programme: following the same people over time, planning visits and reporting to funders take costly custom work.' },
-  { title: 'Data That Never Comes Back To The Field', text: 'Field workers collect the data but rarely see it, so they can’t tell who needs a visit next.' },
+  { title: 'Reports That Count Activities, Not Change', text: 'Most reports count visits and meetings held. They rarely show who is being reached, what is changing, and where more support is needed.' },
 ];
 
 export default function Obstacles() {

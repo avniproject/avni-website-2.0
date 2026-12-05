@@ -11,7 +11,7 @@ import { BADGE, EYEBROW, H2, num } from './styles';
 const answers = [
   { title: 'No Coding Needed', text: 'Your team builds forms, visit schedules and rules in a browser. We train you to do it yourself, and help as the programme grows.', icon: Blocks },
   { title: 'Works Offline', text: 'Every feature of the field app works without internet, in the worker’s own language. Phones sync when they get a signal.', icon: WifiOff },
-  { title: 'Beyond Data Collection', text: 'Avni plans the next visit, flags who is at risk, and shows progress on live dashboards for managers and funders.', icon: LineChart },
+  { title: 'Beyond Data Collection', text: 'Avni flags missed follow-ups, irregular participation and people who need more support, so teams act in time. Live dashboards show managers and funders what is changing.', icon: LineChart },
 ];
 
 export default function HowAvniSolves() {
@@ -22,6 +22,9 @@ export default function HowAvniSolves() {
           <div className="text-center mb-10 md:mb-12">
             <p className={EYEBROW}>THE ANSWER</p>
             <h2 className={H2}>How Avni Solves These Problems</h2>
+            <p className="font-noto text-sm md:text-base lg:text-lg leading-relaxed text-[#475467] mt-3 max-w-2xl mx-auto">
+              Your teams see whom they reach, where gaps appear and when to act.
+            </p>
           </div>
           <div className="relative h-[220px] md:h-[340px] rounded-t-2xl overflow-hidden">
             <Image

@@ -2,21 +2,22 @@
 
 /**
  * Use cases: one line on how widely Avni is used, then the five kinds of work as a numbered list
- * that opens one at a time, beside the real Avni app on a phone
+ * that opens one at a time, beside a screenshot of the Avni app for the open one
  */
 
 import { useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import Container from '@/components/ui/Container';
 import Section from '@/components/ui/Section';
 import { BADGE, num } from './styles';
 
 const useCases = [
-  { id: 'case-management', title: 'Case Management', text: 'Follow each person or household over months, with visits scheduled for you.' },
-  { id: 'cohort-studies', title: 'Cohort Based Research Studies', text: 'Visit the same people round after round, with every record linked, even offline.' },
-  { id: 'surveys', title: 'Surveys', text: 'Run surveys across thousands of homes, offline, with skip logic and checks.' },
-  { id: 'reporting', title: 'Reporting', text: 'Dashboards for field workers, managers and funders, from the same data.' },
-  { id: 'mobile-medical', title: 'Mobile Medical Units And Camps', text: 'Every desk at a camp shares patient records, even with no internet.' },
+  { id: 'case-management', title: 'Case Management', text: 'Follow each person or household over months, with visits scheduled for you.', screen: '/img/home/screens/case-management.webp', alt: 'A child’s profile in the Avni app: programme, next visits and growth status' },
+  { id: 'cohort-studies', title: 'Cohort Based Research Studies', text: 'Visit the same people round after round, with every record linked, even offline.', screen: '/img/home/screens/cohort-visits.webp', alt: 'One person’s visits in the Avni app, each round dated and linked' },
+  { id: 'surveys', title: 'Surveys', text: 'Run surveys across thousands of homes, offline, with skip logic and checks.', screen: '/img/home/screens/survey-list.webp', alt: 'People registered in a survey area, listed in the Avni app' },
+  { id: 'reporting', title: 'Reporting', text: 'Dashboards for field workers, managers and funders, from the same data.', screen: '/img/home/screens/dashboard.webp', alt: 'A field worker’s dashboard in the Avni app with counts of people and visits' },
+  { id: 'mobile-medical', title: 'Mobile Medical Units And Camps', text: 'Every desk at a camp shares patient records, even with no internet.', screen: '/img/camp-mode/running-hub.webp', alt: 'Camp mode in the Avni app: phones at a camp sharing records with a hub phone' },
 ];
 
 export default function UseCases() {
@@ -50,7 +51,7 @@ export default function UseCases() {
             <div className="flex justify-center rounded-2xl bg-[#EEF5FA] py-8">
               <div className="w-[220px] rounded-[30px] bg-[#0b2540] p-2 shadow-xl">
                 <div className="relative aspect-[400/638] rounded-[24px] overflow-hidden bg-white">
-                  <video src="/img/home/individual-dashboard-child.mp4" aria-label="A child's record in the Avni app, with growth and visits over time" autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover" />
+                  <Image key={useCases[open].screen} src={useCases[open].screen} alt={useCases[open].alt} fill sizes="204px" className="object-cover object-top animate-[fadeIn_0.4s_ease-out]" />
                 </div>
               </div>
             </div>
