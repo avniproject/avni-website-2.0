@@ -14,10 +14,10 @@ import Section from '@/components/ui/Section';
 import { BADGE, num } from './styles';
 
 const useCases = [
-  { id: 'case-management', title: 'Case Management', text: 'Follow each person or household over months, with visits scheduled for you.', screen: '/img/home/screens/case-management.webp', alt: 'A child’s page in the Avni app: his programme, growth status and the next planned visit' },
-  { id: 'cohort-studies', title: 'Cohort Based Research Studies', text: 'Visit the same people round after round, with every record linked, even offline.', screen: '/img/home/screens/visit-history.webp', alt: 'One child’s follow-up visits in the Avni app, each round dated, with the next one planned' },
-  { id: 'surveys', title: 'Surveys', text: 'Run surveys across thousands of homes, offline, with skip logic and checks.', screen: '/img/home/screens/form.webp', alt: 'A registration form being filled in the Avni app' },
-  { id: 'reporting', title: 'Reporting', text: 'Dashboards for field workers, managers and funders, from the same data.', screen: '/img/home/screens/dashboard.webp', alt: 'A field worker’s Home screen in the Avni app: scheduled and overdue visits, and registrations' },
+  { id: 'case-management', title: 'Case Management', text: 'Follow each person or household over months, with visits scheduled for you.', screen: '/img/home/screens/app-profile.webp', alt: 'A child’s page in the Avni app: his programme, growth status and the next planned visit' },
+  { id: 'cohort-studies', title: 'Cohort Based Research Studies', text: 'Visit the same people round after round, with every record linked, even offline.', screen: '/img/home/screens/app-visits.webp', alt: 'One child’s follow-up visits in the Avni app, each round dated, with the next one planned' },
+  { id: 'surveys', title: 'Surveys', text: 'Run surveys across thousands of homes, offline, with skip logic and checks.', screen: '/img/home/screens/app-form.webp', alt: 'A registration form being filled in the Avni app' },
+  { id: 'reporting', title: 'Reporting', text: 'Dashboards for field workers, managers and funders, from the same data.', screen: '/img/home/screens/app-home.webp', alt: 'A field worker’s Home screen in the Avni app: scheduled and overdue visits, and registrations' },
   { id: 'mobile-medical', title: 'Mobile Medical Units And Camps', text: 'Every desk at a camp shares patient records, even with no internet.', screen: '/img/camp-mode/running-hub.webp', alt: 'Camp mode in the Avni app: phones at a camp sharing records with a hub phone' },
 ];
 
@@ -50,9 +50,9 @@ export default function UseCases() {
               ))}
             </ol>
             <div className="flex justify-center rounded-2xl bg-[#EEF5FA] py-8">
-              <div className="w-[260px] rounded-[30px] bg-[#0b2540] p-2 shadow-xl">
+              <div className="w-[min(300px,82vw)] sm:w-[260px] rounded-[30px] bg-[#0b2540] p-2 shadow-xl">
                 <div className="relative aspect-[382/828] rounded-[24px] overflow-hidden bg-white">
-                  <Image key={useCases[open].screen} src={useCases[open].screen} alt={useCases[open].alt} fill sizes="244px" className="object-cover object-top animate-[fadeIn_0.4s_ease-out]" />
+                  <Image key={useCases[open].screen} src={useCases[open].screen} alt={useCases[open].alt} fill sizes="(max-width: 640px) 290px, 244px" className="object-cover object-top animate-[fadeIn_0.4s_ease-out]" />
                 </div>
               </div>
             </div>
