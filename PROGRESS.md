@@ -20,6 +20,7 @@ Find your name, open the page, then write your inputs in the linked tab of the t
 | Reviewer | What to review | Page | Give your inputs here |
 | --- | --- | --- | --- |
 | Arjun | Homepage wording (the design stays as it is) | [Homepage](https://avni-website-new.netlify.app/) | [Homepage review tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=5) |
+| Arjun | Searches we want to be found for: say OK, change or drop for each of the 24 searches and the suggested wording | [SEO-SEARCHES.md](SEO-SEARCHES.md) | The **Arjun** column in that file (or the Homepage review tab, with row numbers) |
 | Arjun | Our story (new About page): facts and wording, and whether to name founders | [Our story](https://avni-website-new.netlify.app/about/) | [Page owners tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=1106664628), Notes column |
 | Arjun | Water and Agriculture sector texts | [Water](https://avni-website-new.netlify.app/solutions/?sector=water-sanitation) · [Agriculture](https://avni-website-new.netlify.app/solutions/?sector=agriculture) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
 | Anjali | Healthcare sector text | [Healthcare](https://avni-website-new.netlify.app/solutions/?sector=healthcare) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
@@ -40,7 +41,7 @@ About 13–20 hours of Nupoor's work, or about 3 working days, if review feedbac
 | Nupoor | Homepage wording feedback, Our story team photos, reading every page, phone checks, feedback fixes, launch-day testing; shares the technical access work | 13–20 |
 | Siddharth | Features page; the leads database (one inbox for requests); a health check of the website and its automations; testing the CMS; analytics and SEO with Nupoor; shares the technical access work | Siddharth to estimate |
 | Himesh | Shares the technical access work (domain switch on launch day, anti-spam) | 2–3 |
-| Arjun | Homepage wording, reviewing Our story, Water and Agriculture texts | 4–6 |
+| Arjun | Homepage wording, reviewing Our story, Water and Agriculture texts, the searches list | 5–7 |
 | Anjali | Healthcare text; Pricing inputs | 2–3 |
 | Mohit | Education and Livelihood texts; Pricing inputs | 3–5 |
 | Ashok | Sports text | 1 |
@@ -113,6 +114,7 @@ These block Nupoor's work until they are done. None is much work once started.
 
 | What | Owner | What's needed | Card |
 | --- | --- | --- | --- |
+| Searches we want to be found for | Arjun | Review [SEO-SEARCHES.md](SEO-SEARCHES.md); nothing on the site changes until then | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
 | Homepage wording | Arjun | Comments in the "Homepage review" tab of the review sheet | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Our story content | Nupoor drafts, Arjun reviews | Team photos, names and roles (Nupoor has them); year Samanvay started and who started it; the first programme Avni was built for; why and when OpenCHS was renamed Avni; one moment from the 10 years worth telling; current team list; funders we can name | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Leads database (one inbox for requests) | Siddharth | Import the ready-made flow, connect Notion and Mailchimp, switch it on; confirm whether our Calendly plan allows sending demo bookings to it | [#387](https://github.com/avniproject/avni-product-ops/issues/387) |
@@ -152,6 +154,7 @@ These block Nupoor's work until they are done. None is much work once started.
 ## References
 
 - **UI/UX expert's homepage prototype** (Pragati Mehrotra, June 2025), made in Framer: https://rich-play-307032.framer.app/. The homepage storyline (problems, how Avni solves them, steps, use cases, stories from the field) comes from it; the site keeps the designer's look.
+- **Searches we want to be found for:** [SEO-SEARCHES.md](SEO-SEARCHES.md), drafted 5 Dec 2026, with Arjun for review.
 - **Arjun's and Ashok's feedback on that prototype** (email, 23–27 Jun 2025): used for the homepage wording (service, monitoring and evaluation, BI tools, security, recognitions, testimonials from different roles).
 - **ACT Annual Report 2025–26**: how a partner describes Avni ("see whom we reach, where gaps appear and when to act"), used as inspiration for the homepage wording.
 
@@ -168,7 +171,7 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
-| 5 Dec 2026 | Security headers tightened and moved to one file; analytics code ready (GA4, Clarity, key actions tracked); SEO basics fixed; Hindi version planned for after launch; Metabase, Superset and Jasper named in Monitoring and Evaluation; New homepage storyline made the homepage; storyline built in the current design (problems, how Avni solves them with monitoring and evaluation and data safety, four steps, use cases, stories from the field), with wording from ACT's annual report and Arjun's and Ashok's earlier feedback; recognitions under the partner logos; a frontline worker's testimonial; child's face blurred in a photo; app screenshots taken from Siddharth's MCH practice app |
+| 5 Dec 2026 | Searches-we-want-to-be-found-for list drafted for Arjun (SEO-SEARCHES.md); Security headers tightened and moved to one file; analytics code ready (GA4, Clarity, key actions tracked); SEO basics fixed; Hindi version planned for after launch; Metabase, Superset and Jasper named in Monitoring and Evaluation; New homepage storyline made the homepage; storyline built in the current design (problems, how Avni solves them with monitoring and evaluation and data safety, four steps, use cases, stories from the field), with wording from ACT's annual report and Arjun's and Ashok's earlier feedback; recognitions under the partner logos; a frontline worker's testimonial; child's face blurred in a photo; app screenshots taken from Siddharth's MCH practice app |
 | 4 Dec 2026 | Homepage: kept the designer's design and put Preview A's wording on it; preview pages A, B and hero options deleted; NGO count updated from 60+ to 70+ on every page; Phone check of all 19 pages, footer fixed for phones; Our story, redone in a calmer style and made the About page (the story in a few paragraphs, the journey in four eras, a Founders and team section waiting for photos); a For reviewers section with preview and feedback links; hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
 | 3 Dec 2026 | Fixed the hidden-from-Google bug; forwarding for every old address; Getting Started page; 10-year ribbon in place of the expired Launchpad strip |
 | 30 Nov 2026 | One pair of buttons sitewide; one inbox for requests (built, not yet switched on); 48 missing videos added |

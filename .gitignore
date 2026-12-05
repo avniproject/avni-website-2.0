@@ -81,6 +81,7 @@ lerna-debug.log*
 *.md
 !README.md
 !PROGRESS.md
+!SEO-SEARCHES.md
 !content/**/*.md
 !content/**/*.mdx
 
