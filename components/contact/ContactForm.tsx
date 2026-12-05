@@ -9,6 +9,7 @@
 'use client';
 
 import { FormEvent, useEffect, useRef, useState } from 'react';
+import { track } from '@/lib/analytics';
 import { CheckCircle2 } from 'lucide-react';
 import { sendInbound } from '@/lib/inbound';
 
@@ -59,6 +60,7 @@ export default function ContactForm() {
     if (netlifyOk || inboundOk) {
       form.reset();
       setStatus('sent');
+      track('contact_form_sent');
     } else {
       setStatus('error');
     }

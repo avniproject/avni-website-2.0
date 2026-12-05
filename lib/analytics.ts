@@ -51,6 +51,15 @@ export const pageview = (url: string): void => {
 };
 
 /**
+ * Track one action by name, with optional details (GA4 style), e.g.
+ * track('contact_form_sent') or track('sign_up', { method: 'website' })
+ */
+export const track = (name: string, params: Record<string, string | number> = {}): void => {
+  if (!isAnalyticsEnabled() || !window.gtag) return;
+  window.gtag('event', name, params);
+};
+
+/**
  * Generic event tracking
  */
 export const event = ({ action, category, label, value }: GAEvent): void => {

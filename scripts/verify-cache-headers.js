@@ -44,12 +44,7 @@ if (fs.existsSync(headersPath)) {
   console.log('📋 Header Rules Summary:\n');
   
   const rules = {
-    'JavaScript (*.js)': content.includes('/*.js') && content.includes('max-age=31536000, immutable'),
-    'CSS (*.css)': content.includes('/*.css') && content.includes('max-age=31536000, immutable'),
-    'WebP Images (*.webp)': content.includes('/*.webp') && content.includes('max-age=31536000, immutable'),
-    'PNG Images (*.png)': content.includes('/*.png') && content.includes('max-age=31536000, immutable'),
-    'JPEG Images (*.jpg)': content.includes('/*.jpg') && content.includes('max-age=31536000, immutable'),
-    'SVG Images (*.svg)': content.includes('/*.svg') && content.includes('max-age=31536000, immutable'),
+    'Images in public/ (a day, refreshed in the background)': content.includes('/img/*') && content.includes('max-age=86400, stale-while-revalidate'),
     'Fonts (*.woff2)': content.includes('/*.woff2') && content.includes('max-age=31536000, immutable'),
     'Next.js Static (/_next/static/*)': content.includes('/_next/static/*') && content.includes('max-age=31536000, immutable'),
     'HTML (*.html)': content.includes('/*.html') && content.includes('max-age=0, must-revalidate'),
@@ -107,7 +102,7 @@ if (fs.existsSync(headersPath)) {
   console.log('   1. https://your-site.com/_next/static/chunks/[hash].js');
   console.log('      Expected: Cache-Control: public, max-age=31536000, immutable\n');
   console.log('   2. https://your-site.com/hero-main.webp');
-  console.log('      Expected: Cache-Control: public, max-age=31536000, immutable\n');
+  console.log('      Expected: Cache-Control: public, max-age=86400, stale-while-revalidate=604800\n');
   console.log('   3. https://your-site.com/index.html');
   console.log('      Expected: Cache-Control: public, max-age=0, must-revalidate\n');
   

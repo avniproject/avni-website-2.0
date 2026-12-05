@@ -2,6 +2,9 @@ import type { Metadata, Viewport } from 'next';
 import { Anek_Latin, Noto_Sans } from "next/font/google";
 import "./globals.css";
 import { WebVitals } from "./web-vitals";
+import { Suspense } from "react";
+import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
+import Clarity from "@/components/analytics/Clarity";
 
 const anekLatin = Anek_Latin({
   subsets: ["latin"],
@@ -105,6 +108,9 @@ export default function RootLayout({
       </head>
       <body className="font-noto">
         {children}
+        {/* Visitor analytics: both stay off until their IDs are set in Netlify */}
+        <Suspense fallback={null}><GoogleAnalytics /></Suspense>
+        <Clarity />
       </body>
     </html>
   );

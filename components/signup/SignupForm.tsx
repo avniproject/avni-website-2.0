@@ -6,6 +6,7 @@
  */
 
 import { useState, FormEvent } from 'react';
+import { track } from '@/lib/analytics';
 import Link from 'next/link';
 import { sendInbound } from '@/lib/inbound';
 import dynamic from 'next/dynamic';
@@ -190,6 +191,7 @@ export default function SignupForm() {
 
       if (response.ok) {
         setStatus('success');
+        track('sign_up', { method: 'website' });
         // A copy for the bizdev Notion database (and Mailchimp, if they agreed); doesn't block sign-up
         void sendInbound({
           type: 'signup',

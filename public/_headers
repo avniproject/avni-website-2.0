@@ -1,205 +1,74 @@
-# ==================================================
-# Netlify Headers Configuration
-# Optimized for Performance and Security
-# ==================================================
+# Netlify headers for the Avni website (the only place headers are set; netlify.toml has none).
+#
+# Caching: files under /_next/static/ have a content hash in their name, so they can be cached
+# for a year. Everything else in public/ (images, videos, logos) keeps its name when it is
+# replaced, so it is cached for a day and refreshed in the background; otherwise returning
+# visitors would keep seeing an old image for up to a year.
 
 # --------------------------------------------------
-# Global Security Headers (All Pages)
+# Security (all pages)
 # --------------------------------------------------
 /*
+  Strict-Transport-Security: max-age=31536000
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
-  X-XSS-Protection: 1; mode=block
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://assets.calendly.com https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://assets.calendly.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://www.google-analytics.com https://www.googletagmanager.com https://avniproject.app.n8n.cloud; frame-src 'self' https://www.youtube.com https://calendly.com https://www.google.com https://recaptcha.google.com;
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://*.googletagmanager.com https://*.google-analytics.com https://www.clarity.ms https://*.clarity.ms https://assets.calendly.com https://www.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://assets.calendly.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://avniproject.app.n8n.cloud; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://calendly.com https://www.google.com https://recaptcha.google.com; object-src 'none'; base-uri 'self'; form-action 'self'
 
 # --------------------------------------------------
-# Next.js Static Assets (1 year cache - immutable)
+# Hashed build files: a year
 # --------------------------------------------------
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
 
-/_next/static/chunks/*
-  Cache-Control: public, max-age=31536000, immutable
-
-/_next/static/css/*
-  Cache-Control: public, max-age=31536000, immutable
-
-/_next/static/media/*
-  Cache-Control: public, max-age=31536000, immutable
-
 # --------------------------------------------------
-# JavaScript Files (1 year cache - immutable)
+# Fonts: a year (they never change under the same name)
 # --------------------------------------------------
-/*.js
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: application/javascript
-
-/static/*.js
-  Cache-Control: public, max-age=31536000, immutable
-
-# --------------------------------------------------
-# CSS Files (1 year cache - immutable)
-# --------------------------------------------------
-/*.css
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: text/css
-
-/static/*.css
-  Cache-Control: public, max-age=31536000, immutable
-
-# --------------------------------------------------
-# Font Files (1 year cache - immutable)
-# --------------------------------------------------
-/*.woff
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: font/woff
-
-/*.woff2
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: font/woff2
-
-/*.ttf
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: font/ttf
-
-/*.otf
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: font/otf
-
-/*.eot
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: application/vnd.ms-fontobject
-
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
 
+/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+
 # --------------------------------------------------
-# Image Files (1 year cache - immutable)
+# Images, videos and other files in public/: a day, refreshed in the background
 # --------------------------------------------------
+/img/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
-# WebP Images (Modern format - highest priority)
-/*.webp
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: image/webp
-
-# AVIF Images (Next-gen format)
-/*.avif
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: image/avif
-
-# PNG Images
-/*.png
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: image/png
-
-# JPEG Images
-/*.jpg
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: image/jpeg
-
-/*.jpeg
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: image/jpeg
-
-# SVG Images
-/*.svg
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: image/svg+xml
-
-# GIF Images
-/*.gif
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: image/gif
-
-# ICO Files (Favicons)
-/*.ico
-  Cache-Control: public, max-age=31536000, immutable
-  Content-Type: image/x-icon
-
-# Image Directories
 /images/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
 /logos/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
 /icons/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
 /footer/*
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/*.webp
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/*.png
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/*.svg
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/*.ico
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
 # --------------------------------------------------
-# Static Assets Directory
-# --------------------------------------------------
-/static/*
-  Cache-Control: public, max-age=31536000, immutable
-
-# --------------------------------------------------
-# Manifest and Service Worker
-# --------------------------------------------------
-/manifest.json
-  Cache-Control: public, max-age=0, must-revalidate
-  Content-Type: application/manifest+json
-
-/sw.js
-  Cache-Control: public, max-age=0, must-revalidate
-  Content-Type: application/javascript
-
-/service-worker.js
-  Cache-Control: public, max-age=0, must-revalidate
-  Content-Type: application/javascript
-
-# --------------------------------------------------
-# Sitemap and Robots (1 day cache)
-# --------------------------------------------------
-/sitemap.xml
-  Cache-Control: public, max-age=86400
-  Content-Type: application/xml
-
-/sitemap-*.xml
-  Cache-Control: public, max-age=86400
-  Content-Type: application/xml
-
-/robots.txt
-  Cache-Control: public, max-age=86400
-  Content-Type: text/plain
-
-# --------------------------------------------------
-# HTML Pages (No cache - always fresh)
+# Pages, sitemap and robots: always check for the latest
 # --------------------------------------------------
 /*.html
   Cache-Control: public, max-age=0, must-revalidate
-  Content-Type: text/html; charset=utf-8
 
-/index.html
-  Cache-Control: public, max-age=0, must-revalidate
-
-# --------------------------------------------------
-# API Routes (No cache)
-# --------------------------------------------------
-/api/*
-  Cache-Control: no-cache, no-store, must-revalidate
-  Pragma: no-cache
-  Expires: 0
-
-# --------------------------------------------------
-# JSON Data Files (Short cache)
-# --------------------------------------------------
-/*.json
+/sitemap*.xml
   Cache-Control: public, max-age=3600
-  Content-Type: application/json
 
-# --------------------------------------------------
-# Special Files
-# --------------------------------------------------
-/favicon.ico
-  Cache-Control: public, max-age=31536000, immutable
-
-/apple-touch-icon.png
-  Cache-Control: public, max-age=31536000, immutable
-
-/og-image.jpg
-  Cache-Control: public, max-age=31536000, immutable
+/robots.txt
+  Cache-Control: public, max-age=3600

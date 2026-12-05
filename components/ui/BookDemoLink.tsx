@@ -62,7 +62,7 @@ export default function BookDemoLink({ className, children, onClick }: BookDemoL
   };
 
   return (
-    <a href={DEMO_BOOKING_URL} target="_blank" rel="noopener noreferrer" onClick={openPopup} className={className}>
+    <a href={DEMO_BOOKING_URL} target="_blank" rel="noopener noreferrer" onClick={openPopup} className={className} data-analytics="book_demo_click">
       {children}
     </a>
   );

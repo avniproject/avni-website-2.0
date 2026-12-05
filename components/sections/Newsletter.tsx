@@ -7,6 +7,7 @@
 'use client';
 
 import { useState } from 'react';
+import { track } from '@/lib/analytics';
 import { sendInbound } from '@/lib/inbound';
 
 type Status = 'idle' | 'sending' | 'sent' | 'error';
@@ -20,6 +21,7 @@ export default function Newsletter() {
     setStatus('sending');
     const ok = await sendInbound({ type: 'newsletter', email: email.trim(), newsletter: true });
     setStatus(ok ? 'sent' : 'error');
+    if (ok) track('newsletter_signup');
     if (ok) setEmail('');
   };
 
