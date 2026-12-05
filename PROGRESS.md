@@ -148,6 +148,12 @@ These block Nupoor's work until they are done. None is much work once started.
 - [ ] "Contact Sales" in the header menu: change to "Book a demo" if agreed (the header was left as-is on purpose)
 - [ ] Hindi version: an English / हिंदी switch at the top, and proper Hindi pages for Home, Our story, Pricing, Getting started, Solutions, Use cases, FAQ and Contact (blogs and case studies stay in English). About 3–4 days, plus a review by a Hindi-speaking teammate (to be decided). Decided 5 Dec 2026 to do it after launch, once the English wording settles (Nupoor)
 
+## References
+
+- **UI/UX expert's homepage prototype** (Pragati Mehrotra, June 2025), made in Framer: https://rich-play-307032.framer.app/. The homepage storyline (problems, how Avni solves them, steps, use cases, stories from the field) comes from it; the site keeps the designer's look.
+- **Arjun's and Ashok's feedback on that prototype** (email, 23–27 Jun 2025): used for the homepage wording (service, monitoring and evaluation, BI tools, security, recognitions, testimonials from different roles).
+- **ACT Annual Report 2025–26**: how a partner describes Avni ("see whom we reach, where gaps appear and when to act"), used as inspiration for the homepage wording.
+
 ## Keeping this up to date
 
 This page is updated at the end of each working day, at the same time as the GitHub cards: tick finished items, move anything that got unblocked, and add a line to the change log. Anyone on the team can edit it too.
@@ -161,7 +167,7 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
-| 5 Dec 2026 | New homepage storyline made the homepage; storyline built in the current design (problems, how Avni solves them with monitoring and evaluation and data safety, four steps, use cases, stories from the field), with wording from ACT's annual report and Arjun's and Ashok's earlier feedback; recognitions under the partner logos; a frontline worker's testimonial; child's face blurred in a photo; app screenshots taken from Siddharth's MCH practice app |
+| 5 Dec 2026 | Hindi version planned for after launch; Metabase, Superset and Jasper named in Monitoring and Evaluation; New homepage storyline made the homepage; storyline built in the current design (problems, how Avni solves them with monitoring and evaluation and data safety, four steps, use cases, stories from the field), with wording from ACT's annual report and Arjun's and Ashok's earlier feedback; recognitions under the partner logos; a frontline worker's testimonial; child's face blurred in a photo; app screenshots taken from Siddharth's MCH practice app |
 | 4 Dec 2026 | Homepage: kept the designer's design and put Preview A's wording on it; preview pages A, B and hero options deleted; NGO count updated from 60+ to 70+ on every page; Phone check of all 19 pages, footer fixed for phones; Our story, redone in a calmer style and made the About page (the story in a few paragraphs, the journey in four eras, a Founders and team section waiting for photos); a For reviewers section with preview and feedback links; hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
 | 3 Dec 2026 | Fixed the hidden-from-Google bug; forwarding for every old address; Getting Started page; 10-year ribbon in place of the expired Launchpad strip |
 | 30 Nov 2026 | One pair of buttons sitewide; one inbox for requests (built, not yet switched on); 48 missing videos added |

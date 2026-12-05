@@ -11,7 +11,7 @@ import { BADGE, EYEBROW, H2, num } from './styles';
 const answers = [
   { title: 'No Coding Needed', text: 'Your team builds forms, visit schedules and rules in a browser. We train you to do it yourself, and help as the programme grows.', icon: Blocks },
   { title: 'Works Offline', text: 'Every feature of the field app works without internet, in the worker’s own language. Phones sync when they get a signal.', icon: WifiOff },
-  { title: 'Monitoring And Evaluation', text: 'Avni flags missed follow-ups, irregular participation and people who need more support, so teams act in time. Live dashboards show managers and funders what is changing.', icon: LineChart },
+  { title: 'Monitoring And Evaluation', text: 'Avni flags missed follow-ups, irregular participation and people who need more support, so teams act in time. Live dashboards and reports in Metabase, Superset or Jasper show managers and funders what is changing.', icon: LineChart },
   { title: 'Safe And Private', text: 'Your data stays in India. You decide who sees and changes what, and every record shows who created and last changed it.', icon: ShieldCheck },
 ];
 
