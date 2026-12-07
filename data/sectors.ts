@@ -22,6 +22,9 @@ export interface Sector {
   programmes?: Programme[];
 }
 
+// Each sector's address: 'Water & Sanitation' -> /solutions/water-sanitation/
+export const sectorSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
 export const sectors: Sector[] = [
   {
     name: 'Education',

@@ -3,17 +3,19 @@
 /**
  * Solutions
  * Sector tabs (sidebar on desktop, scrolling row on phones) with each sector's text
- * (data/sectors.ts) and its case studies. The selected sector is kept in the URL
- * (?sector=education) so a sector can be shared.
+ * (data/sectors.ts) and its case studies. Each sector is its own page (/solutions/education/),
+ * so search engines can find it; the tabs are links between those pages. Older links with
+ * ?sector=education (or ?solution=Education) are sent on to the sector's page.
  */
 
-import { useState, useEffect } from 'react';
+import { useEffect } from 'react';
+import { useRouter } from 'next/navigation';
 import Image from 'next/image';
 import Link from 'next/link';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import BookDemoLink from '@/components/ui/BookDemoLink';
-import { sectors } from '@/data/sectors';
+import { sectors, sectorSlug } from '@/data/sectors';
 
 export interface SectorCaseStudy {
   title: string;
@@ -24,32 +26,19 @@ export interface SectorCaseStudy {
 
 const solutions = sectors.map(sector => sector.name);
 
-// URL-friendly name for a solution, used in ?sector= so each tab can be shared,
-// e.g. 'Water & Sanitation' -> 'water-sanitation'
-const toSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 const CASE_STUDIES_SHOWN = 2;
 
-export default function SolutionsClient({ caseStudies }: { caseStudies: Record<string, SectorCaseStudy[]> }) {
-  const [activeTab, setActiveTab] = useState(solutions[0]);
+export default function SolutionsClient({ caseStudies, sector }: { caseStudies: Record<string, SectorCaseStudy[]>; sector?: string }) {
+  const router = useRouter();
+  const activeTab = sector ?? solutions[0];
 
-  // Handle URL parameter for pre-selected solution
-  // Read the sector from the address after the page loads, so the page itself can be
-  // pre-rendered. ?solution=Water & Sanitation is the older form of the same link.
+  // Older links: /solutions?sector=water-sanitation or ?solution=Water & Sanitation
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
-    const sector = params.get('sector');
-    const solution = solutions.find(s => toSlug(s) === sector) ?? params.get('solution');
-    if (solution && solutions.includes(solution)) {
-      setActiveTab(solution);
-    }
-  }, []);
-
-  // Selecting a tab updates the address, so the page can be shared open on that sector
-  const selectTab = (solution: string) => {
-    setActiveTab(solution);
-    window.history.replaceState(null, '', `?sector=${toSlug(solution)}`);
-  };
+    const solution = solutions.find(s => sectorSlug(s) === params.get('sector') || s === params.get('solution'));
+    if (solution) router.replace(`/solutions/${sectorSlug(solution)}/`);
+  }, [router]);
 
   const currentContent = sectors.find(sector => sector.name === activeTab) ?? sectors[0];
   const sectorCaseStudies = (caseStudies[activeTab] ?? []).slice(0, CASE_STUDIES_SHOWN);
@@ -69,10 +58,11 @@ export default function SolutionsClient({ caseStudies }: { caseStudies: Record<s
             <div className="lg:hidden overflow-x-auto pb-2 -mx-6 px-6 mb-8">
               <div className="flex gap-2 min-w-max">
                 {solutions.map((solution) => (
-                  <button
+                  <Link
                     key={solution}
-                    onClick={() => selectTab(solution)}
-                    aria-current={activeTab === solution ? 'true' : undefined}
+                    href={`/solutions/${sectorSlug(solution)}/`}
+                    scroll={false}
+                    aria-current={activeTab === solution ? 'page' : undefined}
                     className={`px-4 py-2 rounded-full font-anek text-[15px] whitespace-nowrap transition-colors ${
                       activeTab === solution
                         ? 'bg-[#0b2540] text-white font-semibold'
@@ -80,7 +70,7 @@ export default function SolutionsClient({ caseStudies }: { caseStudies: Record<s
                     }`}
                   >
                     {solution}
-                  </button>
+                  </Link>
                 ))}
               </div>
             </div>
@@ -90,18 +80,19 @@ export default function SolutionsClient({ caseStudies }: { caseStudies: Record<s
               <aside className="hidden lg:block lg:sticky lg:top-24 lg:self-start">
                 <nav className="bg-white rounded-[16px] shadow-[0_2px_12px_rgba(0,0,0,0.08)] p-6 space-y-2">
                   {solutions.map((solution) => (
-                    <button
+                    <Link
                       key={solution}
-                      onClick={() => selectTab(solution)}
-                      aria-current={activeTab === solution ? 'true' : undefined}
-                      className={`w-full text-left px-4 py-3 rounded-[10px] border-l-4 font-anek text-[16px] leading-[24px] transition-all ${
+                      href={`/solutions/${sectorSlug(solution)}/`}
+                      scroll={false}
+                      aria-current={activeTab === solution ? 'page' : undefined}
+                      className={`block w-full text-left px-4 py-3 rounded-[10px] border-l-4 font-anek text-[16px] leading-[24px] transition-all ${
                         activeTab === solution
                           ? 'bg-[#E8F3EE] border-[#419372] font-bold text-[#1f5a43]'
                           : 'border-transparent font-medium text-[#5a6c7d] hover:bg-[#f7f9fc] hover:text-[#0a1f3d]'
                       }`}
                     >
                       {solution}
-                    </button>
+                    </Link>
                   ))}
                 </nav>
               </aside>

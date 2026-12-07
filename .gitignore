@@ -150,3 +150,6 @@ circle.yml
 !.prettierrc
 !.eslintrc.json
 !.nvmrc
+
+# Sitemaps are generated into out/ on every build (next-sitemap.config.js)
+public/sitemap*.xml

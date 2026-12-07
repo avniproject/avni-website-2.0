@@ -1,21 +1,11 @@
 /**
  * Solutions Page
- * Sector tabs with each sector's case studies, which are read from content/case-studies
+ * Opens on the first sector; each sector also has its own page at /solutions/<sector>/
  */
 
-import SolutionsClient, { SectorCaseStudy } from '@/components/solutions/SolutionsClient';
-import { getAllCaseStudies } from '@/lib/markdown';
+import SolutionsClient from '@/components/solutions/SolutionsClient';
+import { caseStudiesBySector } from './caseStudies';
 
 export default async function SolutionsPage() {
-  const caseStudies: Record<string, SectorCaseStudy[]> = {};
-  for (const { slug, frontmatter } of await getAllCaseStudies()) {
-    if (!frontmatter.sector) continue;
-    (caseStudies[frontmatter.sector] ??= []).push({
-      title: frontmatter.title,
-      href: `/resources/case-studies/${slug}/`,
-      image: frontmatter.image,
-      logo: frontmatter.logo,
-    });
-  }
-  return <SolutionsClient caseStudies={caseStudies} />;
+  return <SolutionsClient caseStudies={await caseStudiesBySector()} />;
 }

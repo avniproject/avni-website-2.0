@@ -1,6 +1,9 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
   siteUrl: process.env.SITE_URL || 'https://avniproject.org',
+  // Write straight into the published folder: public/ is copied into out/ before this runs, so a
+  // sitemap written to public/ would always reach the live site one build late
+  outDir: 'out',
   generateRobotsTxt: false, // We have custom robots.txt
   generateIndexSitemap: true,
   exclude: ['/404', '/api/*', '/_next/*', '/admin/*', '/preview/*'],
