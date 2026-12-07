@@ -5,6 +5,7 @@
  */
 
 import { Metadata } from 'next';
+import Link from 'next/link';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import Container from '@/components/ui/Container';
@@ -74,6 +75,13 @@ export default async function BlogPage() {
           featuredBlog={featuredBlog}
           blogs={blogs}
         />
+
+        {/* A plain link to every post, so readers and search engines can reach the older ones */}
+        <div className="bg-[#F5F5F5] pb-12 text-center">
+          <Link href="/blog/archive/" className="font-anek font-semibold text-[#419372] hover:text-[#357a5e] hover:underline">
+            Browse all {blogs.length + (featuredBlog ? 1 : 0)} posts by year &gt;
+          </Link>
+        </div>
 
         {/* CTA Section */}
         <Section spacing="lg" className="bg-white">

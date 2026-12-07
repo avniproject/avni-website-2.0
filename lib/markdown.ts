@@ -281,7 +281,15 @@ export async function getBlogBySlug(slug: string): Promise<Blog | null> {
 /**
  * Get all blogs
  */
-export async function getAllBlogs(): Promise<Blog[]> {
+// Built once per build: every post page reads the full list for its "Read next" links
+let allBlogs: Promise<Blog[]> | null = null;
+
+export function getAllBlogs(): Promise<Blog[]> {
+  allBlogs ??= loadAllBlogs();
+  return allBlogs;
+}
+
+async function loadAllBlogs(): Promise<Blog[]> {
   const slugs = getAllBlogSlugs();
   const blogs = await Promise.all(
     slugs.map(async (slug) => {

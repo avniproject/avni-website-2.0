@@ -40,6 +40,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/solutions" className="font-noto font-semibold text-sm md:text-base leading-relaxed text-white hover:text-[#419372] transition-colors">
+                  Solutions
+                </Link>
+              </li>
+              <li>
                 <Link href="https://avni.readme.io/docs/roadmap" target="_blank" rel="noopener noreferrer" className="font-noto font-semibold text-sm md:text-base leading-relaxed text-white hover:text-[#419372] transition-colors">
                   Roadmap
                 </Link>
@@ -110,6 +115,11 @@ export default function Footer() {
               <li>
                 <Link href="/resources/events" className="font-noto font-semibold text-sm md:text-base leading-relaxed text-white hover:text-[#419372] transition-colors">
                   Events
+                </Link>
+              </li>
+              <li>
+                <Link href="/resources/media-gallery" className="font-noto font-semibold text-sm md:text-base leading-relaxed text-white hover:text-[#419372] transition-colors">
+                  Media Gallery
                 </Link>
               </li>
               <li>

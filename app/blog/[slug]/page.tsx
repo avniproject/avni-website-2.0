@@ -11,7 +11,7 @@ import AuthorBox from '@/components/blog/AuthorBox';
 import { getPostAuthors } from '@/lib/authors';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
-import { getBlogBySlug, getAllBlogSlugs } from '@/lib/markdown';
+import { getBlogBySlug, getAllBlogSlugs, getAllBlogs } from '@/lib/markdown';
 import { seoDescription } from '@/lib/seo/description';
 import { BlogPostingSchema } from '@/components/seo/StructuredData';
 
@@ -80,6 +80,16 @@ export default async function BlogPostPage({
   }
 
   const { frontmatter, htmlContent } = blog;
+
+  // Read next: three posts that share the most tags with this one, then the same category, then the closest in date
+  const tags = new Set(frontmatter.tags || []);
+  const posted = new Date(frontmatter.date).getTime();
+  const readNext = (await getAllBlogs())
+    .filter(b => b.slug !== blog.slug)
+    .map(b => ({ b, score: (b.frontmatter.tags || []).filter(t => tags.has(t)).length * 2 + (b.frontmatter.category === frontmatter.category ? 1 : 0) }))
+    .sort((x, y) => y.score - x.score || Math.abs(new Date(x.b.frontmatter.date).getTime() - posted) - Math.abs(new Date(y.b.frontmatter.date).getTime() - posted))
+    .slice(0, 3)
+    .map(x => x.b);
 
   return (
     <>
@@ -201,6 +211,25 @@ export default async function BlogPostPage({
               LinkedIn
             </a>
           </div>
+
+          {/* Read next */}
+          {readNext.length > 0 && (
+            <nav aria-label="Read next" className="mt-12 pt-8 border-t border-gray-200">
+              <h2 className="font-anek font-bold text-2xl text-[#0b2540] mb-5">Read Next</h2>
+              <ul className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                {readNext.map(b => (
+                  <li key={b.slug}>
+                    <Link href={`/blog/${b.slug}/`} className="block h-full rounded-xl border border-gray-200 p-4 hover:border-[#419372] hover:shadow-sm transition-all">
+                      <span className="block font-noto text-xs text-gray-500 mb-1">
+                        {new Date(b.frontmatter.date).toLocaleDateString('en-GB', { month: 'short', year: 'numeric' })}
+                      </span>
+                      <span className="block font-anek font-semibold text-base leading-snug text-[#0b2540]">{b.frontmatter.title}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
 
           {/* Back to Blog */}
           <div className="mt-12 pt-8 border-t border-gray-200">
