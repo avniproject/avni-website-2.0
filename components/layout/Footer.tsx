@@ -146,7 +146,7 @@ export default function Footer() {
             {/* Recognised By Section */}
             <div>
               <h5 className="font-anek font-bold text-[12px] leading-[16px] text-white/60 mb-[16px] uppercase tracking-wider">
-                RECOGNISED BY
+                RECOGNISED BY · FEATURED IN
               </h5>
               <div className="flex gap-[16px]">
                 {/* DPG Badge - Clickable */}
@@ -163,11 +163,11 @@ export default function Footer() {
                     className="object-contain p-[12px]"
                   />
                 </a>
-                {/* Economic Survey Badge */}
+                {/* Economic Survey: Avni featured, through ATECF's waterbodies project (to be confirmed by Arjun) */}
                 <div className="relative w-[180px] h-[90px] bg-white rounded-[12px] p-[16px] flex items-center justify-center">
                   <Image
                     src="/footer/economic_survey.png"
-                    alt="Economic Survey 2024-2025"
+                    alt="Featured in the Economic Survey of India 2024–25"
                     fill
                     className="object-contain p-[12px]"
                   />

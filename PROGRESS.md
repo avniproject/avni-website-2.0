@@ -1,6 +1,6 @@
 # Avni website: progress 
 
-_Last updated: 5 Dec 2026_
+_Last updated: 7 Dec 2026_
 
 A plain-language view of where the new website stands, what has been done, and what is left. The technical detail lives on the GitHub cards (epic #383 and cards #384–#390 on the Platform Ops Board); this page is for anyone who wants the picture without reading those. The Card column links each item to its card (the cards are in a private repo, so the links open for the Avni team only).
 
@@ -21,6 +21,7 @@ Find your name, open the page, then write your inputs in the linked tab of the t
 | --- | --- | --- | --- |
 | Arjun | Homepage wording (the design stays as it is) | [Homepage](https://avni-website-new.netlify.app/) | [Homepage review tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=5) |
 | Arjun | Searches we want to be found for: say OK, change or drop for each of the 21 searches and the suggested wording | [SEO-SEARCHES.md](SEO-SEARCHES.md) | The **Arjun** column in that file (or the Homepage review tab, with row numbers) |
+| Arjun | Economic Survey: is Avni "recognised by" it, or "featured in" it through ATECF's waterbodies project? Which year, 2024–25 or 2025–26? (The site now says "Featured in the Economic Survey of India 2024–25" under the partner logos and in the footer; the ATECF case study says 2024–25, the "Avni in 2025" post says 2025–26) | [Homepage](https://avni-website-new.netlify.app/) · [ATECF case study](https://avni-website-new.netlify.app/resources/case-studies/2025-04-30-restoring-waterbodies-avni-atecf/) · [Avni in 2025](https://avni-website-new.netlify.app/blog/2025-12-22-avni-in-2025/) | [Page owners tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=1106664628), Notes column |
 | Arjun | Our story (new About page): facts and wording, and whether to name founders | [Our story](https://avni-website-new.netlify.app/about/) | [Page owners tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=1106664628), Notes column |
 | Arjun | Water and Agriculture sector texts | [Water](https://avni-website-new.netlify.app/solutions/?sector=water-sanitation) · [Agriculture](https://avni-website-new.netlify.app/solutions/?sector=agriculture) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
 | Anjali | Healthcare sector text | [Healthcare](https://avni-website-new.netlify.app/solutions/?sector=healthcare) | [Sector pages tab](https://docs.google.com/spreadsheets/d/1sGwm03_F6UEVC0gBe6ltwZkdInckr309tBbwpJCbxrs/edit#gid=3) |
@@ -114,6 +115,7 @@ These block Nupoor's work until they are done. None is much work once started.
 
 | What | Owner | What's needed | Card |
 | --- | --- | --- | --- |
+| Economic Survey wording and year | Arjun | Confirm "featured in" vs "recognised by", and 2024–25 vs 2025–26 | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Searches we want to be found for | Arjun | Review [SEO-SEARCHES.md](SEO-SEARCHES.md); nothing on the site changes until then | [#386](https://github.com/avniproject/avni-product-ops/issues/386) |
 | Homepage wording | Arjun | Comments in the "Homepage review" tab of the review sheet | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
 | Our story content | Nupoor drafts, Arjun reviews | Team photos, names and roles (Nupoor has them); year Samanvay started and who started it; the first programme Avni was built for; why and when OpenCHS was renamed Avni; one moment from the 10 years worth telling; current team list; funders we can name | [#388](https://github.com/avniproject/avni-product-ops/issues/388) |
@@ -171,6 +173,7 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
+| 7 Dec 2026 | Economic Survey shown as "Featured in" (not "Recognised by") under the partner logos and in the footer, until Arjun confirms |
 | 5 Dec 2026 | Searches-we-want-to-be-found-for list drafted for Arjun (SEO-SEARCHES.md); Security headers tightened and moved to one file; analytics code ready (GA4, Clarity, key actions tracked); SEO basics fixed; Hindi version planned for after launch; Metabase, Superset and Jasper named in Monitoring and Evaluation; New homepage storyline made the homepage; storyline built in the current design (problems, how Avni solves them with monitoring and evaluation and data safety, four steps, use cases, stories from the field), with wording from ACT's annual report and Arjun's and Ashok's earlier feedback; recognitions under the partner logos; a frontline worker's testimonial; child's face blurred in a photo; app screenshots taken from Siddharth's MCH practice app |
 | 4 Dec 2026 | Homepage: kept the designer's design and put Preview A's wording on it; preview pages A, B and hero options deleted; NGO count updated from 60+ to 70+ on every page; Phone check of all 19 pages, footer fixed for phones; Our story, redone in a calmer style and made the About page (the story in a few paragraphs, the journey in four eras, a Founders and team section waiting for photos); a For reviewers section with preview and feedback links; hours re-estimated (Nupoor's work about 20 hours, not 40–50); Siddharth picks up the Features page, analytics and SEO (with Nupoor), the leads database, a health check of the website and its automations, and CMS testing; owners and hours per person added to this page; hero options with real field photos; both previews now open with people; yellow highlight on key words; fixed a wrong photo caption; this page started |
 | 3 Dec 2026 | Fixed the hidden-from-Google bug; forwarding for every old address; Getting Started page; 10-year ribbon in place of the expired Launchpad strip |
