@@ -2,8 +2,9 @@
 # Renamed posts come from config/old-site-redirects.json, written by scripts/migrate-old-content.js
 
 # Solutions: each sector has its own page now; older ?sector= links go straight to it
-/solutions  sector=:sector  /solutions/:sector/  301
-/solutions/  sector=:sector  /solutions/:sector/  301
+# (! applies the rule even though /solutions/ itself exists)
+/solutions  sector=:sector  /solutions/:sector/  301!
+/solutions/  sector=:sector  /solutions/:sector/  301!
 
 /blog/2022-10-20-avni-release-announcement%20copy/  /blog/2022-10-20-avni-release-announcement/  301
 /blog/2024-09-17-My-First-Field-Visit-to-Harsha-Trust-Seeing-Avni%E2%80%99s-Impact-in-Action/  /blog/2024-09-17-my-first-field-visit-to-harsha-trust-seeing-avnis-impact-in-action/  301
