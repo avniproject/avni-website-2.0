@@ -57,8 +57,8 @@ export const metadata: Metadata = {
   },
   metadataBase: new URL('https://avniproject.org'),
   icons: {
-    icon: '/logos/avni-logo.png',
-    apple: '/logos/avni-logo.png',
+    icon: '/favicon.ico',
+    apple: '/apple-touch-icon.png',
   },
   openGraph: {
     title: "Avni - Field Data Collection & Monitoring Platform",
@@ -102,8 +102,6 @@ export default function RootLayout({
         {/* Preconnect only for fonts - critical path */}
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <meta name="format-detection" content="telephone=no" />
       </head>
       <body className="font-noto">

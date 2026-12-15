@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-11-26T10:09:47.965Z",
+  "timestamp": "2026-12-15T12:43:45.997Z",
   "stats": {
-    "total": 42,
-    "converted": 34,
-    "skipped": 7,
-    "errors": 1,
-    "originalSize": 3165484,
-    "webpSize": 425342
+    "total": 41,
+    "converted": 2,
+    "skipped": 39,
+    "errors": 0,
+    "originalSize": 53103,
+    "webpSize": 19104
   },
   "config": {
     "quality": 80,
