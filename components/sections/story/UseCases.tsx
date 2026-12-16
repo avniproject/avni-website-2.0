@@ -3,7 +3,7 @@
 /**
  * Use cases: one line on how widely Avni is used, then the five kinds of work as a numbered list
  * that opens one at a time, beside a screenshot of the Avni app for the open one (taken from the
- * MCH practice app: siddharthr29.github.io/avni-mch-demo; camps from the camp mode release post)
+ * Features page recordings of Avni 18.3 with demo data, public/img/features/app-2026; camps from the camp mode release post)
  */
 
 import { useState } from 'react';
@@ -14,10 +14,10 @@ import Section from '@/components/ui/Section';
 import { BADGE, num } from './styles';
 
 const useCases = [
-  { id: 'case-management', title: 'Case Management', text: 'Follow each person or household over months, with visits scheduled for you.', screen: '/img/home/screens/app-profile.webp', alt: 'A child’s page in the Avni app: his programme, growth status and the next planned visit' },
-  { id: 'cohort-studies', title: 'Cohort Based Research Studies', text: 'Visit the same people round after round, with every record linked, even offline.', screen: '/img/home/screens/app-visits.webp', alt: 'One child’s follow-up visits in the Avni app, each round dated, with the next one planned' },
-  { id: 'surveys', title: 'Surveys', text: 'Run surveys across thousands of homes, offline, with skip logic and checks.', screen: '/img/home/screens/app-form.webp', alt: 'A registration form being filled in the Avni app' },
-  { id: 'reporting', title: 'Reporting', text: 'Dashboards for field workers, managers and funders, from the same data.', screen: '/img/home/screens/app-home.webp', alt: 'A field worker’s Home screen in the Avni app: scheduled and overdue visits, and registrations' },
+  { id: 'case-management', title: 'Case Management', text: 'Follow each person or household over months, with visits scheduled for you.', screen: '/img/home/screens/usecase-case-management.webp', alt: 'A child’s page in the Avni app: his programme, a summary of his health and an overdue follow-up visit' },
+  { id: 'cohort-studies', title: 'Cohort Based Research Studies', text: 'Visit the same people round after round, with every record linked, even offline.', screen: '/img/home/screens/usecase-cohort.webp', alt: 'An adolescent’s page in the Avni app: the baseline visit done, the endline visit due' },
+  { id: 'surveys', title: 'Surveys', text: 'Run surveys across thousands of homes, offline, with skip logic and checks.', screen: '/img/home/screens/usecase-survey.webp', alt: 'A registration form being filled in the Avni app' },
+  { id: 'reporting', title: 'Reporting', text: 'Dashboards for field workers, managers and funders, from the same data.', screen: '/img/home/screens/usecase-reporting.webp', alt: 'A dashboard in the Avni app: children by nutritional status and follow-up visits due or overdue' },
   { id: 'mobile-medical', title: 'Mobile Medical Units And Camps', text: 'Every desk at a camp shares patient records, even with no internet.', screen: '/img/camp-mode/running-hub.webp', alt: 'Camp mode in the Avni app: phones at a camp sharing records with a hub phone' },
 ];
 
@@ -51,7 +51,7 @@ export default function UseCases() {
             </ol>
             <div className="flex justify-center rounded-2xl bg-[#EEF5FA] py-8">
               <div className="w-[min(300px,82vw)] sm:w-[260px] rounded-[30px] bg-[#0b2540] p-2 shadow-xl">
-                <div className="relative aspect-[382/828] rounded-[24px] overflow-hidden bg-white">
+                <div className="relative aspect-[540/1082] rounded-[24px] overflow-hidden bg-white">
                   <Image key={useCases[open].screen} src={useCases[open].screen} alt={useCases[open].alt} fill sizes="(max-width: 640px) 290px, 244px" className="object-cover object-top animate-[fadeIn_0.4s_ease-out]" />
                 </div>
               </div>
