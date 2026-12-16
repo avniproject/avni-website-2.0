@@ -1,8 +1,8 @@
 /**
  * Contact Form
  * Sent through Netlify Forms, like the old site's contact form, so messages keep reaching
- * the same inbox, and to the inbound-requests flow (lib/inbound.ts) for the bizdev Notion
- * database. Netlify finds the form from public/__forms.html when the site deploys;
+ * the same inbox, and to the leads inbox (lib/inbound.ts) for the "Avni website leads"
+ * Google Sheet. Netlify finds the form from public/__forms.html when the site deploys;
  * keep the field names there in step with this form. Netlify Forms only work on Netlify.
  */
 

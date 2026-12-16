@@ -1,7 +1,7 @@
 /**
  * Newsletter
- * Sends the email to the inbound-requests flow (lib/inbound.ts), which adds it to the
- * Mailchimp audience and the bizdev Notion database.
+ * Sends the email to the leads inbox (lib/inbound.ts), which saves it to the
+ * "Avni website leads" Google Sheet with newsletter consent.
  */
 
 'use client';

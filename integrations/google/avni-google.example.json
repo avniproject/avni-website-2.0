@@ -1,0 +1,57 @@
+{
+  "_readme": "Copy to avni-google.json (never committed). Every setting and key for leads, health checks and reports. Change a value, then run: npm run google -- config. Live in seconds, and the change is logged in the Runs tab (secret values hidden). The google section is filled in by the tool.",
+
+  "google": {
+    "scriptId": "",
+    "deploymentId": "",
+    "webAppUrl": "",
+    "sheetUrl": "",
+    "backupFormUrl": "",
+    "backupFormEntry": ""
+  },
+
+  "admin": { "key": "" },
+
+  "site": {
+    "url": "https://avni-website-new.netlify.app",
+    "mustContain": "Avni",
+    "slowMs": 5000,
+    "pages": ["/", "/features/", "/solutions/", "/pricing/", "/blog/", "/resources/case-studies/", "/resources/faq/",
+      "/contact/", "/signup/", "/getting-started/", "/about/", "/sitemap.xml", "/robots.txt"],
+    "redirects": [],
+    "contentIndex": "/content-index.json",
+    "bookingUrl": "https://calendly.com/avnisupport-samanvayfoundation/product-demo-and-discussion"
+  },
+
+  "schedule": {
+    "healthEveryMinutes": 30,
+    "failuresBeforeAlert": 2,
+    "remindEveryHours": 6,
+    "e2eHour": 6,
+    "digestHour": 9,
+    "reportHour": 9,
+    "reportMondays": [2, 4],
+    "reportDays": 14,
+    "staleLeadDays": 2,
+    "nightlyHour": 2,
+    "healthKeepDays": 30
+  },
+
+  "ga4": { "propertyId": "", "refreshDays": 7, "backfillDays": 365 },
+
+  "drive": { "folderId": "" },
+
+  "links": { "lookerStudio": "" },
+
+  "people": {
+    "leadAlerts": [],
+    "healthAlerts": [],
+    "reports": []
+  },
+
+  "discord": {
+    "leads": "",
+    "health": "",
+    "reports": ""
+  }
+}

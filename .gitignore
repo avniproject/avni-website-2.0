@@ -82,6 +82,7 @@ lerna-debug.log*
 !README.md
 !PROGRESS.md
 !SEO-SEARCHES.md
+!integrations/google/*.md
 !content/**/*.md
 !content/**/*.mdx
 
@@ -153,3 +154,9 @@ circle.yml
 
 # Sitemaps are generated into out/ on every build (next-sitemap.config.js)
 public/sitemap*.xml
+
+# Google leads system: settings and keys stay on the maintainer's machine (integrations/google/README.md)
+integrations/google/avni-google.json
+integrations/google/.clasp.json
+integrations/google/apps-script/.clasp.json
+integrations/google/apps-script/zz_build.js

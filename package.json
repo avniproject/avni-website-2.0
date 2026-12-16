@@ -29,7 +29,8 @@
     "seo:test": "npm run seo:audit && npm run build",
     "list:titles": "node scripts/list-content-titles.js",
     "featured:help": "cat FEATURED_CONTENT_GUIDE.md",
-    "validate:featured": "node scripts/validate-featured-content.js"
+    "validate:featured": "node scripts/validate-featured-content.js",
+    "google": "node integrations/google/tools/gas.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

@@ -180,6 +180,20 @@ export default function SignupForm() {
       source: 'trial'
     };
 
+    // A copy for the leads Google Sheet (lib/inbound.ts), sent whether or not the trial sign-up
+    // worked, so people whose sign-up failed are not lost
+    const copyToLeads = (outcome: string) => void sendInbound({
+      type: 'signup',
+      name: webhookData.name,
+      email: formData.email,
+      phone: webhookData.phone,
+      organisation: formData.organisationName,
+      sector: formData.sector === 'Other' && formData.otherSector ? formData.otherSector : formData.sector,
+      country,
+      message: [`Trial sign-up: ${outcome}`, formData.sourceOfSignup && `Heard about Avni from: ${formData.sourceOfSignup}`].filter(Boolean).join('\n'),
+      newsletter: marketingConsent,
+    });
+
     try {
       const response = await fetch('https://avniproject.app.n8n.cloud/webhook/avni-signup', {
         method: 'POST',
@@ -192,25 +206,16 @@ export default function SignupForm() {
       if (response.ok) {
         setStatus('success');
         track('sign_up', { method: 'website' });
-        // A copy for the bizdev Notion database (and Mailchimp, if they agreed); doesn't block sign-up
-        void sendInbound({
-          type: 'signup',
-          name: webhookData.name,
-          email: formData.email,
-          phone: webhookData.phone,
-          organisation: formData.organisationName,
-          sector: formData.sector === 'Other' && formData.otherSector ? formData.otherSector : formData.sector,
-          country,
-          message: formData.sourceOfSignup ? `Heard about Avni from: ${formData.sourceOfSignup}` : '',
-          newsletter: marketingConsent,
-        });
+        copyToLeads('done');
         // Set cookie to prevent duplicate submissions
         document.cookie = `avni_signup_${formData.email}=true; max-age=86400; path=/`;
       } else {
+        copyToLeads(`failed (HTTP ${response.status})`);
         throw new Error('Network response was not ok');
       }
     } catch (error) {
       console.error('Error:', error);
+      if (!(error instanceof Error && error.message === 'Network response was not ok')) copyToLeads('failed (could not reach the sign-up service)');
       setStatus('error');
     } finally {
       setIsSubmitting(false);
