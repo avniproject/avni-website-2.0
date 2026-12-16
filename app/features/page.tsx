@@ -65,6 +65,9 @@ export default function FeaturesPage() {
           <Container>
             <div className="max-w-6xl mx-auto">
               <FeatureExplorer groups={featureGroups} />
+              <p className="font-noto text-sm text-[#667085] text-center mt-6">
+                Recorded on Avni 18.3 (December 2026). All names and records shown are made-up demo data.
+              </p>
             </div>
           </Container>
         </Section>

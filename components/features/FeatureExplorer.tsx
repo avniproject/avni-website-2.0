@@ -7,15 +7,63 @@
 'use client';
 
 import Image from 'next/image';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ArrowUpRight, ChevronDown, Smartphone } from 'lucide-react';
-import { Feature, FeatureGroup } from '@/data/feature-groups';
+import { Feature, FeatureGroup, FeatureMedia as MediaItem } from '@/data/feature-groups';
+import { BrowserFrame, PhoneFrame } from '@/components/sections/ProductShowcase';
 
-function Media({ src, alt }: { src: string; alt: string }) {
-  if (src.endsWith('.mp4')) {
-    return <video key={src} src={src} aria-label={alt} autoPlay loop muted playsInline className="w-full h-full object-contain" />;
+function useMediaQuery(query: string) {
+  const [matches, setMatches] = useState<boolean | null>(null);
+  useEffect(() => {
+    const mq = window.matchMedia(query);
+    setMatches(mq.matches);
+    const onChange = () => setMatches(mq.matches);
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, [query]);
+  return matches;
+}
+
+function Clip({ src, alt, reduced }: { src: string; alt: string; reduced: boolean }) {
+  return (
+    <video
+      key={src}
+      src={src}
+      poster={src.replace(/\.mp4$/, '.webp')}
+      aria-label={alt}
+      autoPlay={!reduced}
+      controls={reduced}
+      loop
+      muted
+      playsInline
+      preload="metadata"
+      className="absolute inset-0 w-full h-full object-contain bg-white"
+    />
+  );
+}
+
+function Media({ item }: { item: MediaItem }) {
+  const reduced = useMediaQuery('(prefers-reduced-motion: reduce)') === true; // less motion: paused, with controls
+  if (item.frame === 'phone') {
+    return (
+      <PhoneFrame screen="aspect-[540/1082]" width="w-[210px] sm:w-[240px] lg:w-[260px]">
+        <Clip src={item.src} alt={item.alt} reduced={reduced} />
+      </PhoneFrame>
+    );
   }
-  return <Image key={src} src={src} alt={alt} fill sizes="(max-width: 1024px) 100vw, 640px" className="object-contain" />;
+  if (item.frame === 'browser') {
+    return (
+      <BrowserFrame inner="">
+        <div className="relative aspect-[8/5]"><Clip src={item.src} alt={item.alt} reduced={reduced} /></div>
+      </BrowserFrame>
+    );
+  }
+  // Older still screenshots, shown as they are
+  return (
+    <div className="relative w-full aspect-[4/3] rounded-xl bg-white border border-[#EAECF0] overflow-hidden">
+      <Image key={item.src} src={item.src} alt={item.alt} fill sizes="(max-width: 1024px) 100vw, 640px" className="object-contain p-3" />
+    </div>
+  );
 }
 
 function FeatureMedia({ feature }: { feature: Feature }) {
@@ -33,31 +81,37 @@ function FeatureMedia({ feature }: { feature: Feature }) {
   }
 
   return (
-    <div>
-      <div className="relative w-full aspect-[4/3] rounded-2xl bg-[#F9FAFB] border border-[#EAECF0] overflow-hidden p-3">
-        <div className="relative w-full h-full">
-          <Media src={current.src} alt={current.alt} />
-        </div>
+    <figure>
+      <div className="rounded-3xl bg-gradient-to-br from-[#E8F3EE] to-[#F6FBF8] px-4 py-6 sm:px-8 sm:py-8 lg:px-5">
+        <Media item={current} />
       </div>
-      <p className="font-noto text-sm text-[#667085] mt-3">{current.alt}</p>
+      <figcaption className="font-noto text-sm text-[#667085] mt-3 text-center">
+        {current.alt}
+        {current.frame === 'browser' && (
+          <a href={current.src} target="_blank" rel="noopener" className="ml-2 inline-flex items-center gap-0.5 font-medium text-[#2a7559] hover:text-[#1f5a43] whitespace-nowrap">
+            Full size <ArrowUpRight size={14} />
+          </a>
+        )}
+      </figcaption>
       {feature.media.length > 1 && (
-        <div className="flex gap-2 mt-3">
+        <div className="flex justify-center mt-1">
           {feature.media.map((item, i) => (
-            <button
-              key={item.src}
-              onClick={() => setIndex(i)}
-              aria-label={`Show: ${item.alt}`}
-              className={`h-2.5 rounded-full transition-all ${i === index ? 'w-8 bg-[#419372]' : 'w-2.5 bg-[#D0D5DD] hover:bg-[#98A2B3]'}`}
-            />
+            // 44px tall tap target around a small dot
+            <button key={item.src} onClick={() => setIndex(i)} aria-label={`Show: ${item.alt}`} aria-current={i === index} className="group h-11 px-1.5 flex items-center">
+              <span className={`block h-2.5 rounded-full transition-all ${i === index ? 'w-8 bg-[#419372]' : 'w-2.5 bg-[#D0D5DD] group-hover:bg-[#98A2B3]'}`} />
+            </button>
           ))}
         </div>
       )}
-    </div>
+    </figure>
   );
 }
 
 export default function FeatureExplorer({ groups }: { groups: FeatureGroup[] }) {
   const [groupId, setGroupId] = useState(groups[0].id);
+  // Render the media once, under the feature on phones or beside the list on wide screens, so a
+  // hidden copy never downloads a clip. null until mounted: the media are below the fold anyway.
+  const isWide = useMediaQuery('(min-width: 1024px)');
   const group = groups.find(g => g.id === groupId) ?? groups[0];
   const [featureId, setFeatureId] = useState(group.features[0].id);
   const feature = group.features.find(f => f.id === featureId) ?? group.features[0];
@@ -89,7 +143,7 @@ export default function FeatureExplorer({ groups }: { groups: FeatureGroup[] }) 
       <div className="bg-white rounded-3xl shadow-sm p-5 md:p-8 lg:p-10">
         <p className="font-noto text-base text-[#475467] mb-6 md:mb-8">{group.summary}</p>
 
-        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-8 lg:gap-12">
+        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] gap-8 lg:gap-10">
           {/* Feature list */}
           <ul className="space-y-2">
             {group.features.map(f => {
@@ -115,8 +169,8 @@ export default function FeatureExplorer({ groups }: { groups: FeatureGroup[] }) 
                     </a>
                   )}
                   {/* Phones: media opens under the feature */}
-                  {isOpen && (
-                    <div className="lg:hidden mt-4">
+                  {isOpen && isWide === false && (
+                    <div className="mt-4">
                       <FeatureMedia key={f.id} feature={f} />
                     </div>
                   )}
@@ -127,7 +181,7 @@ export default function FeatureExplorer({ groups }: { groups: FeatureGroup[] }) 
 
           {/* Larger screens: media beside the list */}
           <div className="hidden lg:block">
-            <FeatureMedia key={feature.id} feature={feature} />
+            {isWide && <FeatureMedia key={feature.id} feature={feature} />}
           </div>
         </div>
       </div>

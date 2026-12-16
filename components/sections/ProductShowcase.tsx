@@ -27,15 +27,16 @@ export interface ShowcaseItem {
 
 const ADVANCE_MS = 8000;
 
-function PhoneFrame({ children }: { children: React.ReactNode }) {
+// Also used by the Features page, which passes its own screen shape and width
+export function PhoneFrame({ children, screen = 'aspect-[400/638]', width = 'w-[250px] md:w-[270px]' }: { children: React.ReactNode; screen?: string; width?: string }) {
   return (
-    <div className="mx-auto w-[250px] md:w-[270px] rounded-[38px] bg-[#0b2540] p-2.5 shadow-2xl">
-      <div className="relative aspect-[400/638] rounded-[30px] overflow-hidden bg-white">{children}</div>
+    <div className={`mx-auto ${width} rounded-[38px] bg-[#0b2540] p-2.5 shadow-2xl`}>
+      <div className={`relative ${screen} rounded-[30px] overflow-hidden bg-white`}>{children}</div>
     </div>
   );
 }
 
-function BrowserFrame({ children }: { children: React.ReactNode }) {
+export function BrowserFrame({ children, inner = 'p-4' }: { children: React.ReactNode; inner?: string }) {
   return (
     <div className="w-full rounded-xl bg-white shadow-2xl overflow-hidden border border-[#EAECF0]">
       <div className="flex items-center gap-1.5 px-4 py-2.5 bg-[#F2F4F7] border-b border-[#EAECF0]">
@@ -44,7 +45,7 @@ function BrowserFrame({ children }: { children: React.ReactNode }) {
         <span className="w-2.5 h-2.5 rounded-full bg-[#32D583]" />
         <span className="ml-3 flex-1 rounded-md bg-white px-3 py-1 font-noto text-[11px] text-[#98A2B3]">app.avniproject.org</span>
       </div>
-      <div className="relative bg-white p-4">{children}</div>
+      <div className={`relative bg-white ${inner}`}>{children}</div>
     </div>
   );
 }

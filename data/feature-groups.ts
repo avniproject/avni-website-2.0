@@ -1,13 +1,14 @@
 /**
  * Feature Groups
  * Avni's features for the Features page, grouped by what an organisation wants to do.
- * Text and screenshots come from the old site's features page. Media are files in
- * public/img/features (.webp images, .mp4 screen recordings).
+ * Recordings in public/img/features/app-2026 are from Avni 18.3 (Dec 2026) with made-up demo
+ * data; each .mp4 has a .webp poster of the same name. Older stills are in public/img/features.
  */
 
 export interface FeatureMedia {
   src: string;
   alt: string;
+  frame?: 'phone' | 'browser'; // recordings: shown inside a phone or browser frame
 }
 
 export interface Feature {
@@ -36,10 +37,9 @@ export const featureGroups: FeatureGroup[] = [
         title: 'Model your programme',
         description: 'Define the people, households, groups and places you work with, the programmes they enrol in and the visits they get. Much more than forms and case management.',
         media: [
+          { src: '/img/features/app-2026/12-web-model-programme.mp4', alt: 'Setting up subject types, programmes and visit types in App Designer', frame: 'browser' },
           { src: '/img/features/data-model-1.webp', alt: 'Programme model: a beneficiary enrolled in pregnancy and child programmes' },
           { src: '/img/features/data-model-3.webp', alt: 'Household model with members and their relationships' },
-          { src: '/img/features/data-model-2.webp', alt: 'Programme model for a water body desilting project' },
-          { src: '/img/features/household.webp', alt: 'Household registration with members in the field app' },
         ],
       },
       {
@@ -47,24 +47,26 @@ export const featureGroups: FeatureGroup[] = [
         title: 'Design forms in your browser',
         description: 'Create and change forms, questions and your data model from the web app. Your field workers get the changes on their next sync.',
         media: [
-          { src: '/img/features/self-design-1.webp', alt: 'Form designer in the web app' },
-          { src: '/img/features/self-design-2.webp', alt: 'List of forms in the web app' },
+          { src: '/img/features/app-2026/13-web-form-designer.mp4', alt: 'A form in App Designer: pages, questions, and a show-or-hide rule built without code', frame: 'browser' },
         ],
       },
       {
         id: 'powerful-forms',
         title: 'Powerful forms',
-        description: 'Skip logic shows only the questions that apply, calculated fields fill in values like age or BMI, and validations catch mistakes before they are saved.',
+        description: 'Questions appear only when they apply, values like BMI or date of birth fill in by themselves, and checks catch mistakes before the form is saved.',
         media: [
-          { src: '/img/features/skip-logic.mp4', alt: 'Skip logic hiding questions that do not apply' },
-          { src: '/img/features/calculated-field.mp4', alt: 'A calculated field filling in automatically' },
+          { src: '/img/features/app-2026/04-bmi-calculated.mp4', alt: 'BMI and nutrition status worked out as height and weight are entered', frame: 'phone' },
+          { src: '/img/features/app-2026/01-registration-form.mp4', alt: 'Date of birth filled in from age, and a question that appears only for the chosen village', frame: 'phone' },
+          { src: '/img/features/app-2026/02-validation.mp4', alt: 'Required questions flagged before the form can move on', frame: 'phone' },
         ],
       },
       {
         id: 'reuse-programmes',
         title: 'Start from an existing programme',
         description: 'Copy another organisation’s Avni setup, such as a maternal and child health programme, and adapt it instead of starting from scratch.',
-        media: [],
+        media: [
+          { src: '/img/features/app-2026/11-web-templates.mp4', alt: 'Ready-made templates in App Designer, such as Maternal and Child Health', frame: 'browser' },
+        ],
       },
     ],
   },
@@ -77,22 +79,25 @@ export const featureGroups: FeatureGroup[] = [
         id: 'offline',
         title: 'Works fully offline',
         description: 'Every feature works without the internet. Field workers collect data all day and sync when they find a signal.',
-        media: [],
+        media: [
+          { src: '/img/features/app-2026/07-sync.mp4', alt: 'Syncing when the phone is back online, and the sync status of each kind of record', frame: 'phone' },
+        ],
       },
       {
         id: 'languages',
         title: 'In your field workers’ languages',
         description: 'Run one programme in several languages, with a translation manager to keep them up to date.',
-        media: [],
+        media: [
+          { src: '/img/features/app-2026/06-language-gujarati.mp4', alt: 'Switching the field app to Gujarati', frame: 'phone' },
+        ],
       },
       {
         id: 'search-dashboard',
         title: 'Find people and plan the day',
-        description: 'Search beneficiaries by what matters to you, like phone number, ID, class or health status, and see the day’s work on the field worker dashboard.',
+        description: 'Search people by name, phone number, ID or anything you choose, and see the day’s work, like overdue visits, on the field worker dashboard.',
         media: [
-          { src: '/img/features/my-dashboard.webp', alt: 'Field worker dashboard in the mobile app' },
-          { src: '/img/features/customisable-search.webp', alt: 'Setting up search filters' },
-          { src: '/img/features/my-dashboard-filters.webp', alt: 'Setting up dashboard filters' },
+          { src: '/img/features/app-2026/05-search.mp4', alt: 'Searching by name and opening a person’s profile', frame: 'phone' },
+          { src: '/img/features/app-2026/03-dashboard-profile-visit.mp4', alt: 'From the day’s dashboard to an overdue visit', frame: 'phone' },
         ],
       },
       {
@@ -105,7 +110,9 @@ export const featureGroups: FeatureGroup[] = [
         id: 'attendance',
         title: 'Take attendance',
         description: 'Record attendance for any group, such as a class, a self-help group or a training batch.',
-        media: [],
+        media: [
+          { src: '/img/features/app-2026/10-attendance.mp4', alt: 'Marking a student absent and recording the reason', frame: 'phone' },
+        ],
       },
     ],
   },
@@ -118,7 +125,10 @@ export const featureGroups: FeatureGroup[] = [
         id: 'decision-support',
         title: 'Decision support',
         description: 'Add your own rules to flag high-risk cases and recommend actions, so every field worker follows the same protocol.',
-        media: [{ src: '/img/features/encounter-scheduling-1.webp', alt: 'System recommendations flagging a high-risk pregnancy' }],
+        media: [
+          { src: '/img/features/app-2026/09-growth-chart.mp4', alt: 'A child flagged as severely underweight with danger signs, then the growth chart', frame: 'phone' },
+          { src: '/img/features/app-2026/08-summary-decision-support.mp4', alt: 'Anaemia and nutrition status worked out from the last visit', frame: 'phone' },
+        ],
       },
       {
         id: 'counselling',
@@ -133,7 +143,9 @@ export const featureGroups: FeatureGroup[] = [
         id: 'scheduling',
         title: 'Visit scheduling',
         description: 'Follow-up visits are scheduled automatically from your rules, and field workers can adjust them. Overdue visits stand out.',
-        media: [{ src: '/img/features/encounter-scheduling-2.webp', alt: 'Planned visits for a beneficiary' }],
+        media: [
+          { src: '/img/features/app-2026/03-dashboard-profile-visit.mp4', alt: 'Overdue visits on the dashboard, then starting one from the person’s profile', frame: 'phone' },
+        ],
       },
     ],
   },
@@ -146,13 +158,17 @@ export const featureGroups: FeatureGroup[] = [
         id: 'central-database',
         title: 'One central database',
         description: 'Data from every field worker comes together in one place. Download exports, including the full history of each person or case.',
-        media: [{ src: '/img/features/longitudinal-export.webp', alt: 'Setting up a data export' }],
+        media: [
+          { src: '/img/features/app-2026/14-web-data-export.mp4', alt: 'Choosing a programme and visit type for a data export', frame: 'browser' },
+        ],
       },
       {
         id: 'reports',
         title: 'Reports and dashboards',
         description: 'Build reports and dashboards on your programme data with Metabase or Superset, set up for you on the Avni cloud.',
-        media: [],
+        media: [
+          { src: '/img/2026-05-05-purna-clinic-tide-trust-dangs/encounters-growth-graph.webp', alt: 'Monthly visits recorded at Purna Clinic, from an Avni report' },
+        ],
       },
       {
         id: 'api',
@@ -172,7 +188,9 @@ export const featureGroups: FeatureGroup[] = [
         id: 'access-control',
         title: 'Access control',
         description: 'Decide which user groups can view, register, edit or delete each kind of record. Log in with OTP.',
-        media: [{ src: '/img/features/access-control.webp', alt: 'Access control settings for a user group' }],
+        media: [
+          { src: '/img/features/app-2026/15-web-access-control.mp4', alt: 'A user group’s permissions for each kind of record, programme and visit', frame: 'browser' },
+        ],
       },
       {
         id: 'data-in-india',
@@ -198,13 +216,17 @@ export const featureGroups: FeatureGroup[] = [
         id: 'growth-charts',
         title: 'WHO growth charts',
         description: 'Plot each child’s weight and height on WHO standard growth charts to spot malnutrition early.',
-        media: [{ src: '/img/features/child-growth-chart.webp', alt: 'Weight-for-age chart for a child' }],
+        media: [
+          { src: '/img/features/app-2026/09-growth-chart.mp4', alt: 'Weight for age, height for age and weight for height on WHO charts', frame: 'phone' },
+        ],
       },
       {
         id: 'immunisation',
         title: 'Immunisation schedules',
         description: 'Track standard vaccinations, see what is due or overdue, and add your own vaccines.',
-        media: [{ src: '/img/features/child-immunisation.webp', alt: 'Immunisation checklist showing overdue and due vaccines' }],
+        media: [
+          { src: '/img/features/app-2026/17-immunisation.mp4', alt: 'A child’s vaccinations: overdue, missed and due, with dates', frame: 'phone' },
+        ],
       },
     ],
   },
