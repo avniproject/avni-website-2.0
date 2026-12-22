@@ -144,15 +144,15 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
                 </nav>
               </aside>
 
-              {/* Right side: headline, the first paragraph, the organisations running programmes on
-                  Avni (one card each, then the demo card), then the rest of the text */}
+              {/* Right side: headline, the text, then the organisations running programmes on Avni
+                  (one card each, then the demo card), so the cards start right after the text */}
               <div className="space-y-6">
                 {currentContent.headline && (
                   <h2 className="font-anek font-bold text-[24px] lg:text-[30px] leading-[1.25] text-[#0a1f3d]">
                     {currentContent.headline}
                   </h2>
                 )}
-                {currentContent.description.slice(0, 1).map((paragraph, index) => (
+                {currentContent.description.map((paragraph, index) => (
                   <p
                     key={index}
                     className="font-noto text-[16px] lg:text-[17px] leading-[1.75] text-[#4a5568]"
@@ -213,15 +213,6 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
                     </p>
                   )}
                 </div>
-
-                {currentContent.description.slice(1).map((paragraph, index) => (
-                  <p
-                    key={index}
-                    className="font-noto text-[16px] lg:text-[17px] leading-[1.75] text-[#4a5568]"
-                  >
-                    {paragraph}
-                  </p>
-                ))}
               </div>
             </div>
           </div>
