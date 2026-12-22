@@ -37,7 +37,7 @@ interface Organisation {
 }
 
 // One card per organisation: the sector's programmes regrouped by who runs them. The logo comes
-// from the organisation's case study, or else from the partner list. Order: featured, then
+// from the partner list (data/partners.ts), or else from the organisation's case study. Order: featured, then
 // organisations with a case study, then the rest, each in the order the owner listed them.
 function organisations(sector: Sector, caseStudies: Record<string, SectorCaseStudy[]>) {
   const logoByHref = new Map(Object.values(caseStudies).flat().map(c => [c.href, c.logo]));
@@ -52,7 +52,7 @@ function organisations(sector: Sector, caseStudies: Record<string, SectorCaseStu
       if (!org.links.some(l => l.href === href)) {
         org.links.push({ href, label: href.startsWith('/resources/case-studies/') ? 'Read the case study' : 'Read the blog post' });
       }
-      org.logo ??= logoByHref.get(href) ?? partners.find(p => p.name === name)?.logo;
+      org.logo ??= partners.find(p => p.name === name)?.logo ?? logoByHref.get(href);
     }
   }
   const featured = sector.featured ?? [];
@@ -144,14 +144,15 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
                 </nav>
               </aside>
 
-              {/* Description Paragraphs - Right Side */}
+              {/* Right side: headline, the first paragraph, the organisations running programmes on
+                  Avni (one card each, then the demo card), then the rest of the text */}
               <div className="space-y-6">
                 {currentContent.headline && (
                   <h2 className="font-anek font-bold text-[24px] lg:text-[30px] leading-[1.25] text-[#0a1f3d]">
                     {currentContent.headline}
                   </h2>
                 )}
-                {currentContent.description.map((paragraph, index) => (
+                {currentContent.description.slice(0, 1).map((paragraph, index) => (
                   <p
                     key={index}
                     className="font-noto text-[16px] lg:text-[17px] leading-[1.75] text-[#4a5568]"
@@ -160,61 +161,68 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
                   </p>
                 ))}
 
-              </div>
-            </div>
-
-            {/* Programmes running on Avni: one card per organisation, then the demo card */}
-            <div className="mt-12 lg:mt-16">
-              {orgs.length > 0 && (
-                <h2 className="font-anek font-bold text-[22px] lg:text-[26px] text-[#0a1f3d] mb-6">
-                  Programmes running on Avni
-                </h2>
-              )}
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {orgs.map(org => (
-                  <div key={org.name} className="bg-white rounded-[16px] p-6 shadow-[0_2px_8px_rgba(0,0,0,0.08)] flex flex-col">
-                    {org.logo && (
-                      <div className="relative h-14 w-36 mb-4">
-                        <Image src={org.logo} alt="" fill className="object-contain object-left" sizes="144px" loading="lazy" />
+                <div className="pt-2">
+                  {orgs.length > 0 && (
+                    <h2 className="font-anek font-bold text-[20px] lg:text-[22px] text-[#0a1f3d] mb-4">
+                      Programmes running on Avni
+                    </h2>
+                  )}
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    {orgs.map(org => (
+                      <div key={org.name} className="bg-white rounded-[16px] p-6 shadow-[0_2px_8px_rgba(0,0,0,0.08)] flex flex-col">
+                        {org.logo && (
+                          <div className="relative h-14 w-36 mb-4">
+                            <Image src={org.logo} alt="" fill className="object-contain object-left" sizes="144px" loading="lazy" />
+                          </div>
+                        )}
+                        <h3 className="font-anek font-bold text-[18px] lg:text-[19px] leading-[1.3] text-[#0a1f3d] mb-3">{org.name}</h3>
+                        <ul className="flex flex-wrap gap-2 mb-4">
+                          {org.programmes.map(name => (
+                            <li key={name} className="rounded-full bg-[#E8F3EE] px-3 py-1 font-noto text-[13px] leading-[1.4] text-[#1f5a43]">{name}</li>
+                          ))}
+                        </ul>
+                        <div className="mt-auto space-y-1">
+                          {org.links.map(link => (
+                            <Link key={link.href} href={link.href} className="block font-anek font-semibold text-[15px] text-[#419372] hover:text-[#1f5a43]">
+                              {link.label} &gt;
+                            </Link>
+                          ))}
+                        </div>
                       </div>
-                    )}
-                    <h3 className="font-anek font-bold text-[18px] lg:text-[19px] leading-[1.3] text-[#0a1f3d] mb-3">{org.name}</h3>
-                    <ul className="flex flex-wrap gap-2 mb-4">
-                      {org.programmes.map(name => (
-                        <li key={name} className="rounded-full bg-[#E8F3EE] px-3 py-1 font-noto text-[13px] leading-[1.4] text-[#1f5a43]">{name}</li>
-                      ))}
-                    </ul>
-                    <div className="mt-auto space-y-1">
-                      {org.links.map(link => (
-                        <Link key={link.href} href={link.href} className="block font-anek font-semibold text-[15px] text-[#419372] hover:text-[#1f5a43]">
-                          {link.label} &gt;
-                        </Link>
-                      ))}
-                    </div>
-                  </div>
-                ))}
+                    ))}
 
-                {/* Demo card */}
-                <BookDemoLink className="group bg-[#f7f9fc] rounded-[16px] p-6 flex flex-col items-center justify-center text-center space-y-4 shadow-[0_2px_8px_rgba(0,0,0,0.06)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.1)] transition-all min-h-[220px]">
-                  <div className="space-y-2">
-                    <h3 className="font-anek font-bold text-[18px] lg:text-[19px] leading-[1.3] text-[#0a1f3d]">
-                      Want To Know If Avni Fits Your {activeTab} Programme?
-                    </h3>
-                    <p className="font-noto text-[15px] leading-[1.5] text-[#5a6c7d]">
-                      See it with a programme like yours in a one-hour demo
+                    {/* Demo card */}
+                    <BookDemoLink className="group bg-[#f7f9fc] rounded-[16px] p-6 flex flex-col items-center justify-center text-center space-y-4 shadow-[0_2px_8px_rgba(0,0,0,0.06)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.1)] transition-all min-h-[220px]">
+                      <div className="space-y-2">
+                        <h3 className="font-anek font-bold text-[18px] lg:text-[19px] leading-[1.3] text-[#0a1f3d]">
+                          Want To Know If Avni Fits Your {activeTab} Programme?
+                        </h3>
+                        <p className="font-noto text-[15px] leading-[1.5] text-[#5a6c7d]">
+                          See it with a programme like yours in a one-hour demo
+                        </p>
+                      </div>
+                      <span className="inline-flex items-center px-6 py-2.5 bg-[#419372] text-white rounded-full font-anek font-semibold text-[15px] group-hover:bg-[#357a5e] transition-colors">
+                        Book a demo
+                      </span>
+                    </BookDemoLink>
+                  </div>
+
+                  {orphanProgrammes.length > 0 && (
+                    <p className="mt-6 font-noto text-[15px] leading-[1.6] text-[#4a5568]">
+                      <span className="font-semibold text-[#0a1f3d]">Also run on Avni:</span> {orphanProgrammes.join(' · ')}
                     </p>
-                  </div>
-                  <span className="inline-flex items-center px-6 py-2.5 bg-[#419372] text-white rounded-full font-anek font-semibold text-[15px] group-hover:bg-[#357a5e] transition-colors">
-                    Book a demo
-                  </span>
-                </BookDemoLink>
-              </div>
+                  )}
+                </div>
 
-              {orphanProgrammes.length > 0 && (
-                <p className="mt-6 font-noto text-[15px] leading-[1.6] text-[#4a5568]">
-                  <span className="font-semibold text-[#0a1f3d]">Also run on Avni:</span> {orphanProgrammes.join(' · ')}
-                </p>
-              )}
+                {currentContent.description.slice(1).map((paragraph, index) => (
+                  <p
+                    key={index}
+                    className="font-noto text-[16px] lg:text-[17px] leading-[1.75] text-[#4a5568]"
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
             </div>
           </div>
         </section>
