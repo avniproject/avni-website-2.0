@@ -20,8 +20,9 @@ export interface Programme {
   examples: ProgrammeExample[];
 }
 
-// A number shown under "Impact at a glance", with where it comes from. Set `confirmed: false` to
-// keep a number off the page until its owner has checked it.
+// A number shown under "Impact at a glance". `source` and `href` record where it comes from, for
+// the team (not shown on the page). Set `confirmed: false` to keep a number off the page until its
+// owner has checked it.
 export interface Stat {
   value: string;
   label: string;

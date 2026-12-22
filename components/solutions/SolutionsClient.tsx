@@ -172,12 +172,6 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
                         <li key={stat.value + stat.label} className="rounded-[16px] bg-[#E8F3EE] p-5 flex flex-col">
                           <span className="font-anek font-bold text-[32px] lg:text-[36px] leading-none text-[#2a7559]">{stat.value}</span>
                           <span className="mt-2 font-noto text-[15px] leading-[1.5] text-[#0a1f3d]">{stat.label}</span>
-                          <span className="mt-auto pt-3 font-noto text-[13px] text-[#5a6c7d]">
-                            Source:{' '}
-                            {stat.href ? (
-                              <Link href={stat.href} className="underline decoration-[#419372]/40 underline-offset-2 hover:text-[#1f5a43]">{stat.source}</Link>
-                            ) : stat.source}
-                          </span>
                         </li>
                       ))}
                     </ul>
