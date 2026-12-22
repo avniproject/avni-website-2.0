@@ -3,7 +3,9 @@
  * Sectors on the Solutions page. Each sector's case studies are added automatically from
  * content/case-studies (matched on their `sector`). Edit the text here, sector by sector.
  * `programmes` lists the kinds of programmes run on Avni, each linking to the organisations'
- * case studies or blog posts.
+ * case studies or blog posts (a programme with no story yet has no examples).
+ * Optional: `headline` above the text, `featured` case studies shown first (their slugs), and
+ * `seoTitle` / `seoDescription` for search results (the title is used as written, no "| Avni" added).
  */
 
 export interface ProgrammeExample {
@@ -18,8 +20,12 @@ export interface Programme {
 
 export interface Sector {
   name: string;
+  headline?: string;
   description: string[];
   programmes?: Programme[];
+  featured?: string[];
+  seoTitle?: string;
+  seoDescription?: string;
 }
 
 // Each sector's address: 'Water & Sanitation' -> /solutions/water-sanitation/
@@ -63,13 +69,16 @@ export const sectors: Sector[] = [
   },
   {
     name: 'Healthcare',
+    // Text from Anjali's Health sector page draft (Dec 2026)
+    headline: 'Better community healthcare starts with connected data.',
     description: [
-      'Community health programmes depend on frontline workers (ASHAs, ANMs and health volunteers) who visit families in remote villages and urban slums. On paper registers, follow-ups get missed, high-risk pregnancies and malnourished children are spotted too late, and programme managers wait weeks for numbers they need today.',
-      'With Avni, health workers register families, record every visit and are prompted when a pregnancy is high-risk, a child’s growth falters or a follow-up is due, even without internet. WHO growth charts and immunisation schedules are built in, and supervisors see every case in real time so they can act early.',
+      'Avni helps health organisations track individuals, identify high-risk cases, manage referrals and follow-ups, and monitor programme outcomes, even offline. Born out of community healthcare in India, it helps organisations such as ASHWINI, SEWA Rural, IHMP and JSS digitise their field operations and deliver more coordinated care.',
+      'Without it, patient information is scattered across paper registers, spreadsheets and separate systems. High-risk individuals are hard to identify, referrals and follow-ups get missed, and manual reporting makes it difficult to see service coverage, find gaps and track programme outcomes.',
+      'With Avni, frontline workers record home visits, screenings and camps without internet, and each person keeps one connected health history across visits and programmes. Programme rules, growth charts and calculated health indicators flag high-risk cases; visits, referrals and follow-ups are scheduled for the worker; and dashboards show key health indicators and service coverage. Forms, health protocols and languages are set up to fit each programme.',
     ],
     programmes: [
       {
-        name: 'Maternal and child health',
+        name: 'Maternal, newborn and child health',
         examples: [
           { name: 'Calcutta Kids', href: '/resources/case-studies/calcutta-kids-avni-implemented-for-maternal-and-child-health-program/' },
           { name: 'APF Odisha', href: '/resources/case-studies/2025-05-28-bridging-the-nutrition-gap-apf-odisha/' },
@@ -77,28 +86,21 @@ export const sectors: Sector[] = [
         ],
       },
       {
-        name: 'Child malnutrition',
+        name: 'Nutrition and growth monitoring',
         examples: [
           { name: 'JNPCT', href: '/resources/case-studies/use-of-avni-in-jnpct-malnutrition-project-case-study/' },
           { name: 'APF Odisha', href: '/resources/case-studies/2025-05-28-bridging-the-nutrition-gap-apf-odisha/' },
         ],
       },
       {
-        name: 'Sickle cell screening and treatment',
-        examples: [
-          { name: 'Jan Swasthya Sahyog', href: '/resources/case-studies/avni-for-sickle-cell-disease-screening-and-treatment/' },
-          { name: 'ASHWINI', href: '/blog/how-avni-has-become-pillar-of-community-MIS-at-ASHWINI/' },
-        ],
-      },
-      {
-        name: 'Adolescent health and menstrual hygiene',
+        name: 'Adolescent health and sexual and reproductive health and rights',
         examples: [
           { name: 'IHMP Pachod', href: '/resources/case-studies/2025-05-02-ihmp-strengthening-adolescent-health/' },
           { name: 'SEWA Rural', href: '/blog/2024-06-25-digitising-adolescent-community-program-using-avni/' },
         ],
       },
       {
-        name: 'NCD and cancer screening',
+        name: 'Non-communicable diseases',
         examples: [
           { name: 'Yenepoya', href: '/blog/2024-06-20-yenepoya-visit/' },
           { name: 'ASHWINI', href: '/blog/2026-06-16-inside-ashwini-community-healthcare-nilgiris/' },
@@ -106,16 +108,47 @@ export const sectors: Sector[] = [
         ],
       },
       {
-        name: 'Tuberculosis',
+        name: 'Cancer screening and referral',
         examples: [
+          { name: 'Yenepoya', href: '/blog/2024-06-20-yenepoya-visit/' },
+        ],
+      },
+      {
+        name: 'Sickle cell disease and tuberculosis',
+        examples: [
+          { name: 'Jan Swasthya Sahyog', href: '/resources/case-studies/avni-for-sickle-cell-disease-screening-and-treatment/' },
           { name: 'ASHWINI', href: '/blog/how-avni-has-become-pillar-of-community-MIS-at-ASHWINI/' },
         ],
       },
       {
-        name: 'Eye care camps',
+        name: 'Mental health, disability and rehabilitation',
+        examples: [
+          { name: 'ASHWINI', href: '/blog/2026-06-16-inside-ashwini-community-healthcare-nilgiris/' },
+          { name: 'Animedh Charitable Trust', href: '/blog/2025-10-31-ACT-Transformation-with-Avni/' },
+        ],
+      },
+      {
+        name: 'Eye care and vision screening',
         examples: [
           { name: 'Project Chashma', href: '/resources/case-studies/2024-05-22-empowering-vision-care-chashma-tech4dev/' },
         ],
+      },
+      {
+        name: 'Mobile medical units and health camps',
+        examples: [
+          { name: 'Camp mode', href: '/blog/2026-10-29-camp-mode/' },
+          { name: 'Institute of Public Health, Kollegal', href: '/blog/2025-06-12-field-visit-to-kollegal-government-hospital/' },
+        ],
+      },
+      {
+        name: 'Public health research and demographic surveillance',
+        examples: [
+          { name: 'Yenepoya', href: '/blog/2024-06-20-yenepoya-visit/' },
+        ],
+      },
+      {
+        name: 'Healthcare access and government health scheme enrolment',
+        examples: [],
       },
       {
         name: 'Primary care in remote villages',
@@ -125,6 +158,9 @@ export const sectors: Sector[] = [
         ],
       },
     ],
+    featured: ['2025-05-28-bridging-the-nutrition-gap-apf-odisha', '2025-05-02-ihmp-strengthening-adolescent-health'],
+    seoTitle: 'Community Health Programme Management Software | Avni',
+    seoDescription: 'Manage health programmes, screenings, referrals and follow-ups with Avni, an open-source, offline-first digital health platform for NGOs.',
   },
   {
     name: 'Water & Sanitation',
@@ -257,23 +293,56 @@ export const sectors: Sector[] = [
   },
   {
     name: 'Sports',
+    // Text from Ashok's Sports section page draft (Dec 2026)
+    headline: 'Know every child who plays. Notice who stops.',
     description: [
-      'Sports-for-development programmes use games like netball and kho-kho to build confidence, life skills and gender equality, often with adolescent girls. Across hundreds of sessions and thousands of children in many places, attendance and progress are hard to track on spreadsheets.',
-      'With Avni, coaches record attendance and sessions, track each participant’s progress over time, and programmes measure their impact across cities. No child gets left behind because their records got lost.',
+      'Avni helps sport-for-development teams track attendance, follow up with families and show donors what changed, even offline. Sport can build confidence, friendships and equality, but a programme’s story gets lost when records sit across paper, spreadsheets and separate tools.',
+      'KhelMel’s coaches recorded a lot, but on paper, in Excel and in KoboToolbox, so one child’s story was split across files. Teams often learn that a child has left only weeks later. Maitrayana runs programmes across Mumbai, Bangalore and Delhi, and spreadsheets were not enough to track participants across many batches, sessions and donor-funded programmes.',
+      'With Avni, coaches fill forms on an Android phone with or without a network, and every session, observation and home visit adds to one record per child, so a coach can see whether a child comes back after a visit. Dashboards flag children whose attendance is irregular, or who are hesitant to play or show signs of bullying, anxiety or anger. Maitrayana’s donor-wise dashboards show how many girls are active in each funded programme.',
     ],
     programmes: [
       {
-        name: 'Sports for gender equality',
+        name: 'Community sport for children, such as kho-kho sessions for ages 8–15',
+        examples: [
+          { name: 'KhelMel', href: '/blog/2026-07-20-visiting-khelmel-raigarh/' },
+        ],
+      },
+      {
+        name: 'Girls’ participation and gender equality through sport',
         examples: [
           { name: 'Maitrayana', href: '/resources/case-studies/2025-07-31-scoring-for-equality/' },
         ],
       },
       {
-        name: 'Kho-kho and play for children',
+        name: 'Life skills, leadership and communication sessions',
+        examples: [
+          { name: 'Maitrayana', href: '/resources/case-studies/2025-07-31-scoring-for-equality/' },
+        ],
+      },
+      {
+        name: 'Health and wellbeing sessions',
+        examples: [
+          { name: 'Maitrayana', href: '/resources/case-studies/2025-07-31-scoring-for-equality/' },
+        ],
+      },
+      {
+        name: 'Gender and social awareness sessions',
+        examples: [
+          { name: 'Maitrayana', href: '/resources/case-studies/2025-07-31-scoring-for-equality/' },
+        ],
+      },
+      {
+        name: 'Coach monitoring and training, with session quality scores',
+        examples: [],
+      },
+      {
+        name: 'Home and community visits for follow-up',
         examples: [
           { name: 'KhelMel', href: '/blog/2026-07-20-visiting-khelmel-raigarh/' },
         ],
       },
     ],
+    seoTitle: 'Avni for Sport-for-Development NGOs',
+    seoDescription: 'Track attendance, follow up with families and report to donors with Avni, an offline, open-source app used by KhelMel and Maitrayana.',
   },
 ];

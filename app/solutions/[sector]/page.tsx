@@ -19,12 +19,13 @@ export async function generateMetadata({ params }: { params: Promise<{ sector: s
   const sector = find((await params).sector);
   if (!sector) return {};
   const first = sector.description[0] ?? '';
-  const description = first.length <= 155 ? first : first.slice(0, 155).replace(/\s\S*$/, '') + '…';
+  const description = sector.seoDescription ?? (first.length <= 155 ? first : first.slice(0, 155).replace(/\s\S*$/, '') + '…');
+  const title = sector.seoTitle ?? `Avni for ${sector.name} Programmes | Avni`;
   return {
-    title: `Avni for ${sector.name} Programmes`,
+    title: { absolute: title },
     description,
     alternates: { canonical: `/solutions/${sectorSlug(sector.name)}/` },
-    openGraph: { title: `Avni for ${sector.name} Programmes`, description },
+    openGraph: { title, description },
   };
 }
 

@@ -1,6 +1,6 @@
 # Avni website: progress 
 
-_Last updated: 15 Dec 2026_
+_Last updated: 22 Dec 2026_
 
 A plain-language view of where the new website stands, what has been done, and what is left. The technical detail lives on the GitHub cards (epic #383 and cards #384–#390 on the Platform Ops Board); this page is for anyone who wants the picture without reading those. The Card column links each item to its card (the cards are in a private repo, so the links open for the Avni team only).
 
@@ -173,6 +173,8 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
+| 22 Dec 2026 | Healthcare and Sports pages now use Anjali's and Ashok's text: a headline, the problem and how Avni helps, their programme lists (each linked to a partner story where we have one) and their search titles and descriptions. Their impact numbers and testimonials are not on the site yet (still to be confirmed) |
+| 16 Dec 2026 | Homepage use cases show screenshots from Siddharth's new Features page recordings |
 | 15 Dec 2026 | Site icon fixed: the browser-tab icon file was empty, now it shows the Avni mark; unused image copies removed |
 | 8 Dec 2026 | The Subscribe box on the Solutions pages now sends the email (it did nothing before; it is now the same newsletter box as on the homepage) |
 | 7 Dec 2026 | SEO: every page now reachable by a link (All posts by year page, Read next on every post, Solutions and Media Gallery in the footer); each sector has its own page; the sitemap reaches the live site (it was always one build behind); 9 image descriptions, one main heading per post; Economic Survey shown as "Featured in" (not "Recognised by") under the partner logos and in the footer, until Arjun confirms |

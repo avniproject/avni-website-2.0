@@ -42,7 +42,10 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
   }, [router]);
 
   const currentContent = sectors.find(sector => sector.name === activeTab) ?? sectors[0];
-  const sectorCaseStudies = (caseStudies[activeTab] ?? []).slice(0, CASE_STUDIES_SHOWN);
+  // The sector's `featured` case studies first, then the newest
+  const featured = currentContent.featured ?? [];
+  const rank = (href: string) => { const i = featured.findIndex(slug => href.endsWith(`/${slug}/`)); return i < 0 ? featured.length : i; };
+  const sectorCaseStudies = [...(caseStudies[activeTab] ?? [])].sort((a, b) => rank(a.href) - rank(b.href)).slice(0, CASE_STUDIES_SHOWN);
 
   return (
     <>
@@ -100,6 +103,11 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
 
               {/* Description Paragraphs - Right Side */}
               <div className="space-y-6">
+                {currentContent.headline && (
+                  <h2 className="font-anek font-bold text-[24px] lg:text-[30px] leading-[1.25] text-[#0a1f3d]">
+                    {currentContent.headline}
+                  </h2>
+                )}
                 {currentContent.description.map((paragraph, index) => (
                   <p
                     key={index}
@@ -118,7 +126,7 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
                       {currentContent.programmes.map(programme => (
                         <li key={programme.name} className="rounded-[12px] bg-[#f7f9fc] px-4 py-3">
                           <p className="font-anek font-semibold text-[16px] text-[#0a1f3d]">{programme.name}</p>
-                          <p className="font-noto text-[14px] leading-[1.6] text-[#5a6c7d]">
+                          {programme.examples.length > 0 && <p className="font-noto text-[14px] leading-[1.6] text-[#5a6c7d]">
                             {programme.examples.map((example, i) => (
                               <span key={example.name + example.href}>
                                 {i > 0 && ' · '}
@@ -127,7 +135,7 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
                                 </Link>
                               </span>
                             ))}
-                          </p>
+                          </p>}
                         </li>
                       ))}
                     </ul>
