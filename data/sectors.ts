@@ -6,7 +6,7 @@
  * case studies or blog posts (a programme with no story yet has no examples).
  * The page groups `programmes` by organisation: one card per organisation, with every programme
  * it runs, so write each organisation's name the same way every time.
- * Optional: `headline` above the text, `featured` organisations shown first (their case study slugs), and
+ * Optional: `headline` above the text, `stats` (impact numbers, with their source), `featured` organisations shown first (their case study slugs), and
  * `seoTitle` / `seoDescription` for search results (the title is used as written, no "| Avni" added).
  */
 
@@ -20,10 +20,21 @@ export interface Programme {
   examples: ProgrammeExample[];
 }
 
+// A number shown under "Impact at a glance", with where it comes from. Set `confirmed: false` to
+// keep a number off the page until its owner has checked it.
+export interface Stat {
+  value: string;
+  label: string;
+  source: string;
+  href?: string;
+  confirmed?: boolean;
+}
+
 export interface Sector {
   name: string;
   headline?: string;
   description: string[];
+  stats?: Stat[];
   programmes?: Programme[];
   featured?: string[];
   seoTitle?: string;
@@ -77,6 +88,13 @@ export const sectors: Sector[] = [
       'Avni helps health organisations track individuals, identify high-risk cases, manage referrals and follow-ups, and monitor programme outcomes, even offline. Born out of community healthcare in India, it helps organisations such as ASHWINI, SEWA Rural, IHMP and JSS digitise their field operations and deliver more coordinated care.',
       'Without it, patient information is scattered across paper registers, spreadsheets and separate systems. High-risk individuals are hard to identify, referrals and follow-ups get missed, and manual reporting makes it difficult to see service coverage, find gaps and track programme outcomes.',
       'With Avni, frontline workers record home visits, screenings and camps without internet, and each person keeps one connected health history across visits and programmes. Programme rules, growth charts and calculated health indicators flag high-risk cases; visits, referrals and follow-ups are scheduled for the worker; and dashboards show key health indicators and service coverage. Forms, health protocols and languages are set up to fit each programme.',
+    ],
+    stats: [
+      // Anjali marked 33+ 'to be validated'; shown for now (22 Dec 2026)
+      { value: '33+', label: 'health projects supported', source: 'Avni team' },
+      { value: '79,000', label: 'children tracked in APF Odisha’s nutrition programme', source: 'APF Odisha case study', href: '/resources/case-studies/2025-05-28-bridging-the-nutrition-gap-apf-odisha/' },
+      { value: '22,000', label: 'pregnant women enrolled through APF Odisha', source: 'APF Odisha case study', href: '/resources/case-studies/2025-05-28-bridging-the-nutrition-gap-apf-odisha/' },
+      { value: '25,000', label: 'people screened for sickle cell disease by Jan Swasthya Sahyog', source: 'JSS case study', href: '/resources/case-studies/avni-for-sickle-cell-disease-screening-and-treatment/' },
     ],
     programmes: [
       {
@@ -300,6 +318,13 @@ export const sectors: Sector[] = [
       'Avni helps sport-for-development teams track attendance, follow up with families and show donors what changed, even offline. Sport can build confidence, friendships and equality, but a programme’s story gets lost when records sit across paper, spreadsheets and separate tools.',
       'KhelMel’s coaches recorded a lot, but on paper, in Excel and in KoboToolbox, so one child’s story was split across files. Teams often learn that a child has left only weeks later. Maitrayana runs programmes across Mumbai, Bangalore and Delhi, and spreadsheets were not enough to track participants across many batches, sessions and donor-funded programmes.',
       'With Avni, coaches fill forms on an Android phone with or without a network, and every session, observation and home visit adds to one record per child, so a coach can see whether a child comes back after a visit. Dashboards flag children whose attendance is irregular, or who are hesitant to play or show signs of bullying, anxiety or anger. Maitrayana’s donor-wise dashboards show how many girls are active in each funded programme.',
+    ],
+    stats: [
+      // From Avni's KhelMel dashboard; Ashok flagged the periods to be checked (end date December
+      // or October 2026; period and denominator of the visits). Shown for now (22 Dec 2026).
+      { value: '86,720', label: 'attendances across 6,925 sessions in KhelMel’s centres and partner villages', source: 'Avni reporting dashboard for KhelMel, March to December 2026' },
+      { value: '12,749', label: 'visits recorded at KhelMel, 22% of them home visits', source: 'Avni records for KhelMel' },
+      { value: '1,600+', label: 'records saved each month by 81–92 KhelMel app users', source: 'Avni records for KhelMel, March to September 2026' },
     ],
     programmes: [
       {

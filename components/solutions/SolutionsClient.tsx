@@ -89,6 +89,7 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
 
   const currentContent = sectors.find(sector => sector.name === activeTab) ?? sectors[0];
   const { orgs, orphanProgrammes } = organisations(currentContent, caseStudies);
+  const stats = (currentContent.stats ?? []).filter(stat => stat.confirmed !== false);
 
   return (
     <>
@@ -144,8 +145,8 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
                 </nav>
               </aside>
 
-              {/* Right side: headline, the text, then the organisations running programmes on Avni
-                  (one card each, then the demo card), so the cards start right after the text */}
+              {/* Right side: headline, the text, impact numbers, then the organisations running
+                  programmes on Avni (one card each, then the demo card) */}
               <div className="space-y-6">
                 {currentContent.headline && (
                   <h2 className="font-anek font-bold text-[24px] lg:text-[30px] leading-[1.25] text-[#0a1f3d]">
@@ -160,6 +161,28 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
                     {paragraph}
                   </p>
                 ))}
+
+                {stats.length > 0 && (
+                  <div className="pt-2">
+                    <h2 className="font-anek font-bold text-[20px] lg:text-[22px] text-[#0a1f3d] mb-4">
+                      Impact at a glance
+                    </h2>
+                    <ul className={`grid grid-cols-1 sm:grid-cols-2 gap-4 ${stats.length === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
+                      {stats.map(stat => (
+                        <li key={stat.value + stat.label} className="rounded-[16px] bg-[#E8F3EE] p-5 flex flex-col">
+                          <span className="font-anek font-bold text-[32px] lg:text-[36px] leading-none text-[#2a7559]">{stat.value}</span>
+                          <span className="mt-2 font-noto text-[15px] leading-[1.5] text-[#0a1f3d]">{stat.label}</span>
+                          <span className="mt-auto pt-3 font-noto text-[13px] text-[#5a6c7d]">
+                            Source:{' '}
+                            {stat.href ? (
+                              <Link href={stat.href} className="underline decoration-[#419372]/40 underline-offset-2 hover:text-[#1f5a43]">{stat.source}</Link>
+                            ) : stat.source}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
 
                 <div className="pt-2">
                   {orgs.length > 0 && (
