@@ -173,7 +173,7 @@ Newest first. One line per working day.
 
 | Date | What changed |
 | --- | --- |
-| 22 Dec 2026 | Healthcare and Sports pages now use Anjali's and Ashok's text: a headline, the problem and how Avni helps, their programme lists (each linked to a partner story where we have one) and their search titles and descriptions. Their impact numbers and testimonials are not on the site yet (still to be confirmed) |
+| 22 Dec 2026 | Healthcare and Sports pages now use Anjali's and Ashok's text: a headline, the problem and how Avni helps, their programme lists (each linked to a partner story where we have one) and their search titles and descriptions. Their impact numbers and testimonials are not on the site yet (still to be confirmed). Every sector page now shows one card per organisation (logo, the programmes it runs, links to its case study or blog posts) in place of the separate programme list and case-study cards |
 | 16 Dec 2026 | Homepage use cases show screenshots from Siddharth's new Features page recordings |
 | 15 Dec 2026 | Site icon fixed: the browser-tab icon file was empty, now it shows the Avni mark; unused image copies removed |
 | 8 Dec 2026 | The Subscribe box on the Solutions pages now sends the email (it did nothing before; it is now the same newsletter box as on the homepage) |

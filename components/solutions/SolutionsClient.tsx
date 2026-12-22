@@ -16,7 +16,8 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import BookDemoLink from '@/components/ui/BookDemoLink';
 import Newsletter from '@/components/sections/Newsletter';
-import { sectors, sectorSlug } from '@/data/sectors';
+import { partners } from '@/data/partners';
+import { sectors, sectorSlug, type Sector } from '@/data/sectors';
 
 export interface SectorCaseStudy {
   title: string;
@@ -28,7 +29,52 @@ export interface SectorCaseStudy {
 const solutions = sectors.map(sector => sector.name);
 
 
-const CASE_STUDIES_SHOWN = 2;
+interface Organisation {
+  name: string;
+  logo?: string;
+  programmes: string[];
+  links: { href: string; label: string }[];
+}
+
+// One card per organisation: the sector's programmes regrouped by who runs them. The logo comes
+// from the organisation's case study, or else from the partner list. Order: featured, then
+// organisations with a case study, then the rest, each in the order the owner listed them.
+function organisations(sector: Sector, caseStudies: Record<string, SectorCaseStudy[]>) {
+  const logoByHref = new Map(Object.values(caseStudies).flat().map(c => [c.href, c.logo]));
+  const byName = new Map<string, Organisation>();
+  const orphanProgrammes: string[] = [];
+  for (const programme of sector.programmes ?? []) {
+    if (programme.examples.length === 0) orphanProgrammes.push(programme.name);
+    for (const { name, href } of programme.examples) {
+      const org = byName.get(name) ?? { name, programmes: [], links: [] };
+      byName.set(name, org);
+      if (!org.programmes.includes(programme.name)) org.programmes.push(programme.name);
+      if (!org.links.some(l => l.href === href)) {
+        org.links.push({ href, label: href.startsWith('/resources/case-studies/') ? 'Read the case study' : 'Read the blog post' });
+      }
+      org.logo ??= logoByHref.get(href) ?? partners.find(p => p.name === name)?.logo;
+    }
+  }
+  const featured = sector.featured ?? [];
+  const rank = (org: Organisation) => {
+    const f = featured.findIndex(slug => org.links.some(l => l.href.endsWith(`/${slug}/`)));
+    if (f >= 0) return f;
+    return featured.length + (org.links.some(l => l.label === 'Read the case study') ? 0 : 1);
+  };
+  const orgs = [...byName.values()];
+  for (const org of orgs) {
+    org.links.sort((a, b) => (a.label === b.label ? 0 : a.label === 'Read the case study' ? -1 : 1));
+    const type = (href: string) => href.split('/')[1];
+    org.links.forEach((link, i) => { if (i > 0 && type(link.href) === type(org.links[i - 1].href)) link.label = link.label.replace('the', 'another'); });
+  }
+  // A case study can carry a supporting partner's logo (JNPCT's carries SEWA Rural's): when two
+  // cards would show the same logo, only the organisation it belongs to keeps it
+  for (const org of orgs) {
+    const owner = partners.find(p => p.logo === org.logo)?.name;
+    if (owner && owner !== org.name && orgs.some(o => o.name === owner)) org.logo = undefined;
+  }
+  return { orgs: orgs.sort((a, b) => rank(a) - rank(b)), orphanProgrammes };
+}
 
 export default function SolutionsClient({ caseStudies, sector }: { caseStudies: Record<string, SectorCaseStudy[]>; sector?: string }) {
   const router = useRouter();
@@ -42,10 +88,7 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
   }, [router]);
 
   const currentContent = sectors.find(sector => sector.name === activeTab) ?? sectors[0];
-  // The sector's `featured` case studies first, then the newest
-  const featured = currentContent.featured ?? [];
-  const rank = (href: string) => { const i = featured.findIndex(slug => href.endsWith(`/${slug}/`)); return i < 0 ? featured.length : i; };
-  const sectorCaseStudies = [...(caseStudies[activeTab] ?? [])].sort((a, b) => rank(a.href) - rank(b.href)).slice(0, CASE_STUDIES_SHOWN);
+  const { orgs, orphanProgrammes } = organisations(currentContent, caseStudies);
 
   return (
     <>
@@ -117,89 +160,62 @@ export default function SolutionsClient({ caseStudies, sector }: { caseStudies: 
                   </p>
                 ))}
 
-                {currentContent.programmes && (
-                  <div className="pt-4">
-                    <h2 className="font-anek font-bold text-[20px] lg:text-[22px] text-[#0a1f3d] mb-4">
-                      Programmes running on Avni
-                    </h2>
-                    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                      {currentContent.programmes.map(programme => (
-                        <li key={programme.name} className="rounded-[12px] bg-[#f7f9fc] px-4 py-3">
-                          <p className="font-anek font-semibold text-[16px] text-[#0a1f3d]">{programme.name}</p>
-                          {programme.examples.length > 0 && <p className="font-noto text-[14px] leading-[1.6] text-[#5a6c7d]">
-                            {programme.examples.map((example, i) => (
-                              <span key={example.name + example.href}>
-                                {i > 0 && ' · '}
-                                <Link href={example.href} className="font-medium text-[#2a7559] underline decoration-[#419372]/40 underline-offset-2 hover:text-[#1f5a43]">
-                                  {example.name}
-                                </Link>
-                              </span>
-                            ))}
-                          </p>}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
               </div>
             </div>
 
-            {/* Cards Grid - Below Everything */}
-            <div className="mt-12">
+            {/* Programmes running on Avni: one card per organisation, then the demo card */}
+            <div className="mt-12 lg:mt-16">
+              {orgs.length > 0 && (
+                <h2 className="font-anek font-bold text-[22px] lg:text-[26px] text-[#0a1f3d] mb-6">
+                  Programmes running on Avni
+                </h2>
+              )}
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                  {/* This sector's case studies */}
-                  {sectorCaseStudies.map(caseStudy => (
-                    <Link
-                      key={caseStudy.href}
-                      href={caseStudy.href}
-                      className="group bg-white rounded-[16px] overflow-hidden shadow-[0_2px_8px_rgba(0,0,0,0.08)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.12)] transition-all"
-                    >
-                      <div className="relative aspect-[4/3] bg-gray-100">
-                        {caseStudy.image ? (
-                          <Image
-                            src={caseStudy.image}
-                            alt=""
-                            fill
-                            className="object-cover"
-                            loading="lazy"
-                            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                          />
-                        ) : caseStudy.logo ? (
-                          // No photo: the partner's logo on white
-                          <div className="absolute inset-0 bg-white flex items-center justify-center p-12">
-                            <div className="relative w-full h-full">
-                              <Image src={caseStudy.logo} alt="" fill className="object-contain" sizes="300px" />
-                            </div>
-                          </div>
-                        ) : null}
+                {orgs.map(org => (
+                  <div key={org.name} className="bg-white rounded-[16px] p-6 shadow-[0_2px_8px_rgba(0,0,0,0.08)] flex flex-col">
+                    {org.logo && (
+                      <div className="relative h-14 w-36 mb-4">
+                        <Image src={org.logo} alt="" fill className="object-contain object-left" sizes="144px" loading="lazy" />
                       </div>
-                      <div className="p-5 space-y-2">
-                        <h3 className="font-anek font-semibold text-[16px] lg:text-[17px] leading-[1.4] text-[#0a1f3d] group-hover:text-[#419372] transition-colors">
-                          {caseStudy.title}
-                        </h3>
-                        <p className="font-anek text-[14px] text-[#fba57f] uppercase tracking-wide">
-                          Case Study
-                        </p>
-                      </div>
-                    </Link>
-                  ))}
-
-                  {/* Demo card */}
-                  <BookDemoLink className="group bg-[#f7f9fc] rounded-[16px] p-6 flex flex-col items-center justify-center text-center space-y-4 shadow-[0_2px_8px_rgba(0,0,0,0.06)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.1)] transition-all min-h-[280px]">
-                    <div className="space-y-2">
-                      <h3 className="font-anek font-bold text-[18px] lg:text-[19px] leading-[1.3] text-[#0a1f3d]">
-                        Want To Know If Avni Fits Your {activeTab} Programme?
-                      </h3>
-                      <p className="font-noto text-[15px] leading-[1.5] text-[#5a6c7d]">
-                        See it with a programme like yours in a one-hour demo
-                      </p>
+                    )}
+                    <h3 className="font-anek font-bold text-[18px] lg:text-[19px] leading-[1.3] text-[#0a1f3d] mb-3">{org.name}</h3>
+                    <ul className="flex flex-wrap gap-2 mb-4">
+                      {org.programmes.map(name => (
+                        <li key={name} className="rounded-full bg-[#E8F3EE] px-3 py-1 font-noto text-[13px] leading-[1.4] text-[#1f5a43]">{name}</li>
+                      ))}
+                    </ul>
+                    <div className="mt-auto space-y-1">
+                      {org.links.map(link => (
+                        <Link key={link.href} href={link.href} className="block font-anek font-semibold text-[15px] text-[#419372] hover:text-[#1f5a43]">
+                          {link.label} &gt;
+                        </Link>
+                      ))}
                     </div>
-                    <span className="inline-flex items-center px-6 py-2.5 bg-[#419372] text-white rounded-full font-anek font-semibold text-[15px] group-hover:bg-[#357a5e] transition-colors">
-                      Book a demo
-                    </span>
-                  </BookDemoLink>
-                </div>
+                  </div>
+                ))}
+
+                {/* Demo card */}
+                <BookDemoLink className="group bg-[#f7f9fc] rounded-[16px] p-6 flex flex-col items-center justify-center text-center space-y-4 shadow-[0_2px_8px_rgba(0,0,0,0.06)] hover:shadow-[0_6px_16px_rgba(0,0,0,0.1)] transition-all min-h-[220px]">
+                  <div className="space-y-2">
+                    <h3 className="font-anek font-bold text-[18px] lg:text-[19px] leading-[1.3] text-[#0a1f3d]">
+                      Want To Know If Avni Fits Your {activeTab} Programme?
+                    </h3>
+                    <p className="font-noto text-[15px] leading-[1.5] text-[#5a6c7d]">
+                      See it with a programme like yours in a one-hour demo
+                    </p>
+                  </div>
+                  <span className="inline-flex items-center px-6 py-2.5 bg-[#419372] text-white rounded-full font-anek font-semibold text-[15px] group-hover:bg-[#357a5e] transition-colors">
+                    Book a demo
+                  </span>
+                </BookDemoLink>
               </div>
+
+              {orphanProgrammes.length > 0 && (
+                <p className="mt-6 font-noto text-[15px] leading-[1.6] text-[#4a5568]">
+                  <span className="font-semibold text-[#0a1f3d]">Also run on Avni:</span> {orphanProgrammes.join(' · ')}
+                </p>
+              )}
+            </div>
           </div>
         </section>
 

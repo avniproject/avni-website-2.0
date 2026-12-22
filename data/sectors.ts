@@ -4,7 +4,9 @@
  * content/case-studies (matched on their `sector`). Edit the text here, sector by sector.
  * `programmes` lists the kinds of programmes run on Avni, each linking to the organisations'
  * case studies or blog posts (a programme with no story yet has no examples).
- * Optional: `headline` above the text, `featured` case studies shown first (their slugs), and
+ * The page groups `programmes` by organisation: one card per organisation, with every programme
+ * it runs, so write each organisation's name the same way every time.
+ * Optional: `headline` above the text, `featured` organisations shown first (their case study slugs), and
  * `seoTitle` / `seoDescription` for search results (the title is used as written, no "| Avni" added).
  */
 
@@ -136,7 +138,6 @@ export const sectors: Sector[] = [
       {
         name: 'Mobile medical units and health camps',
         examples: [
-          { name: 'Camp mode', href: '/blog/2026-10-29-camp-mode/' },
           { name: 'Institute of Public Health, Kollegal', href: '/blog/2025-06-12-field-visit-to-kollegal-government-hospital/' },
         ],
       },
@@ -173,7 +174,7 @@ export const sectors: Sector[] = [
         name: 'Restoring water bodies',
         examples: [
           { name: 'ATECF', href: '/resources/case-studies/2025-04-30-restoring-waterbodies-avni-atecf/' },
-          { name: 'Dam desilting monitoring', href: '/resources/case-studies/dam-and-water-bodies-desilting-work-monitoring-1/' },
+          { name: 'Government of Maharashtra', href: '/resources/case-studies/dam-and-water-bodies-desilting-work-monitoring-1/' },
         ],
       },
       {
